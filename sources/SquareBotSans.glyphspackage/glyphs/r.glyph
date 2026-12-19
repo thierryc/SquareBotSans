@@ -93,7 +93,7 @@ nodes = (
 );
 }
 );
-width = 330;
+width = 323;
 },
 {
 anchors = (
@@ -154,7 +154,7 @@ nodes = (
 );
 }
 );
-width = 235;
+width = 231;
 },
 {
 anchors = (
@@ -215,7 +215,7 @@ nodes = (
 );
 }
 );
-width = 267;
+width = 260;
 },
 {
 anchors = (
@@ -355,7 +355,7 @@ nodes = (
 );
 }
 );
-width = 376;
+width = 360;
 },
 {
 anchors = (
@@ -701,7 +701,7 @@ nodes = (
 );
 }
 );
-width = 494;
+width = 487;
 },
 {
 anchors = (

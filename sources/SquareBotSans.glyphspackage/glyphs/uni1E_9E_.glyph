@@ -121,7 +121,7 @@ nodes = (
 );
 }
 );
-width = 429;
+width = 415;
 },
 {
 background = {
@@ -232,7 +232,7 @@ nodes = (
 );
 }
 );
-width = 460;
+width = 445;
 },
 {
 background = {
@@ -465,7 +465,7 @@ nodes = (
 );
 }
 );
-width = 731;
+width = 711;
 },
 {
 background = {
@@ -582,7 +582,7 @@ nodes = (
 );
 }
 );
-width = 777;
+width = 760;
 },
 {
 background = {
@@ -1262,7 +1262,7 @@ nodes = (
 );
 }
 );
-width = 917;
+width = 915;
 },
 {
 background = {

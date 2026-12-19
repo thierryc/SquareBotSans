@@ -84,7 +84,7 @@ nodes = (
 );
 }
 );
-width = 374;
+width = 348;
 },
 {
 hints = (
@@ -159,7 +159,7 @@ nodes = (
 );
 }
 );
-width = 402;
+width = 377;
 },
 {
 hints = (
@@ -309,7 +309,7 @@ nodes = (
 );
 }
 );
-width = 664;
+width = 641;
 },
 {
 hints = (
@@ -384,7 +384,7 @@ nodes = (
 );
 }
 );
-width = 693;
+width = 667;
 },
 {
 background = {
@@ -526,7 +526,7 @@ nodes = (
 );
 }
 );
-width = 685;
+width = 668;
 },
 {
 hints = (
@@ -595,7 +595,7 @@ nodes = (
 );
 }
 );
-width = 695;
+width = 677;
 },
 {
 background = {
@@ -749,7 +749,7 @@ nodes = (
 );
 }
 );
-width = 392;
+width = 362;
 },
 {
 hints = (
@@ -824,7 +824,7 @@ nodes = (
 );
 }
 );
-width = 816;
+width = 804;
 },
 {
 hints = (
@@ -894,7 +894,7 @@ nodes = (
 );
 }
 );
-width = 856;
+width = 838;
 }
 );
 metricLeft = H;

@@ -11,7 +11,7 @@ shapes = (
 ref = z;
 },
 {
-pos = (97,0);
+pos = (98,0);
 ref = acutecomb;
 }
 );
@@ -24,11 +24,11 @@ shapes = (
 ref = z;
 },
 {
-pos = (90,0);
+pos = (91,0);
 ref = acutecomb;
 }
 );
-width = 336;
+width = 334;
 },
 {
 layerId = "C27438A8-196C-4C9A-B899-94A1193B83E6";
@@ -41,7 +41,7 @@ pos = (80,0);
 ref = acutecomb;
 }
 );
-width = 398;
+width = 393;
 },
 {
 layerId = "5908592F-1119-4296-AF9E-8219C1C10A44";
@@ -63,11 +63,11 @@ shapes = (
 ref = z;
 },
 {
-pos = (194,0);
+pos = (188,0);
 ref = acutecomb;
 }
 );
-width = 577;
+width = 561;
 },
 {
 layerId = "3997DD6A-B1DD-4C8E-8076-A32381C7B82F";
@@ -102,11 +102,11 @@ shapes = (
 ref = z;
 },
 {
-pos = (199,0);
+pos = (195,0);
 ref = acutecomb;
 }
 );
-width = 586;
+width = 573;
 },
 {
 layerId = "DE16639F-02D9-40F6-995B-45753FE85645";
@@ -115,11 +115,11 @@ shapes = (
 ref = z;
 },
 {
-pos = (94,0);
+pos = (96,0);
 ref = acutecomb;
 }
 );
-width = 325;
+width = 327;
 },
 {
 layerId = "CF2D9F7C-A313-4B1D-9A0D-3EFAA90186C4";
@@ -128,11 +128,11 @@ shapes = (
 ref = z;
 },
 {
-pos = (108,0);
+pos = (111,0);
 ref = acutecomb;
 }
 );
-width = 301;
+width = 305;
 },
 {
 layerId = "B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9";
@@ -141,7 +141,7 @@ shapes = (
 ref = z;
 },
 {
-pos = (175,0);
+pos = (176,0);
 ref = acutecomb;
 }
 );

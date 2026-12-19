@@ -99,7 +99,7 @@ nodes = (
 );
 }
 );
-width = 245;
+width = 236;
 },
 {
 anchors = (
@@ -148,7 +148,7 @@ nodes = (
 );
 }
 );
-width = 263;
+width = 261;
 },
 {
 anchors = (
@@ -197,7 +197,7 @@ nodes = (
 );
 }
 );
-width = 404;
+width = 391;
 },
 {
 anchors = (
@@ -246,7 +246,7 @@ nodes = (
 );
 }
 );
-width = 444;
+width = 439;
 },
 {
 anchors = (
@@ -295,7 +295,7 @@ nodes = (
 );
 }
 );
-width = 311;
+width = 314;
 },
 {
 anchors = (
@@ -339,7 +339,7 @@ nodes = (
 );
 }
 );
-width = 409;
+width = 407;
 },
 {
 anchors = (
@@ -383,7 +383,7 @@ nodes = (
 );
 }
 );
-width = 450;
+width = 453;
 },
 {
 anchors = (
@@ -427,7 +427,7 @@ nodes = (
 );
 }
 );
-width = 293;
+width = 299;
 },
 {
 anchors = (
@@ -471,7 +471,7 @@ nodes = (
 );
 }
 );
-width = 244;
+width = 245;
 },
 {
 anchors = (
@@ -520,7 +520,7 @@ nodes = (
 );
 }
 );
-width = 546;
+width = 555;
 },
 {
 anchors = (
@@ -569,7 +569,7 @@ nodes = (
 );
 }
 );
-width = 555;
+width = 564;
 }
 );
 note = J;

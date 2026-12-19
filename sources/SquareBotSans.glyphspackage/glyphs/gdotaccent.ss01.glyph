@@ -11,11 +11,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (120,0);
+pos = (123,0);
 ref = uni0307.ss01;
 }
 );
-width = 379;
+width = 372;
 },
 {
 layerId = "5CD2F84A-2568-4CD8-B351-D9C938FC152A";
@@ -28,7 +28,7 @@ pos = (114,0);
 ref = uni0307.ss01;
 }
 );
-width = 409;
+width = 397;
 },
 {
 layerId = "C27438A8-196C-4C9A-B899-94A1193B83E6";
@@ -37,11 +37,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (98,0);
+pos = (95,0);
 ref = uni0307.ss01;
 }
 );
-width = 484;
+width = 480;
 },
 {
 layerId = "5908592F-1119-4296-AF9E-8219C1C10A44";
@@ -50,11 +50,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (243,0);
+pos = (244,0);
 ref = uni0307.ss01;
 }
 );
-width = 634;
+width = 626;
 },
 {
 layerId = "AE48F426-5A06-4069-851E-B29A4CF5AB7C";
@@ -63,11 +63,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (225,0);
+pos = (229,0);
 ref = uni0307.ss01;
 }
 );
-width = 665;
+width = 661;
 },
 {
 layerId = "CF2D9F7C-A313-4B1D-9A0D-3EFAA90186C4";
@@ -76,14 +76,27 @@ shapes = (
 ref = g;
 },
 {
-pos = (122,0);
+pos = (128,0);
 ref = uni0307.ss01;
 }
 );
-width = 381;
+width = 379;
 },
 {
 layerId = "DE16639F-02D9-40F6-995B-45753FE85645";
+shapes = (
+{
+ref = g;
+},
+{
+pos = (99,0);
+ref = uni0307.ss01;
+}
+);
+width = 399;
+},
+{
+layerId = "3997DD6A-B1DD-4C8E-8076-A32381C7B82F";
 shapes = (
 {
 ref = g;
@@ -93,20 +106,7 @@ pos = (96,0);
 ref = uni0307.ss01;
 }
 );
-width = 404;
-},
-{
-layerId = "3997DD6A-B1DD-4C8E-8076-A32381C7B82F";
-shapes = (
-{
-ref = g;
-},
-{
-pos = (101,0);
-ref = uni0307.ss01;
-}
-);
-width = 474;
+width = 468;
 },
 {
 layerId = "83818878-ED40-419E-99CD-108DAFFBE778";
@@ -115,11 +115,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (223,0);
+pos = (225,0);
 ref = uni0307.ss01;
 }
 );
-width = 633;
+width = 631;
 },
 {
 layerId = "60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3";
@@ -128,11 +128,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (207,0);
+pos = (210,0);
 ref = uni0307.ss01;
 }
 );
-width = 666;
+width = 664;
 },
 {
 layerId = "B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9";
@@ -141,11 +141,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (209,0);
+pos = (196,0);
 ref = uni0307.ss01;
 }
 );
-width = 760;
+width = 750;
 },
 {
 layerId = "FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71";
@@ -154,11 +154,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (174,0);
+pos = (165,0);
 ref = uni0307.ss01;
 }
 );
-width = 769;
+width = 759;
 }
 );
 }

@@ -14,7 +14,7 @@ pos = (34,214);
 ref = uni0302;
 }
 );
-width = 245;
+width = 236;
 },
 {
 layerId = "5CD2F84A-2568-4CD8-B351-D9C938FC152A";
@@ -27,7 +27,7 @@ pos = (17,205);
 ref = uni0302;
 }
 );
-width = 263;
+width = 261;
 },
 {
 layerId = "C27438A8-196C-4C9A-B899-94A1193B83E6";
@@ -53,7 +53,7 @@ pos = (119,213);
 ref = uni0302;
 }
 );
-width = 404;
+width = 391;
 },
 {
 layerId = "AE48F426-5A06-4069-851E-B29A4CF5AB7C";
@@ -66,7 +66,7 @@ pos = (93,204);
 ref = uni0302;
 }
 );
-width = 444;
+width = 439;
 },
 {
 layerId = "CF2D9F7C-A313-4B1D-9A0D-3EFAA90186C4";
@@ -79,7 +79,7 @@ pos = (70,214);
 ref = uni0302;
 }
 );
-width = 244;
+width = 245;
 },
 {
 layerId = "DE16639F-02D9-40F6-995B-45753FE85645";
@@ -92,7 +92,7 @@ pos = (87,206);
 ref = uni0302;
 }
 );
-width = 293;
+width = 299;
 },
 {
 layerId = "3997DD6A-B1DD-4C8E-8076-A32381C7B82F";
@@ -105,7 +105,7 @@ pos = (-4,184);
 ref = uni0302;
 }
 );
-width = 311;
+width = 314;
 },
 {
 layerId = "83818878-ED40-419E-99CD-108DAFFBE778";
@@ -118,7 +118,7 @@ pos = (169,213);
 ref = uni0302;
 }
 );
-width = 409;
+width = 407;
 },
 {
 layerId = "60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3";
@@ -131,7 +131,7 @@ pos = (140,204);
 ref = uni0302;
 }
 );
-width = 450;
+width = 453;
 },
 {
 layerId = "B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9";
@@ -144,7 +144,7 @@ pos = (44,184);
 ref = uni0302;
 }
 );
-width = 546;
+width = 555;
 },
 {
 layerId = "FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71";
@@ -157,7 +157,7 @@ pos = (87,184);
 ref = uni0302;
 }
 );
-width = 555;
+width = 564;
 }
 );
 unicode = 308;

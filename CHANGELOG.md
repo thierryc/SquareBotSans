@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 2.010 - 2026-12-19
+
+- Adjusted Latin spacing across all 12 masters using Spacecraft 2, preserving the H, O, n and o controls.
+- Reviewed kerning on the respaced masters and added exceptions for outline collisions, including accented letters and alternates.
+- Bumped the source, distribution build and specimen metadata to 2.010.
+
 ## 2.009 - 2026-05-30
 
 - Split stylistic sets so rounded dots, alternate lowercase forms, and the alternate Q tail are independent features.

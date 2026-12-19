@@ -116,7 +116,7 @@ nodes = (
 );
 }
 );
-width = 456;
+width = 452;
 },
 {
 anchors = (
@@ -231,7 +231,7 @@ nodes = (
 );
 }
 );
-width = 366;
+width = 373;
 },
 {
 anchors = (
@@ -421,7 +421,7 @@ nodes = (
 );
 }
 );
-width = 626;
+width = 619;
 },
 {
 anchors = (
@@ -489,7 +489,7 @@ nodes = (
 );
 }
 );
-width = 644;
+width = 639;
 },
 {
 anchors = (
@@ -619,7 +619,7 @@ nodes = (
 );
 }
 );
-width = 447;
+width = 444;
 },
 {
 anchors = (
@@ -847,7 +847,7 @@ nodes = (
 );
 }
 );
-width = 667;
+width = 663;
 },
 {
 anchors = (
@@ -965,7 +965,7 @@ nodes = (
 );
 }
 );
-width = 384;
+width = 387;
 },
 {
 anchors = (
@@ -1083,7 +1083,7 @@ nodes = (
 );
 }
 );
-width = 364;
+width = 371;
 },
 {
 anchors = (
@@ -1205,7 +1205,7 @@ nodes = (
 );
 }
 );
-width = 752;
+width = 745;
 },
 {
 anchors = (
@@ -1325,7 +1325,7 @@ nodes = (
 );
 }
 );
-width = 752;
+width = 740;
 }
 );
 metricLeft = o;

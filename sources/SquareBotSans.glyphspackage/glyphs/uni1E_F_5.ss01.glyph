@@ -10,11 +10,11 @@ shapes = (
 ref = y;
 },
 {
-pos = (195,0);
+pos = (188,0);
 ref = dotbelowcomb.ss01;
 }
 );
-width = 348;
+width = 336;
 },
 {
 layerId = "5CD2F84A-2568-4CD8-B351-D9C938FC152A";
@@ -127,11 +127,11 @@ shapes = (
 ref = y;
 },
 {
-pos = (208,0);
+pos = (200,0);
 ref = dotbelowcomb.ss01;
 }
 );
-width = 346;
+width = 334;
 },
 {
 layerId = "B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9";
