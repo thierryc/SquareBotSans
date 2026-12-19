@@ -10,7 +10,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (128,0);
+pos = (120,0);
 ref = dotbelowcomb.ss01;
 },
 {
@@ -27,7 +27,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (122,0);
+pos = (113,0);
 ref = dotbelowcomb.ss01;
 },
 {
@@ -61,7 +61,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (284,0);
+pos = (277,0);
 ref = dotbelowcomb.ss01;
 },
 {
@@ -78,7 +78,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (251,0);
+pos = (238,0);
 ref = dotbelowcomb.ss01;
 },
 {
@@ -95,7 +95,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (233,0);
+pos = (230,0);
 ref = dotbelowcomb.ss01;
 },
 {
@@ -112,7 +112,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (108,0);
+pos = (99,0);
 ref = dotbelowcomb.ss01;
 },
 {
@@ -129,7 +129,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (127,0);
+pos = (120,0);
 ref = dotbelowcomb.ss01;
 },
 {
@@ -146,7 +146,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (126,0);
+pos = (123,0);
 ref = dotbelowcomb.ss01;
 },
 {
@@ -163,7 +163,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (273,0);
+pos = (265,0);
 ref = dotbelowcomb.ss01;
 },
 {
@@ -180,7 +180,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (265,0);
+pos = (251,0);
 ref = dotbelowcomb.ss01;
 },
 {
@@ -197,7 +197,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (242,0);
+pos = (241,0);
 ref = dotbelowcomb.ss01;
 },
 {

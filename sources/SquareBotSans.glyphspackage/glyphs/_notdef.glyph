@@ -6,7 +6,7 @@ background = {
 shapes = (
 {
 attr = {
-strokePos = "1";
+strokePos = 1;
 };
 closed = 1;
 nodes = (
@@ -30,7 +30,7 @@ nodes = (
 },
 {
 attr = {
-strokePos = "1";
+strokePos = 1;
 };
 closed = 1;
 nodes = (

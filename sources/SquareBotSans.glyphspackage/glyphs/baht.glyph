@@ -5,9 +5,11 @@ layers = (
 layerId = "6932EABA-00D8-4526-96D6-87ADD7AC589E";
 shapes = (
 {
+alignment = -1;
 ref = B;
 },
 {
+alignment = -1;
 pos = (62,31);
 ref = bar;
 }
@@ -18,9 +20,11 @@ width = 392;
 layerId = "5CD2F84A-2568-4CD8-B351-D9C938FC152A";
 shapes = (
 {
+alignment = -1;
 ref = B;
 },
 {
+alignment = -1;
 pos = (77,39);
 ref = bar;
 }
@@ -31,9 +35,11 @@ width = 418;
 layerId = "C27438A8-196C-4C9A-B899-94A1193B83E6";
 shapes = (
 {
+alignment = -1;
 ref = B;
 },
 {
+alignment = -1;
 pos = (106,39);
 ref = bar;
 scale = (0.5,1);
@@ -45,9 +51,11 @@ width = 484;
 layerId = "5908592F-1119-4296-AF9E-8219C1C10A44";
 shapes = (
 {
+alignment = -1;
 ref = B;
 },
 {
+alignment = -1;
 pos = (296,39);
 ref = bar;
 }
@@ -58,9 +66,11 @@ width = 802;
 layerId = "AE48F426-5A06-4069-851E-B29A4CF5AB7C";
 shapes = (
 {
+alignment = -1;
 ref = B;
 },
 {
+alignment = -1;
 pos = (276,39);
 ref = bar;
 }

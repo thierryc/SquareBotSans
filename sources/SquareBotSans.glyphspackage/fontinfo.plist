@@ -1,5 +1,5 @@
 {
-.appVersion = "3526";
+.appVersion = "4208";
 .formatVersion = 3;
 axes = (
 {
@@ -796,23 +796,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 80;
-},
-{
-Axis = Weight;
-Location = 200;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -867,6 +850,23 @@ value = 308;
 {
 name = paramDepth;
 value = 7;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 80;
+},
+{
+Axis = Weight;
+Location = 200;
+},
+{
+Axis = Italic;
+Location = 0;
+}
+);
 }
 );
 iconName = Light_Condensed;
@@ -1031,23 +1031,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 80;
-},
-{
-Axis = Weight;
-Location = 400;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -1102,6 +1085,23 @@ value = 262;
 {
 name = paramDepth;
 value = 6;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 80;
+},
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = Italic;
+Location = 0;
+}
+);
 }
 );
 iconName = Condensed;
@@ -1192,23 +1192,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 80;
-},
-{
-Axis = Weight;
-Location = 900;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -1263,6 +1246,23 @@ value = 150;
 {
 name = paramDepth;
 value = 4;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 80;
+},
+{
+Axis = Weight;
+Location = 900;
+},
+{
+Axis = Italic;
+Location = 0;
+}
+);
 }
 );
 iconName = Bold_Condensed;
@@ -1422,23 +1422,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 120;
-},
-{
-Axis = Weight;
-Location = 200;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -1493,6 +1476,23 @@ value = 340;
 {
 name = paramDepth;
 value = 9;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 120;
+},
+{
+Axis = Weight;
+Location = 200;
+},
+{
+Axis = Italic;
+Location = 0;
+}
+);
 }
 );
 guides = (
@@ -1670,23 +1670,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 120;
-},
-{
-Axis = Weight;
-Location = 400;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -1741,6 +1724,23 @@ value = 312;
 {
 name = paramDepth;
 value = 8;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 120;
+},
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = Italic;
+Location = 0;
+}
+);
 }
 );
 guides = (
@@ -1851,23 +1851,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 120;
-},
-{
-Axis = Weight;
-Location = 900;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -1922,6 +1905,23 @@ value = 312;
 {
 name = paramDepth;
 value = 8;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 120;
+},
+{
+Axis = Weight;
+Location = 900;
+},
+{
+Axis = Italic;
+Location = 0;
+}
+);
 }
 );
 guides = (
@@ -2092,23 +2092,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 80;
-},
-{
-Axis = Weight;
-Location = 200;
-},
-{
-Axis = Italic;
-Location = 1;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -2163,6 +2146,23 @@ value = 308;
 {
 name = paramDepth;
 value = 7;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 80;
+},
+{
+Axis = Weight;
+Location = 200;
+},
+{
+Axis = Italic;
+Location = 1;
+}
+);
 }
 );
 guides = (
@@ -2329,23 +2329,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 80;
-},
-{
-Axis = Weight;
-Location = 400;
-},
-{
-Axis = Italic;
-Location = 1;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -2400,6 +2383,23 @@ value = 262;
 {
 name = paramDepth;
 value = 6;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 80;
+},
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = Italic;
+Location = 1;
+}
+);
 }
 );
 guides = (
@@ -2497,23 +2497,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 80;
-},
-{
-Axis = Weight;
-Location = 900;
-},
-{
-Axis = Italic;
-Location = 1;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -2568,6 +2551,23 @@ value = 150;
 {
 name = paramDepth;
 value = 4;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 80;
+},
+{
+Axis = Weight;
+Location = 900;
+},
+{
+Axis = Italic;
+Location = 1;
+}
+);
 }
 );
 guides = (
@@ -2734,23 +2734,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 120;
-},
-{
-Axis = Weight;
-Location = 200;
-},
-{
-Axis = Italic;
-Location = 1;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -2805,6 +2788,23 @@ value = 340;
 {
 name = paramDepth;
 value = 9;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 120;
+},
+{
+Axis = Weight;
+Location = 200;
+},
+{
+Axis = Italic;
+Location = 1;
+}
+);
 }
 );
 guides = (
@@ -2974,23 +2974,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 120;
-},
-{
-Axis = Weight;
-Location = 400;
-},
-{
-Axis = Italic;
-Location = 1;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -3045,6 +3028,23 @@ value = 312;
 {
 name = paramDepth;
 value = 8;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 120;
+},
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = Italic;
+Location = 1;
+}
+);
 }
 );
 guides = (
@@ -3142,23 +3142,6 @@ axesValues = (
 );
 customParameters = (
 {
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 120;
-},
-{
-Axis = Weight;
-Location = 900;
-},
-{
-Axis = Italic;
-Location = 1;
-}
-);
-},
-{
 name = hheaAscender;
 value = 1090;
 },
@@ -3213,6 +3196,23 @@ value = 312;
 {
 name = paramDepth;
 value = 8;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Width;
+Location = 120;
+},
+{
+Axis = Weight;
+Location = 900;
+},
+{
+Axis = Italic;
+Location = 1;
+}
+);
 }
 );
 guides = (
@@ -3445,14 +3445,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 200;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -3516,14 +3508,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 300;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -3588,14 +3572,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 400;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -3658,14 +3634,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 500;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -3730,14 +3698,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 600;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -3802,14 +3762,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 700;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -3875,14 +3827,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 800;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -3947,14 +3891,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 900;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -4011,23 +3947,6 @@ a,
 n,
 s
 );
-},
-{
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 200;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
 }
 );
 instanceInterpolations = {
@@ -4061,23 +3980,6 @@ S,
 a,
 n,
 s
-);
-},
-{
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 300;
-},
-{
-Axis = Italic;
-Location = 0;
-}
 );
 }
 );
@@ -4115,23 +4017,6 @@ a,
 n,
 s
 );
-},
-{
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 400;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
 }
 );
 instanceInterpolations = {
@@ -4165,30 +4050,13 @@ a,
 n,
 s
 );
-},
-{
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 500;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
 }
 );
 instanceInterpolations = {
-"5CD2F84A-2568-4CD8-B351-D9C938FC152A" = 0.4;
-"AE48F426-5A06-4069-851E-B29A4CF5AB7C" = 0.4;
-"B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9" = 0.1;
-"C27438A8-196C-4C9A-B899-94A1193B83E6" = 0.1;
+"5CD2F84A-2568-4CD8-B351-D9C938FC152A" = 0.41429;
+"AE48F426-5A06-4069-851E-B29A4CF5AB7C" = 0.38571;
+"B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9" = 0.11429;
+"C27438A8-196C-4C9A-B899-94A1193B83E6" = 0.08571;
 };
 name = Medium;
 weightClass = 500;
@@ -4218,30 +4086,13 @@ a,
 n,
 s
 );
-},
-{
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 600;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
 }
 );
 instanceInterpolations = {
-"5CD2F84A-2568-4CD8-B351-D9C938FC152A" = 0.3;
-"AE48F426-5A06-4069-851E-B29A4CF5AB7C" = 0.3;
-"B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9" = 0.2;
-"C27438A8-196C-4C9A-B899-94A1193B83E6" = 0.2;
+"5CD2F84A-2568-4CD8-B351-D9C938FC152A" = 0.33929;
+"AE48F426-5A06-4069-851E-B29A4CF5AB7C" = 0.26071;
+"B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9" = 0.23929;
+"C27438A8-196C-4C9A-B899-94A1193B83E6" = 0.16071;
 };
 name = SemiBold;
 weightClass = 600;
@@ -4271,30 +4122,13 @@ a,
 n,
 s
 );
-},
-{
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 700;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
 }
 );
 instanceInterpolations = {
-"5CD2F84A-2568-4CD8-B351-D9C938FC152A" = 0.2;
-"AE48F426-5A06-4069-851E-B29A4CF5AB7C" = 0.2;
-"B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9" = 0.3;
-"C27438A8-196C-4C9A-B899-94A1193B83E6" = 0.3;
+"5CD2F84A-2568-4CD8-B351-D9C938FC152A" = 0.16071;
+"AE48F426-5A06-4069-851E-B29A4CF5AB7C" = 0.23929;
+"B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9" = 0.26071;
+"C27438A8-196C-4C9A-B899-94A1193B83E6" = 0.33929;
 };
 isBold = 1;
 name = Bold;
@@ -4325,30 +4159,13 @@ a,
 n,
 s
 );
-},
-{
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 800;
-},
-{
-Axis = Italic;
-Location = 0;
-}
-);
 }
 );
 instanceInterpolations = {
-"5CD2F84A-2568-4CD8-B351-D9C938FC152A" = 0.1;
-"AE48F426-5A06-4069-851E-B29A4CF5AB7C" = 0.1;
-"B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9" = 0.4;
-"C27438A8-196C-4C9A-B899-94A1193B83E6" = 0.4;
+"5CD2F84A-2568-4CD8-B351-D9C938FC152A" = 0.08571;
+"AE48F426-5A06-4069-851E-B29A4CF5AB7C" = 0.11429;
+"B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9" = 0.38571;
+"C27438A8-196C-4C9A-B899-94A1193B83E6" = 0.41429;
 };
 name = ExtraBold;
 weightClass = 800;
@@ -4377,23 +4194,6 @@ S,
 a,
 n,
 s
-);
-},
-{
-name = "Axis Location";
-value = (
-{
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 900;
-},
-{
-Axis = Italic;
-Location = 0;
-}
 );
 }
 );
@@ -4436,14 +4236,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 200;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -4507,14 +4299,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 300;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -4579,14 +4363,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 400;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -4649,14 +4425,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 500;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -4721,14 +4489,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 600;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -4793,14 +4553,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 700;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -4866,14 +4618,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 800;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -4938,14 +4682,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 900;
-},
-{
-Axis = Italic;
-Location = 0;
 }
 );
 }
@@ -5009,10 +4745,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 200;
 },
 {
 Axis = Italic;
@@ -5082,10 +4814,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 300;
 },
 {
 Axis = Italic;
@@ -5158,10 +4886,6 @@ Axis = Width;
 Location = 80;
 },
 {
-Axis = Weight;
-Location = 400;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -5228,10 +4952,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 500;
 },
 {
 Axis = Italic;
@@ -5304,10 +5024,6 @@ Axis = Width;
 Location = 80;
 },
 {
-Axis = Weight;
-Location = 600;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -5376,10 +5092,6 @@ value = (
 {
 Axis = Width;
 Location = 80;
-},
-{
-Axis = Weight;
-Location = 700;
 },
 {
 Axis = Italic;
@@ -5453,10 +5165,6 @@ Axis = Width;
 Location = 80;
 },
 {
-Axis = Weight;
-Location = 800;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -5527,10 +5235,6 @@ Axis = Width;
 Location = 80;
 },
 {
-Axis = Weight;
-Location = 900;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -5596,14 +5300,6 @@ s
 name = "Axis Location";
 value = (
 {
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 200;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -5648,14 +5344,6 @@ s
 {
 name = "Axis Location";
 value = (
-{
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 300;
-},
 {
 Axis = Italic;
 Location = 1;
@@ -5704,14 +5392,6 @@ s
 name = "Axis Location";
 value = (
 {
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 400;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -5756,14 +5436,6 @@ s
 name = "Axis Location";
 value = (
 {
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 500;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -5771,10 +5443,10 @@ Location = 1;
 }
 );
 instanceInterpolations = {
-"3997DD6A-B1DD-4C8E-8076-A32381C7B82F" = 0.1;
-"60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3" = 0.4;
-"DE16639F-02D9-40F6-995B-45753FE85645" = 0.4;
-"FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71" = 0.1;
+"3997DD6A-B1DD-4C8E-8076-A32381C7B82F" = 0.08571;
+"60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3" = 0.38571;
+"DE16639F-02D9-40F6-995B-45753FE85645" = 0.41429;
+"FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71" = 0.11429;
 };
 isItalic = 1;
 linkStyle = Medium;
@@ -5811,14 +5483,6 @@ s
 name = "Axis Location";
 value = (
 {
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 600;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -5826,10 +5490,10 @@ Location = 1;
 }
 );
 instanceInterpolations = {
-"3997DD6A-B1DD-4C8E-8076-A32381C7B82F" = 0.2;
-"60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3" = 0.3;
-"DE16639F-02D9-40F6-995B-45753FE85645" = 0.3;
-"FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71" = 0.2;
+"3997DD6A-B1DD-4C8E-8076-A32381C7B82F" = 0.16071;
+"60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3" = 0.26071;
+"DE16639F-02D9-40F6-995B-45753FE85645" = 0.33929;
+"FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71" = 0.23929;
 };
 isItalic = 1;
 linkStyle = SemiBold;
@@ -5866,14 +5530,6 @@ s
 name = "Axis Location";
 value = (
 {
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 700;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -5881,10 +5537,10 @@ Location = 1;
 }
 );
 instanceInterpolations = {
-"3997DD6A-B1DD-4C8E-8076-A32381C7B82F" = 0.3;
-"60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3" = 0.2;
-"DE16639F-02D9-40F6-995B-45753FE85645" = 0.2;
-"FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71" = 0.3;
+"3997DD6A-B1DD-4C8E-8076-A32381C7B82F" = 0.33929;
+"60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3" = 0.23929;
+"DE16639F-02D9-40F6-995B-45753FE85645" = 0.16071;
+"FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71" = 0.26071;
 };
 isBold = 1;
 isItalic = 1;
@@ -5922,14 +5578,6 @@ s
 name = "Axis Location";
 value = (
 {
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 800;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -5937,10 +5585,10 @@ Location = 1;
 }
 );
 instanceInterpolations = {
-"3997DD6A-B1DD-4C8E-8076-A32381C7B82F" = 0.4;
-"60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3" = 0.1;
-"DE16639F-02D9-40F6-995B-45753FE85645" = 0.1;
-"FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71" = 0.4;
+"3997DD6A-B1DD-4C8E-8076-A32381C7B82F" = 0.41429;
+"60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3" = 0.11429;
+"DE16639F-02D9-40F6-995B-45753FE85645" = 0.08571;
+"FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71" = 0.38571;
 };
 isItalic = 1;
 linkStyle = ExtraBold;
@@ -5976,14 +5624,6 @@ s
 {
 name = "Axis Location";
 value = (
-{
-Axis = Width;
-Location = 100;
-},
-{
-Axis = Weight;
-Location = 900;
-},
 {
 Axis = Italic;
 Location = 1;
@@ -6032,10 +5672,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 200;
 },
 {
 Axis = Italic;
@@ -6105,10 +5741,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 300;
 },
 {
 Axis = Italic;
@@ -6181,10 +5813,6 @@ Axis = Width;
 Location = 120;
 },
 {
-Axis = Weight;
-Location = 400;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -6251,10 +5879,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 500;
 },
 {
 Axis = Italic;
@@ -6327,10 +5951,6 @@ Axis = Width;
 Location = 120;
 },
 {
-Axis = Weight;
-Location = 600;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -6399,10 +6019,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 700;
 },
 {
 Axis = Italic;
@@ -6476,10 +6092,6 @@ Axis = Width;
 Location = 120;
 },
 {
-Axis = Weight;
-Location = 800;
-},
-{
 Axis = Italic;
 Location = 1;
 }
@@ -6548,10 +6160,6 @@ value = (
 {
 Axis = Width;
 Location = 120;
-},
-{
-Axis = Weight;
-Location = 900;
 },
 {
 Axis = Italic;
