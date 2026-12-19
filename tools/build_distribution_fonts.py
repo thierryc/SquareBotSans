@@ -30,6 +30,7 @@ from fontTools.ttLib.tables._g_l_y_f import (
 )
 from fontTools.misc.transform import Transform
 from fontTools.ttLib import TTFont, newTable
+from fontTools.ttLib.tables.TupleVariation import TupleVariation
 from fontTools.varLib.hvar import add_HVAR
 from fontTools.varLib.instancer import instantiateVariableFont
 
@@ -98,23 +99,6 @@ def _tool(name: str) -> str:
 
 def _run(args: list[str]) -> None:
     subprocess.run(args, cwd=ROOT, check=True)
-
-
-def _clean_gdef_varstore(font: TTFont) -> None:
-    """Remove the broken GDEF VarStore from the current export.
-
-    The current preview VF has a malformed GDEF VarStore that prevents
-    fontTools.varLib.instancer from creating partial variable fonts. Keeping
-    the base GDEF table and lowering it to version 1.2 preserves non-variable
-    GDEF data while removing the invalid variation store.
-    """
-
-    if "GDEF" not in font:
-        return
-    table = font["GDEF"].table
-    if hasattr(table, "VarStore"):
-        table.VarStore = None
-        table.Version = 0x00010002
 
 
 def _strip_reserved_names(font: TTFont) -> None:
@@ -349,26 +333,6 @@ def _normalize_gf_width_axis(font: TTFont) -> None:
             axis.minValue, axis.defaultValue, axis.maxValue = GF_WIDTH_RANGE
 
 
-def _dedupe_composite_components(font: TTFont) -> None:
-    if "glyf" not in font:
-        return
-    for glyph in font["glyf"].glyphs.values():
-        if not glyph.isComposite():
-            continue
-        components = []
-        seen = set()
-        changed = False
-        for component in glyph.components:
-            key = component.getComponentInfo()
-            if key in seen:
-                changed = True
-                continue
-            seen.add(key)
-            components.append(component)
-        if changed:
-            glyph.components = components
-
-
 def _component_from_transform(
     glyph_name: str,
     transform: Transform,
@@ -395,10 +359,9 @@ def _component_from_transform(
 def _flatten_nested_components(font: TTFont) -> None:
     """Flatten composite references whose components are also composites.
 
-    Google Fonts rejects nested TrueType composites. Rewriting those references
-    changes the composite point model, so any glyph-level gvar deltas for the
-    rewritten composites must be dropped; their child components still carry the
-    outline interpolation.
+    Each flattened component needs the sum of its ancestors' translations
+    and its own translation in parent coordinates. Keep the parent's four
+    phantom points so the advance continues to interpolate.
     """
 
     if "glyf" not in font:
@@ -432,13 +395,55 @@ def _flatten_nested_components(font: TTFont) -> None:
             flattened.extend(flatten_component(child_component, combined_transform, flags))
         return flattened
 
+    def flattened_variations(name):
+        variations = font["gvar"].variations
+        regions = set()
+
+        def collect(n):
+            if glyf[n].isComposite():
+                regions.update(tuple(sorted(v.axes.items())) for v in variations[n])
+                for c in glyf[n].components:
+                    collect(c.glyphName)
+
+        collect(name)
+        result = []
+        for region in sorted(regions):
+            axes = dict(region)
+
+            def expand(n, transform):
+                components = glyf[n].components
+                offsets = [(0, 0)] * (len(components) + 4)
+                for variation in variations[n]:
+                    if variation.axes == axes:
+                        for i, delta in enumerate(variation.coordinates):
+                            if delta:
+                                x, y = offsets[i]
+                                offsets[i] = (x + delta[0], y + delta[1])
+                points = []
+                for component, (dx, dy) in zip(components, offsets):
+                    child, matrix = component.getComponentInfo()
+                    move = transform.translate(dx, dy)
+                    if glyf[child].isComposite():
+                        linear = Transform(*matrix[:4], 0, 0)
+                        points.extend(expand(child, move.transform(linear))[:-4])
+                    else:
+                        points.append(tuple(round(v) for v in move.transformPoint((0, 0))))
+                return points + offsets[-4:]
+
+            deltas = expand(name, Transform())
+            if any(x or y for x, y in deltas):
+                result.append(TupleVariation(axes, deltas))
+        return result
+
+    # Resolve all nested paths before changing component indices.
+    replacements = {}
     for glyph_name in font.getGlyphOrder():
         glyph = glyf[glyph_name]
         if not glyph.isComposite():
             continue
         if not any(glyf[c.glyphName].isComposite() for c in glyph.components if c.glyphName in glyf.glyphs):
             continue
-        glyph.components = [
+        replacements[glyph_name] = [
             flattened
             for component in glyph.components
             for flattened in flatten_component(component)
@@ -446,8 +451,11 @@ def _flatten_nested_components(font: TTFont) -> None:
         changed.append(glyph_name)
 
     if "gvar" in font:
-        for glyph_name in changed:
-            font["gvar"].variations[glyph_name] = []
+        remapped = {name: flattened_variations(name) for name in changed}
+        for name, variations in remapped.items():
+            font["gvar"].variations[name] = variations
+    for name, components in replacements.items():
+        glyf[name].components = components
     if "maxp" in font and changed:
         font["maxp"].maxComponentDepth = 1
 
@@ -503,7 +511,6 @@ def _prepare_font(
 ) -> None:
     _normalize_avar(font)
     _ensure_identity_avar(font)
-    _dedupe_composite_components(font)
     _drop_unreadable_gvar_entries(font)
     _strip_reserved_names(font)
     _set_basic_names(font, style, postscript_suffix, family=family)
@@ -611,7 +618,6 @@ def _save_woff2(ttf_path: Path, woff2_path: Path) -> None:
 
 def _local_source_font() -> TTFont:
     font = TTFont(LOCAL_SOURCE_VF)
-    _clean_gdef_varstore(font)
     if "avar" in font:
         del font["avar"]
     return font
@@ -660,7 +666,7 @@ def build_googlefonts() -> None:
     _fix_nonhinting(GF_ROMAN_TTF)
 
     italic = instantiateVariableFont(
-        _gf_source_font(), {"ital": 12, "wdth": GF_WIDTH_RANGE}, inplace=False
+        _gf_source_font(), {"ital": 1, "wdth": GF_WIDTH_RANGE}, inplace=False
     )
     _prepare_google_font(italic, "Italic", "Italic", italic=True)
     _filter_gf_instances(italic, italic=True)

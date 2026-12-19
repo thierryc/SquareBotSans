@@ -15063,6 +15063,13 @@ uni1EC1 = -38;
 uni2082 = -45;
 zcaron = -5;
 gcaron = -40;
+Y = 4;
+Yacute = 4;
+Ycircumflex = 4;
+Ydieresis = 4;
+Ygrave = 4;
+uni1EF6 = 4;
+uni1EF8 = 4;
 };
 W = {
 Lslash = -13;
@@ -16126,6 +16133,7 @@ parenright = 0;
 question = -7;
 rcaron = 2;
 imacron = 2;
+igrave = 5;
 };
 i.loclTRK = {
 idieresis = 14;
@@ -17524,6 +17532,7 @@ uni1ECA.ss01 = -51;
 uni1EF6 = -45;
 uni1EF8 = -45;
 zcaron = -2;
+omacron = -16;
 };
 rcaron.ss05 = {
 a = -4;
@@ -27711,6 +27720,13 @@ uni1EC1 = -33;
 uni2082 = -42;
 zcaron = -2;
 gcaron = -36;
+Y = 5;
+Yacute = 5;
+Ycircumflex = 5;
+Ydieresis = 5;
+Ygrave = 5;
+uni1EF6 = 5;
+uni1EF8 = 5;
 };
 W = {
 Lslash = -12;
@@ -28402,6 +28418,7 @@ ordmasculine = 15;
 r.ss05 = -2;
 idieresis.ss01 = 16;
 igrave = 7;
+icircumflex = 14;
 };
 f_f.liga = {
 exclam = 2;
@@ -28627,6 +28644,7 @@ question = -5;
 rcaron = 3;
 icircumflex = 10;
 imacron = 16;
+igrave = 7;
 };
 i.loclTRK = {
 idieresis = 25;
@@ -30649,6 +30667,7 @@ uni1ECA.ss01 = -42;
 uni1EF6 = -41;
 uni1EF8 = -41;
 zcaron = -2;
+omacron = -11;
 };
 rcaron.ss05 = {
 a = -3;
@@ -41551,6 +41570,9 @@ ordfeminine = 35;
 ordmasculine = 40;
 uni03BC = 34;
 pi = 46;
+otilde = 10;
+uni1EBD = 10;
+uni1EE1 = 10;
 };
 Lslash = {
 A = 9;
@@ -42137,6 +42159,13 @@ zcaron = 6;
 jcircumflex = 50;
 idieresis.ss01 = 64;
 gcaron = -24;
+Y = 8;
+Yacute = 8;
+Ycircumflex = 8;
+Ydieresis = 8;
+Ygrave = 8;
+uni1EF6 = 8;
+uni1EF8 = 8;
 };
 W = {
 Lslash = -10;
@@ -42503,6 +42532,7 @@ ibreve = 14;
 idieresis = 48;
 imacron = 51;
 idieresis.ss01 = 43;
+igrave = 10;
 };
 ccedilla = {
 parenright = -38;
@@ -42689,6 +42719,7 @@ imacron = 92;
 jcircumflex = 93;
 rcaron = 25;
 idieresis.ss01 = 92;
+Hbar = 11;
 };
 divide = {
 Y = -53;
@@ -42782,9 +42813,9 @@ imacron = 31;
 itilde = 11;
 jcircumflex = 32;
 idieresis.ss01 = 31;
-Tcaron = -66;
-uni0162 = -66;
-uni021A = -66;
+Tcaron = -56;
+uni0162 = -56;
+uni021A = -56;
 };
 eight = {
 bracketright.case = -33;
@@ -42956,6 +42987,7 @@ jcircumflex = 67;
 rcaron = 28;
 idieresis.ss01 = 70;
 igrave = 20;
+icircumflex = 67;
 };
 f_f.liga = {
 exclam = 7;
@@ -43208,6 +43240,7 @@ ibreve = 18;
 icircumflex = 55;
 idieresis.ss01 = 54;
 imacron = 55;
+igrave = 14;
 };
 i.loclTRK = {
 idieresis = 52;
@@ -51907,6 +51940,8 @@ amacron.ss02 = -5;
 uni1EA5.ss02 = -5;
 uni1EA7.ss02 = -5;
 uni1EAD.ss01.ss02 = -5;
+Oslash = 10;
+ordfeminine = 10;
 };
 uhungarumlaut = {
 ibreve = 30;
@@ -53406,6 +53441,8 @@ amacron.ss02 = -5;
 uni1EA5.ss02 = -5;
 uni1EA7.ss02 = -5;
 uni1EAD.ss01.ss02 = -5;
+Oslash = 10;
+ordfeminine = 10;
 };
 uni1EEB = {
 C = 15;
@@ -53611,6 +53648,8 @@ amacron.ss02 = -5;
 uni1EA5.ss02 = -5;
 uni1EA7.ss02 = -5;
 uni1EAD.ss01.ss02 = -5;
+Oslash = 10;
+ordfeminine = 10;
 };
 uni1EED = {
 C = 15;
@@ -53816,6 +53855,8 @@ amacron.ss02 = -5;
 uni1EA5.ss02 = -5;
 uni1EA7.ss02 = -5;
 uni1EAD.ss01.ss02 = -5;
+Oslash = 10;
+ordfeminine = 10;
 };
 uni1EEF = {
 C = 15;
@@ -54021,6 +54062,8 @@ amacron.ss02 = -5;
 uni1EA5.ss02 = -5;
 uni1EA7.ss02 = -5;
 uni1EAD.ss01.ss02 = -5;
+Oslash = 10;
+ordfeminine = 10;
 };
 uni1EF1 = {
 C = 15;
@@ -54226,6 +54269,8 @@ amacron.ss02 = -5;
 uni1EA5.ss02 = -5;
 uni1EA7.ss02 = -5;
 uni1EAD.ss01.ss02 = -5;
+Oslash = 10;
+ordfeminine = 10;
 };
 uni1EF9 = {
 idieresis = 11;
@@ -54237,6 +54282,7 @@ idieresis = 27;
 imacron = 30;
 jcircumflex = 31;
 idieresis.ss01 = 30;
+itilde = 10;
 };
 zacute = {
 idieresis = 31;
@@ -63808,6 +63854,13 @@ uni1EC1 = -88;
 uni2082 = -130;
 zcaron = -50;
 gcaron = -118;
+Y = 12;
+Yacute = 12;
+Ycircumflex = 12;
+Ydieresis = 12;
+Ygrave = 12;
+uni1EF6 = 12;
+uni1EF8 = 12;
 };
 W = {
 Lslash = -49;
@@ -64311,6 +64364,7 @@ icircumflex = 91;
 idieresis = 52;
 imacron = 24;
 jcircumflex = 91;
+Hbar = 10;
 };
 divide = {
 Y = -135;
@@ -65193,6 +65247,24 @@ uni1ECB.ss01 = 11;
 j.ss01 = 11;
 ordfeminine = 26;
 ordmasculine = 16;
+I = 23;
+IJ = 23;
+Iacute = 23;
+Ibreve = 23;
+Icircumflex = 23;
+Idieresis = 23;
+Idotaccent = 23;
+Igrave = 23;
+Imacron = 23;
+Iogonek = 23;
+Itilde = 23;
+T = 26;
+Tbar = 26;
+Tcaron = 26;
+uni0162 = 26;
+uni021A = 26;
+uni1EC8 = 23;
+uni1ECA = 23;
 };
 j = {
 comma = 12;
@@ -66379,6 +66451,7 @@ uni1EEE = 8;
 uni1EF0 = 8;
 uni1EF0.ss01 = 8;
 zcaron = -8;
+omacron = -41;
 };
 rcaron.ss05 = {
 a = -40;
@@ -67759,6 +67832,7 @@ Eth = 29;
 ohorn = {
 icircumflex = 21;
 jcircumflex = 21;
+itilde = 10;
 };
 longs = {
 ibreve = 50;
@@ -67776,26 +67850,34 @@ amacron.ss02 = -13;
 uni1EA5.ss02 = -13;
 uni1EA7.ss02 = -13;
 uni1EAD.ss01.ss02 = -13;
+itilde = 69;
+uni1EBF = -8;
+uni1EC1 = -8;
 };
 uni1EDB = {
 icircumflex = 21;
 jcircumflex = 21;
+itilde = 10;
 };
 uni1EDD = {
 icircumflex = 21;
 jcircumflex = 21;
+itilde = 10;
 };
 uni1EDF = {
 icircumflex = 21;
 jcircumflex = 21;
+itilde = 10;
 };
 uni1EE1 = {
 icircumflex = 21;
 jcircumflex = 21;
+itilde = 10;
 };
 uni1EE3 = {
 icircumflex = 21;
 jcircumflex = 21;
+itilde = 10;
 };
 uni1EE9 = {
 hbar = 34;
@@ -67808,6 +67890,9 @@ amacron.ss02 = -13;
 uni1EA5.ss02 = -13;
 uni1EA7.ss02 = -13;
 uni1EAD.ss01.ss02 = -13;
+itilde = 69;
+uni1EBF = -8;
+uni1EC1 = -8;
 };
 uni1EEB = {
 hbar = 34;
@@ -67820,6 +67905,9 @@ amacron.ss02 = -13;
 uni1EA5.ss02 = -13;
 uni1EA7.ss02 = -13;
 uni1EAD.ss01.ss02 = -13;
+itilde = 69;
+uni1EBF = -8;
+uni1EC1 = -8;
 };
 uni1EED = {
 hbar = 34;
@@ -67832,6 +67920,9 @@ amacron.ss02 = -13;
 uni1EA5.ss02 = -13;
 uni1EA7.ss02 = -13;
 uni1EAD.ss01.ss02 = -13;
+itilde = 69;
+uni1EBF = -8;
+uni1EC1 = -8;
 };
 uni1EEF = {
 hbar = 34;
@@ -67844,6 +67935,9 @@ amacron.ss02 = -13;
 uni1EA5.ss02 = -13;
 uni1EA7.ss02 = -13;
 uni1EAD.ss01.ss02 = -13;
+itilde = 69;
+uni1EBF = -8;
+uni1EC1 = -8;
 };
 uni1EF1 = {
 hbar = 34;
@@ -67856,6 +67950,9 @@ amacron.ss02 = -13;
 uni1EA5.ss02 = -13;
 uni1EA7.ss02 = -13;
 uni1EAD.ss01.ss02 = -13;
+itilde = 69;
+uni1EBF = -8;
+uni1EC1 = -8;
 };
 cdotaccent.ss01 = {
 Dcroat = 28;
@@ -68033,6 +68130,7 @@ imacron = 5;
 itilde = 5;
 uni1EF6 = -76;
 uni1EF8 = -76;
+igrave = 5;
 };
 };
 "AE48F426-5A06-4069-851E-B29A4CF5AB7C" = {
@@ -77037,6 +77135,13 @@ uni1EC1 = -93;
 uni2082 = -127;
 zcaron = -37;
 gcaron = -111;
+Y = 14;
+Yacute = 14;
+Ycircumflex = 14;
+Ydieresis = 14;
+Ygrave = 14;
+uni1EF6 = 14;
+uni1EF8 = 14;
 };
 W = {
 Lslash = -45;
@@ -77754,6 +77859,7 @@ ibreve = 46;
 jcircumflex = 24;
 idieresis.ss01 = 36;
 igrave = 59;
+icircumflex = 24;
 };
 f_f.liga = {
 exclam = 7;
@@ -77982,6 +78088,7 @@ question = -4;
 rcaron = 2;
 icircumflex = 24;
 imacron = 32;
+igrave = 11;
 };
 i.loclTRK = {
 idieresis = 11;
@@ -78157,6 +78264,7 @@ i.loclTRK.ss01 = 14;
 uni1ECB.ss01 = 14;
 j.ss01 = 14;
 rcaron.ss05 = 29;
+uni1EC9 = 32;
 };
 icircumflex = {
 exclam = 83;
@@ -78665,6 +78773,7 @@ uni1ECB.ss01 = 22;
 j.ss01 = 22;
 rcaron.ss05 = 34;
 ordfeminine = 14;
+uni1EC9 = 38;
 };
 j = {
 comma = 9;
@@ -80044,6 +80153,7 @@ uni1EEE = 7;
 uni1EF0 = 7;
 uni1EF0.ss01 = 7;
 zcaron = -7;
+omacron = -29;
 };
 rcaron.ss05 = {
 a = -29;
@@ -81887,6 +81997,7 @@ igrave = 10;
 imacron = 32;
 j = 6;
 j.ss01 = 6;
+uni0237 = 10;
 };
 lacute = {
 Ibreve.ss06 = 128;
@@ -81952,6 +82063,8 @@ amacron.ss02 = -22;
 uni1EA5.ss02 = -22;
 uni1EA7.ss02 = -22;
 uni1EAD.ss01.ss02 = -22;
+uni1EBF = -18;
+uni1EC1 = -18;
 };
 uni1EDB = {
 Dcroat = 22;
@@ -82022,6 +82135,8 @@ amacron.ss02 = -22;
 uni1EA5.ss02 = -22;
 uni1EA7.ss02 = -22;
 uni1EAD.ss01.ss02 = -22;
+uni1EBF = -18;
+uni1EC1 = -18;
 };
 uni1EEB = {
 hbar = 30;
@@ -82037,6 +82152,8 @@ amacron.ss02 = -22;
 uni1EA5.ss02 = -22;
 uni1EA7.ss02 = -22;
 uni1EAD.ss01.ss02 = -22;
+uni1EBF = -18;
+uni1EC1 = -18;
 };
 uni1EED = {
 hbar = 30;
@@ -82052,6 +82169,8 @@ amacron.ss02 = -22;
 uni1EA5.ss02 = -22;
 uni1EA7.ss02 = -22;
 uni1EAD.ss01.ss02 = -22;
+uni1EBF = -18;
+uni1EC1 = -18;
 };
 uni1EEF = {
 hbar = 30;
@@ -82067,6 +82186,8 @@ amacron.ss02 = -22;
 uni1EA5.ss02 = -22;
 uni1EA7.ss02 = -22;
 uni1EAD.ss01.ss02 = -22;
+uni1EBF = -18;
+uni1EC1 = -18;
 };
 uni1EF1 = {
 hbar = 30;
@@ -82082,6 +82203,8 @@ amacron.ss02 = -22;
 uni1EA5.ss02 = -22;
 uni1EA7.ss02 = -22;
 uni1EAD.ss01.ss02 = -22;
+uni1EBF = -18;
+uni1EC1 = -18;
 };
 cdotaccent.ss01 = {
 Dcroat = 32;
@@ -82286,6 +82409,7 @@ imacron = 3;
 itilde = 4;
 uni1EF6 = -74;
 uni1EF8 = -74;
+igrave = 3;
 };
 };
 "B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9" = {
@@ -91417,6 +91541,13 @@ zcaron = -3;
 jcircumflex = 52;
 idieresis.ss01 = 70;
 gcaron = -94;
+Y = 19;
+Yacute = 19;
+Ycircumflex = 19;
+Ydieresis = 19;
+Ygrave = 19;
+uni1EF6 = 19;
+uni1EF8 = 19;
 };
 W = {
 Lslash = -34;
@@ -92169,6 +92300,7 @@ jcircumflex = 120;
 rcaron = 45;
 idieresis.ss01 = 95;
 igrave = 63;
+icircumflex = 120;
 };
 f_f.liga = {
 exclam = 13;
@@ -92417,6 +92549,7 @@ ibreve = 42;
 icircumflex = 74;
 imacron = 52;
 idieresis.ss01 = 62;
+igrave = 36;
 };
 i.loclTRK = {
 idieresis = 36;
@@ -93557,6 +93690,7 @@ i.loclTRK.ss01 = 19;
 uni1ECB.ss01 = 19;
 j.ss01 = 19;
 rcaron.ss05 = 53;
+Hbar = 10;
 };
 j = {
 comma = 0;
@@ -94850,6 +94984,7 @@ u = 7;
 y = -13;
 Dcroat = 46;
 Eth = 46;
+hbar = 10;
 };
 p = {
 exclam = -13;
@@ -98562,6 +98697,8 @@ amacron.ss02 = -45;
 uni1EA5.ss02 = -45;
 uni1EA7.ss02 = -45;
 uni1EAD.ss01.ss02 = -45;
+uni1EBF = -44;
+uni1EC1 = -44;
 };
 uhungarumlaut = {
 ibreve = 51;
@@ -99545,6 +99682,8 @@ amacron.ss02 = -45;
 uni1EA5.ss02 = -45;
 uni1EA7.ss02 = -45;
 uni1EAD.ss01.ss02 = -45;
+uni1EBF = -44;
+uni1EC1 = -44;
 };
 uni1EEB = {
 hbar = 20;
@@ -99560,6 +99699,8 @@ amacron.ss02 = -45;
 uni1EA5.ss02 = -45;
 uni1EA7.ss02 = -45;
 uni1EAD.ss01.ss02 = -45;
+uni1EBF = -44;
+uni1EC1 = -44;
 };
 uni1EED = {
 hbar = 20;
@@ -99575,6 +99716,8 @@ amacron.ss02 = -45;
 uni1EA5.ss02 = -45;
 uni1EA7.ss02 = -45;
 uni1EAD.ss01.ss02 = -45;
+uni1EBF = -44;
+uni1EC1 = -44;
 };
 uni1EEF = {
 hbar = 20;
@@ -99590,6 +99733,8 @@ amacron.ss02 = -45;
 uni1EA5.ss02 = -45;
 uni1EA7.ss02 = -45;
 uni1EAD.ss01.ss02 = -45;
+uni1EBF = -44;
+uni1EC1 = -44;
 };
 uni1EF1 = {
 hbar = 20;
@@ -99605,6 +99750,8 @@ amacron.ss02 = -45;
 uni1EA5.ss02 = -45;
 uni1EA7.ss02 = -45;
 uni1EAD.ss01.ss02 = -45;
+uni1EBF = -44;
+uni1EC1 = -44;
 };
 uni1EAD.ss01 = {
 icircumflex = 27;
@@ -99981,6 +100128,7 @@ imacron = -2;
 };
 ydieresis = {
 imacron = -2;
+itilde = -2;
 };
 ydieresis.ss01 = {
 imacron = -2;
@@ -108861,6 +109009,14 @@ uni1EC1 = -26;
 uni2082 = -45;
 zcaron = -17;
 gcaron = -38;
+Y = 10;
+Yacute = 10;
+Ycircumflex = 10;
+Ydieresis = 10;
+Ygrave = 10;
+uni1EF4 = 10;
+uni1EF6 = 10;
+uni1EF8 = 10;
 };
 W = {
 Lslash = -10;
@@ -109186,6 +109342,7 @@ uni0162 = -82;
 uni021A = -82;
 uni1EF6 = -70;
 uni1EF8 = -70;
+igrave = -2;
 };
 ccedilla = {
 parenright = -34;
@@ -109493,7 +109650,7 @@ ecaron = 23;
 edieresis = 34;
 egrave = 69;
 emacron = 53;
-f = 16;
+f = 45;
 hbar = 107;
 hcircumflex = 59;
 i = 59;
@@ -109540,10 +109697,10 @@ uni1EDD = 59;
 uni1EE1 = 28;
 uni1EEB = 46;
 uni1EEF = 15;
-uni1EF7 = 31;
+uni1EF7 = 52;
 uni1EF9 = 65;
 utilde = 15;
-ycircumflex = 34;
+ycircumflex = 53;
 ydieresis = 61;
 ygrave = 96;
 uni1EB7.ss01 = 34;
@@ -109578,12 +109735,45 @@ ldot.ss01.ss04 = 59;
 f_f.liga = 16;
 f_f_i.liga = 16;
 f_f_l.liga = 16;
-fi = 16;
-fl = 16;
+fi = 45;
+fl = 45;
 fl.ss04 = 16;
 f_f_l.liga.ss04 = 16;
 ordfeminine = 75;
 ordmasculine = 79;
+dotlessi = 14;
+idieresis = 13;
+uni0237 = 14;
+kra = 26;
+nacute = 14;
+ncaron = 14;
+ntilde = 14;
+eng = 14;
+p = 14;
+r = 14;
+racute = 14;
+germandbls = 57;
+tbar = 41;
+tcaron = 45;
+uni0146 = 14;
+uni0157 = 14;
+uni0163 = 45;
+uni021B = 45;
+uni1EF5 = 53;
+v = 43;
+w = 49;
+wacute = 49;
+wcircumflex = 49;
+wdieresis = 49;
+wgrave = 49;
+x = 41;
+y = 53;
+yacute = 53;
+z = 33;
+zacute = 33;
+zdotaccent = 33;
+uni03BC = 18;
+pi = 43;
 };
 dcroat = {
 i = 0;
@@ -110063,6 +110253,7 @@ logicalnot = 53;
 parenright = -28;
 question = -2;
 rcaron = 0;
+igrave = 6;
 };
 i.loclTRK = {
 idieresis = 6;
@@ -110618,6 +110809,13 @@ uni1EB7.ss01.ss02 = 19;
 uni1EB7.ss02 = 18;
 uni1EDD = 16;
 zcaron = 38;
+idieresis = 93;
+germandbls = 17;
+uni1EF5 = 11;
+uni1EF7 = 11;
+y = 11;
+yacute = 11;
+ycircumflex = 11;
 };
 lcaron.ss04 = {
 a = 0;
@@ -111494,6 +111692,7 @@ scaron = -6;
 uni1EC8 = -51;
 uni1ECA = -51;
 uni1ECA.ss01 = -51;
+omacron = -11;
 };
 rcaron.ss05 = {
 a = 0;
@@ -111973,6 +112172,7 @@ parenright = -2;
 period.ss01 = -37;
 quotedbl = 0;
 quotedblright = -3;
+igrave = 12;
 };
 uni1ED7 = {
 parenright = -25;
@@ -112902,6 +113102,7 @@ imacron = -2;
 itilde = -2;
 uni1EF6 = -44;
 uni1EF8 = -44;
+igrave = 9;
 };
 };
 "DE16639F-02D9-40F6-995B-45753FE85645" = {
@@ -121084,18 +121285,22 @@ itilde = 14;
 Eacute = {
 Lslash = -23;
 itilde = 14;
+imacron = 22;
 };
 Ecaron = {
 Lslash = -23;
 itilde = 14;
+imacron = 22;
 };
 Edieresis = {
 Lslash = -23;
 itilde = 14;
+imacron = 22;
 };
 Egrave = {
 Lslash = -23;
 itilde = 14;
+imacron = 22;
 };
 Eogonek = {
 C = -13;
@@ -121119,6 +121324,7 @@ j = 14;
 uni0237 = 14;
 jcircumflex = 14;
 j.ss01 = 14;
+imacron = 22;
 };
 Euro = {
 comma = -10;
@@ -121298,6 +121504,7 @@ itilde = 19;
 uni0237 = 13;
 jcircumflex = 13;
 idieresis.ss01 = 14;
+imacron = 26;
 };
 J = {
 greater = 28;
@@ -121806,6 +122013,13 @@ uni1EC1 = -19;
 uni2082 = -44;
 zcaron = -12;
 gcaron = -35;
+Y = 2;
+Yacute = 2;
+Ycircumflex = 2;
+Ydieresis = 2;
+Ygrave = 2;
+uni1EF6 = 2;
+uni1EF8 = 2;
 };
 W = {
 Lslash = -11;
@@ -122499,6 +122713,7 @@ ordmasculine = 12;
 r.ss05 = 0;
 idieresis.ss01 = 27;
 igrave = 5;
+icircumflex = 17;
 };
 f_f.liga = {
 exclam = 10;
@@ -122724,6 +122939,7 @@ question = -2;
 rcaron = 0;
 icircumflex = 12;
 imacron = 17;
+igrave = 6;
 };
 i.loclTRK = {
 idieresis = 20;
@@ -122825,6 +123041,7 @@ uni1ED5 = 5;
 uni1ED7 = 5;
 uni1ED9 = 5;
 uni1ED9.ss01 = 5;
+ibreve = 10;
 };
 idieresis = {
 Idieresis = 57;
@@ -123132,6 +123349,18 @@ ldot.ss04 = 19;
 ldot.ss01.ss04 = 19;
 ordfeminine = 41;
 ordmasculine = 47;
+IJ = 30;
+Iacute = 30;
+Ibreve = 30;
+Icircumflex = 30;
+Idieresis = 30;
+Idotaccent = 30;
+Igrave = 30;
+Imacron = 30;
+Iogonek = 30;
+Itilde = 30;
+uni1EC8 = 30;
+uni1ECA = 30;
 };
 infinity = {
 bracketright = -61;
@@ -124767,6 +124996,7 @@ uni1ECA = -43;
 uni1ECA.ss01 = -43;
 uni1EF6 = -36;
 uni1EF8 = -36;
+omacron = -7;
 };
 rcaron.ss05 = {
 a = 0;
@@ -125667,18 +125897,22 @@ quotesingle = -61;
 };
 Ebreve = {
 itilde = 14;
+imacron = 22;
 };
 Ecircumflex = {
 itilde = 14;
+imacron = 22;
 };
 Edotaccent = {
 itilde = 14;
+imacron = 22;
 };
 Emacron = {
 Imacron.ss06 = 23;
 Itilde.ss06 = 19;
 itilde = 14;
 Jcircumflex = 2;
+imacron = 22;
 };
 Ibreve = {
 idieresis = 13;
@@ -125710,6 +125944,7 @@ idieresis.ss01 = 14;
 };
 OE = {
 itilde = 14;
+imacron = 20;
 };
 Wacute = {
 idieresis = 15;
@@ -125791,19 +126026,24 @@ itilde = 14;
 };
 uni1EB8 = {
 itilde = 14;
+imacron = 22;
 };
 uni1EBA = {
 itilde = 14;
+imacron = 22;
 };
 uni1EBC = {
 Imacron.ss06 = 16;
 itilde = 14;
+imacron = 22;
 };
 uni1EBE = {
 itilde = 14;
+imacron = 22;
 };
 uni1EC0 = {
 itilde = 14;
+imacron = 22;
 };
 uni1EC2 = {
 Idieresis.ss06 = 20;
@@ -125816,12 +126056,15 @@ Omacron = -14;
 Scaron = -6;
 Zcaron = 2;
 uni1ED6 = -14;
+imacron = 22;
 };
 uni1EC4 = {
 itilde = 14;
+imacron = 22;
 };
 uni1EC6 = {
 itilde = 14;
+imacron = 22;
 };
 uni1EC8 = {
 idieresis = 13;
@@ -126057,6 +126300,8 @@ amacron.ss02 = -8;
 uni1EA5.ss02 = -8;
 uni1EA7.ss02 = -8;
 uni1EAD.ss01.ss02 = -8;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 uhungarumlaut = {
 ibreve = 17;
@@ -126088,6 +126333,8 @@ amacron.ss02 = -8;
 uni1EA5.ss02 = -8;
 uni1EA7.ss02 = -8;
 uni1EAD.ss01.ss02 = -8;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 uni1EEB = {
 hbar = 11;
@@ -126100,6 +126347,8 @@ amacron.ss02 = -8;
 uni1EA5.ss02 = -8;
 uni1EA7.ss02 = -8;
 uni1EAD.ss01.ss02 = -8;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 uni1EED = {
 hbar = 11;
@@ -126112,6 +126361,8 @@ amacron.ss02 = -8;
 uni1EA5.ss02 = -8;
 uni1EA7.ss02 = -8;
 uni1EAD.ss01.ss02 = -8;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 uni1EEF = {
 hbar = 11;
@@ -126124,6 +126375,8 @@ amacron.ss02 = -8;
 uni1EA5.ss02 = -8;
 uni1EA7.ss02 = -8;
 uni1EAD.ss01.ss02 = -8;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 uni1EF1 = {
 hbar = 11;
@@ -126136,6 +126389,8 @@ amacron.ss02 = -8;
 uni1EA5.ss02 = -8;
 uni1EA7.ss02 = -8;
 uni1EAD.ss01.ss02 = -8;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 i.loclTRK.ss01 = {
 idieresis = 13;
@@ -134590,6 +134845,7 @@ imacron = 59;
 itilde = 40;
 jcircumflex = 68;
 idieresis.ss01 = 62;
+Rcaron = 10;
 };
 Edieresis = {
 Lslash = -19;
@@ -134610,6 +134866,7 @@ imacron = 59;
 itilde = 40;
 jcircumflex = 68;
 idieresis.ss01 = 62;
+uni1EC0 = 11;
 };
 Egrave = {
 Lslash = -31;
@@ -135124,6 +135381,7 @@ j.ss01 = 28;
 uni1EB5.ss02 = 28;
 uni1EAB.ss02 = 18;
 lacute.ss04 = 43;
+Ydieresis = 11;
 };
 K = {
 G = -38;
@@ -135751,6 +136009,11 @@ i.loclTRK.ss01 = 16;
 uni1ECB.ss01 = 16;
 j.ss01 = 16;
 rcaron.ss05 = 23;
+W = 10;
+Wacute = 10;
+Wcircumflex = 10;
+Wdieresis = 10;
+Wgrave = 10;
 };
 Oslash = {
 T = 0;
@@ -136179,6 +136442,13 @@ zcaron = 0;
 jcircumflex = 58;
 idieresis.ss01 = 69;
 gcaron = -28;
+Y = 4;
+Yacute = 4;
+Ycircumflex = 4;
+Ydieresis = 4;
+Ygrave = 4;
+uni1EF6 = 4;
+uni1EF8 = 4;
 };
 W = {
 Lslash = -33;
@@ -136336,6 +136606,7 @@ aacute = {
 parenright = -45;
 imacron = 13;
 idieresis.ss01 = 13;
+idieresis = 12;
 };
 abreve = {
 parenright = -45;
@@ -136731,11 +137002,12 @@ adieresis.ss02 = 11;
 amacron.ss02 = 14;
 rcaron.ss05 = 35;
 adieresis.ss01.ss02 = 14;
+napostrophe = 10;
 };
 dcroat = {
 i = 8;
 i.ss01 = 9;
-igrave = 26;
+igrave = 38;
 itilde = 76;
 u = 2;
 uhorn = 2;
@@ -136768,6 +137040,26 @@ uni1EAD.ss02 = 12;
 uni1EA7.ss02 = 16;
 uni1EAD.ss01.ss02 = 12;
 ordmasculine = 16;
+S = 10;
+Sacute = 10;
+Scaron = 10;
+Scedilla = 10;
+Scircumflex = 10;
+V = 10;
+W = 11;
+Wacute = 11;
+Wcircumflex = 11;
+Wdieresis = 11;
+Wgrave = 11;
+Y = 12;
+Yacute = 12;
+Ycircumflex = 12;
+Ydieresis = 12;
+Ygrave = 12;
+uni0218 = 10;
+uni1EF4 = 12;
+uni1EF6 = 12;
+uni1EF8 = 12;
 };
 divide = {
 Y = -57;
@@ -136840,9 +137132,9 @@ icircumflex = 39;
 idieresis = 27;
 imacron = 30;
 jcircumflex = 39;
-Tcaron = -71;
-uni0162 = -71;
-uni021A = -71;
+Tcaron = -61;
+uni0162 = -61;
+uni021A = -61;
 };
 edieresis = {
 T = -17;
@@ -137036,6 +137328,7 @@ jcircumflex = 76;
 rcaron = 19;
 idieresis.ss01 = 76;
 igrave = 17;
+icircumflex = 76;
 };
 f_f.liga = {
 exclam = 9;
@@ -137284,6 +137577,7 @@ ibreve = 27;
 icircumflex = 70;
 idieresis.ss01 = 64;
 imacron = 58;
+igrave = 15;
 };
 i.loclTRK = {
 idieresis = 55;
@@ -138084,6 +138378,11 @@ ydieresis.ss01.ss02 = 42;
 ldot.ss01.ss04 = 54;
 ordfeminine = 61;
 ordmasculine = 71;
+egrave = 10;
+f = 10;
+longs = 10;
+fi = 10;
+fl = 10;
 };
 idieresis.ss01 = {
 b = 54;
@@ -140434,6 +140733,7 @@ imacron = 74;
 itilde = 53;
 jcircumflex = 83;
 idieresis.ss01 = 59;
+ibreve = 10;
 };
 oslash = {
 a = 8;
@@ -141211,6 +141511,9 @@ ldot.ss04 = 15;
 rcaron.ss05 = 40;
 adieresis.ss01.ss02 = 19;
 ldot.ss01.ss04 = 15;
+B = 12;
+uni1E9E = 12;
+omacron = 12;
 };
 rcaron.ss05 = {
 a = 0;
@@ -142561,6 +142864,7 @@ i.loclTRK.ss01 = 23;
 uni1ECB.ss01 = 23;
 j.ss01 = 23;
 rcaron.ss05 = 29;
+X = 10;
 };
 uni1ED7 = {
 parenright = -41;
@@ -142631,6 +142935,11 @@ i.loclTRK.ss01 = 16;
 uni1ECB.ss01 = 16;
 j.ss01 = 16;
 rcaron.ss05 = 23;
+W = 10;
+Wacute = 10;
+Wcircumflex = 10;
+Wdieresis = 10;
+Wgrave = 10;
 };
 uni1EDC = {
 I = 22;
@@ -142683,6 +142992,11 @@ i.loclTRK.ss01 = 16;
 uni1ECB.ss01 = 16;
 j.ss01 = 16;
 rcaron.ss05 = 23;
+W = 10;
+Wacute = 10;
+Wcircumflex = 10;
+Wdieresis = 10;
+Wgrave = 10;
 };
 uni1EDE = {
 I = 22;
@@ -142733,6 +143047,11 @@ i.loclTRK.ss01 = 16;
 uni1ECB.ss01 = 16;
 j.ss01 = 16;
 rcaron.ss05 = 23;
+W = 10;
+Wacute = 10;
+Wcircumflex = 10;
+Wdieresis = 10;
+Wgrave = 10;
 };
 uni1EE0 = {
 I = 22;
@@ -142781,6 +143100,11 @@ i.loclTRK.ss01 = 16;
 uni1ECB.ss01 = 16;
 j.ss01 = 16;
 rcaron.ss05 = 23;
+W = 10;
+Wacute = 10;
+Wcircumflex = 10;
+Wdieresis = 10;
+Wgrave = 10;
 };
 uni1EE2 = {
 C = 23;
@@ -142833,6 +143157,11 @@ i.loclTRK.ss01 = 16;
 uni1ECB.ss01 = 16;
 j.ss01 = 16;
 rcaron.ss05 = 23;
+W = 10;
+Wacute = 10;
+Wcircumflex = 10;
+Wdieresis = 10;
+Wgrave = 10;
 };
 uni1EE2.ss01 = {
 I = 22;
@@ -143924,6 +144253,8 @@ imacron = 59;
 itilde = 40;
 jcircumflex = 68;
 idieresis.ss01 = 62;
+uni1EBE = 10;
+uni1EC0 = 12;
 };
 Gbreve = {
 idieresis = 40;
@@ -145459,6 +145790,7 @@ itilde = 39;
 jcircumflex = 67;
 uni1EC9 = 14;
 idieresis.ss01 = 61;
+Zcaron = 10;
 };
 ldot = {
 Dcroat = 18;
@@ -145508,6 +145840,7 @@ uni1EF5.ss02 = 11;
 ygrave.ss02 = 11;
 ydieresis.ss01.ss02 = 11;
 uni1EF5.ss01.ss02 = 11;
+ordmasculine = 10;
 };
 otilde = {
 imacron = 12;
@@ -145582,6 +145915,8 @@ uni1EA5.ss02 = -2;
 uni1EA7.ss02 = -2;
 amacron.ss02 = -15;
 uni1EAD.ss01.ss02 = -6;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 uhungarumlaut = {
 Y = 13;
@@ -145819,6 +146154,7 @@ ldot.ss04 = 20;
 rcaron.ss05 = 45;
 adieresis.ss01.ss02 = 24;
 ldot.ss01.ss04 = 20;
+ydieresis = 11;
 };
 uni1EAB = {
 icircumflex = 36;
@@ -145867,10 +146203,10 @@ icircumflex = 39;
 idieresis = 27;
 imacron = 30;
 jcircumflex = 39;
-T = -71;
-Tcaron = -71;
-uni0162 = -71;
-uni021A = -71;
+T = -61;
+Tcaron = -61;
+uni0162 = -61;
+uni021A = -61;
 };
 uni1ED1 = {
 icircumflex = 31;
@@ -145920,6 +146256,7 @@ uni1EF5.ss02 = 11;
 ygrave.ss02 = 11;
 ydieresis.ss01.ss02 = 11;
 uni1EF5.ss01.ss02 = 11;
+ordmasculine = 10;
 };
 uni1EDD = {
 Dcroat = 13;
@@ -145951,6 +146288,7 @@ uni1EF5.ss02 = 11;
 ygrave.ss02 = 11;
 ydieresis.ss01.ss02 = 11;
 uni1EF5.ss01.ss02 = 11;
+ordmasculine = 10;
 };
 uni1EDF = {
 Dcroat = 13;
@@ -145982,6 +146320,7 @@ uni1EF5.ss02 = 11;
 ygrave.ss02 = 11;
 ydieresis.ss01.ss02 = 11;
 uni1EF5.ss01.ss02 = 11;
+ordmasculine = 10;
 };
 uni1EE1 = {
 Dcroat = 13;
@@ -146013,6 +146352,7 @@ uni1EF5.ss02 = 11;
 ygrave.ss02 = 11;
 ydieresis.ss01.ss02 = 11;
 uni1EF5.ss01.ss02 = 11;
+ordmasculine = 10;
 };
 uni1EE3 = {
 Dcroat = 13;
@@ -146044,6 +146384,7 @@ uni1EF5.ss02 = 11;
 ygrave.ss02 = 11;
 ydieresis.ss01.ss02 = 11;
 uni1EF5.ss01.ss02 = 11;
+ordmasculine = 10;
 };
 uni1EE9 = {
 hbar = 27;
@@ -146060,6 +146401,8 @@ uni1EA5.ss02 = -2;
 uni1EA7.ss02 = -2;
 amacron.ss02 = -15;
 uni1EAD.ss01.ss02 = -6;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 uni1EEB = {
 hbar = 27;
@@ -146076,6 +146419,8 @@ uni1EA5.ss02 = -2;
 uni1EA7.ss02 = -2;
 amacron.ss02 = -15;
 uni1EAD.ss01.ss02 = -6;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 uni1EED = {
 hbar = 27;
@@ -146092,6 +146437,8 @@ uni1EA5.ss02 = -2;
 uni1EA7.ss02 = -2;
 amacron.ss02 = -15;
 uni1EAD.ss01.ss02 = -6;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 uni1EEF = {
 hbar = 27;
@@ -146108,6 +146455,8 @@ uni1EA5.ss02 = -2;
 uni1EA7.ss02 = -2;
 amacron.ss02 = -15;
 uni1EAD.ss01.ss02 = -6;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 uni1EF1 = {
 hbar = 27;
@@ -146124,6 +146473,8 @@ uni1EA5.ss02 = -2;
 uni1EA7.ss02 = -2;
 amacron.ss02 = -15;
 uni1EAD.ss01.ss02 = -6;
+uni1EBF = -4;
+uni1EC1 = -4;
 };
 ydieresis = {
 icircumflex = 34;
@@ -146146,6 +146497,7 @@ idieresis = 52;
 imacron = 55;
 itilde = 11;
 idieresis.ss01 = 55;
+igrave = 11;
 };
 uni1EB7.ss01 = {
 idieresis.ss01 = 12;
@@ -155319,6 +155671,13 @@ uni1EC1 = -58;
 uni2082 = -102;
 zcaron = -55;
 gcaron = -73;
+Y = 20;
+Yacute = 20;
+Ycircumflex = 20;
+Ydieresis = 20;
+Ygrave = 20;
+uni1EF6 = 20;
+uni1EF8 = 20;
 };
 W = {
 Lslash = -44;
@@ -156828,6 +157187,24 @@ idieresis.ss01 = 80;
 j.ss01 = 11;
 ordfeminine = 20;
 ordmasculine = 17;
+I = 19;
+IJ = 19;
+Iacute = 19;
+Ibreve = 19;
+Icircumflex = 19;
+Idieresis = 19;
+Idotaccent = 19;
+Igrave = 19;
+Imacron = 19;
+Iogonek = 19;
+Itilde = 19;
+T = 24;
+Tbar = 24;
+Tcaron = 24;
+uni0162 = 24;
+uni021A = 24;
+uni1EC8 = 19;
+uni1ECA = 19;
 };
 j = {
 comma = 13;
@@ -157996,6 +158373,7 @@ uni1EEE = 13;
 uni1EF0 = 13;
 uni1EF0.ss01 = 13;
 zcaron = -7;
+omacron = -9;
 };
 rcaron.ss05 = {
 a = -14;
@@ -159290,6 +159668,8 @@ icircumflex = 74;
 idieresis = 14;
 itilde = 67;
 jcircumflex = 75;
+uni1EBF = -2;
+uni1EC1 = -2;
 };
 uni1EE9 = {
 hbar = 39;
@@ -159298,6 +159678,8 @@ icircumflex = 74;
 idieresis = 14;
 itilde = 67;
 jcircumflex = 75;
+uni1EBF = -2;
+uni1EC1 = -2;
 };
 uni1EEB = {
 hbar = 39;
@@ -159306,6 +159688,8 @@ icircumflex = 74;
 idieresis = 14;
 itilde = 67;
 jcircumflex = 75;
+uni1EBF = -2;
+uni1EC1 = -2;
 };
 uni1EED = {
 hbar = 39;
@@ -159314,6 +159698,8 @@ icircumflex = 74;
 idieresis = 14;
 itilde = 67;
 jcircumflex = 75;
+uni1EBF = -2;
+uni1EC1 = -2;
 };
 uni1EEF = {
 hbar = 39;
@@ -159322,6 +159708,8 @@ icircumflex = 74;
 idieresis = 14;
 itilde = 67;
 jcircumflex = 75;
+uni1EBF = -2;
+uni1EC1 = -2;
 };
 uni1EF1 = {
 hbar = 39;
@@ -159330,6 +159718,8 @@ icircumflex = 74;
 idieresis = 14;
 itilde = 67;
 jcircumflex = 75;
+uni1EBF = -2;
+uni1EC1 = -2;
 };
 i.loclTRK.ss01 = {
 imacron = 67;
@@ -159532,6 +159922,7 @@ imacron = 18;
 itilde = 16;
 uni1EF6 = -76;
 uni1EF8 = -76;
+igrave = 16;
 };
 };
 "60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3" = {
@@ -168513,6 +168904,13 @@ uni1EC1 = -65;
 uni2082 = -105;
 zcaron = -39;
 gcaron = -75;
+Y = 22;
+Yacute = 22;
+Ycircumflex = 22;
+Ydieresis = 22;
+Ygrave = 22;
+uni1EF6 = 22;
+uni1EF8 = 22;
 };
 W = {
 Lslash = -40;
@@ -169219,6 +169617,7 @@ ibreve = 50;
 jcircumflex = 32;
 idieresis.ss01 = 44;
 igrave = 57;
+icircumflex = 30;
 };
 f_f.liga = {
 exclam = 15;
@@ -169447,6 +169846,7 @@ question = -2;
 rcaron = 5;
 icircumflex = 27;
 imacron = 27;
+igrave = 8;
 };
 i.loclTRK = {
 idieresis = 10;
@@ -171515,6 +171915,7 @@ uni1EEE = 10;
 uni1EF0 = 10;
 uni1EF0.ss01 = 10;
 zcaron = -6;
+omacron = -5;
 };
 rcaron.ss05 = {
 a = -8;
@@ -173187,6 +173588,8 @@ amacron.ss02 = -16;
 uni1EA5.ss02 = -16;
 uni1EA7.ss02 = -16;
 uni1EAD.ss01.ss02 = -16;
+uni1EBF = -14;
+uni1EC1 = -14;
 };
 uhungarumlaut = {
 ibreve = 13;
@@ -173239,6 +173642,8 @@ amacron.ss02 = -16;
 uni1EA5.ss02 = -16;
 uni1EA7.ss02 = -16;
 uni1EAD.ss01.ss02 = -16;
+uni1EBF = -14;
+uni1EC1 = -14;
 };
 uni1EEB = {
 hbar = 17;
@@ -173252,6 +173657,8 @@ amacron.ss02 = -16;
 uni1EA5.ss02 = -16;
 uni1EA7.ss02 = -16;
 uni1EAD.ss01.ss02 = -16;
+uni1EBF = -14;
+uni1EC1 = -14;
 };
 uni1EED = {
 hbar = 17;
@@ -173265,6 +173672,8 @@ amacron.ss02 = -16;
 uni1EA5.ss02 = -16;
 uni1EA7.ss02 = -16;
 uni1EAD.ss01.ss02 = -16;
+uni1EBF = -14;
+uni1EC1 = -14;
 };
 uni1EEF = {
 hbar = 17;
@@ -173278,6 +173687,8 @@ amacron.ss02 = -16;
 uni1EA5.ss02 = -16;
 uni1EA7.ss02 = -16;
 uni1EAD.ss01.ss02 = -16;
+uni1EBF = -14;
+uni1EC1 = -14;
 };
 uni1EF1 = {
 hbar = 17;
@@ -173291,6 +173702,8 @@ amacron.ss02 = -16;
 uni1EA5.ss02 = -16;
 uni1EA7.ss02 = -16;
 uni1EAD.ss01.ss02 = -16;
+uni1EBF = -14;
+uni1EC1 = -14;
 };
 i.loclTRK.ss01 = {
 icircumflex = 23;
@@ -173467,6 +173880,16 @@ imacron = 13;
 itilde = 11;
 uni1EF6 = -79;
 uni1EF8 = -79;
+igrave = 12;
+};
+Zacute = {
+ibreve = 10;
+};
+Zcaron = {
+ibreve = 10;
+};
+Zdotaccent = {
+ibreve = 10;
 };
 };
 "FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71" = {
@@ -182635,6 +183058,13 @@ zcaron = 0;
 gcaron = -48;
 jcircumflex = 50;
 idieresis.ss01 = 77;
+Y = 28;
+Yacute = 28;
+Ycircumflex = 28;
+Ydieresis = 28;
+Ygrave = 28;
+uni1EF6 = 28;
+uni1EF8 = 28;
 };
 W = {
 Lslash = -31;
@@ -183385,6 +183815,7 @@ rcaron = 60;
 idieresis.ss01 = 100;
 rcaron.ss05 = 24;
 igrave = 53;
+icircumflex = 117;
 };
 f_f.liga = {
 exclam = 22;
@@ -183629,6 +184060,7 @@ ibreve = 47;
 icircumflex = 72;
 imacron = 54;
 idieresis.ss01 = 68;
+igrave = 30;
 };
 i.loclTRK = {
 idieresis = 37;
@@ -184985,7 +185417,7 @@ omacron = 13;
 udieresis = 2;
 uhungarumlaut = 2;
 umacron = 2;
-uni1EBF = 13;
+uni1EBF = 23;
 uni1ED1 = 13;
 uni1ED3 = 13;
 uni1ED5 = 13;
@@ -186779,6 +187211,8 @@ uni1EEE = 2;
 uni1EF0 = 2;
 uni1EF0.ss01 = 2;
 zcaron = -5;
+uni1EF4 = 11;
+omacron = 6;
 };
 rcaron.ss05 = {
 a = 8;
@@ -189919,6 +190353,8 @@ amacron.ss02 = -57;
 uni1EA5.ss02 = -57;
 uni1EA7.ss02 = -57;
 uni1EAD.ss01.ss02 = -57;
+uni1EBF = -43;
+uni1EC1 = -43;
 };
 uhungarumlaut = {
 ibreve = 55;
@@ -190229,6 +190665,8 @@ amacron.ss02 = -57;
 uni1EA5.ss02 = -57;
 uni1EA7.ss02 = -57;
 uni1EAD.ss01.ss02 = -57;
+uni1EBF = -43;
+uni1EC1 = -43;
 };
 uni1EEB = {
 hbar = 13;
@@ -190244,6 +190682,8 @@ amacron.ss02 = -57;
 uni1EA5.ss02 = -57;
 uni1EA7.ss02 = -57;
 uni1EAD.ss01.ss02 = -57;
+uni1EBF = -43;
+uni1EC1 = -43;
 };
 uni1EED = {
 hbar = 13;
@@ -190259,6 +190699,8 @@ amacron.ss02 = -57;
 uni1EA5.ss02 = -57;
 uni1EA7.ss02 = -57;
 uni1EAD.ss01.ss02 = -57;
+uni1EBF = -43;
+uni1EC1 = -43;
 };
 uni1EEF = {
 hbar = 13;
@@ -190274,6 +190716,8 @@ amacron.ss02 = -57;
 uni1EA5.ss02 = -57;
 uni1EA7.ss02 = -57;
 uni1EAD.ss01.ss02 = -57;
+uni1EBF = -43;
+uni1EC1 = -43;
 };
 uni1EF1 = {
 hbar = 13;
@@ -190289,6 +190733,8 @@ amacron.ss02 = -57;
 uni1EA5.ss02 = -57;
 uni1EA7.ss02 = -57;
 uni1EAD.ss01.ss02 = -57;
+uni1EBF = -43;
+uni1EC1 = -43;
 };
 cdotaccent.ss01 = {
 Dcroat = 28;
@@ -190526,6 +190972,9 @@ Ydieresis.ss01 = -85;
 Ygrave = -85;
 uni1EF6 = -85;
 uni1EF8 = -85;
+};
+ydieresis = {
+itilde = -2;
 };
 };
 };
