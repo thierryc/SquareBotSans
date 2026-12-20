@@ -1,5 +1,39 @@
 # Square Bot Sans publication review
 
+## 2.011 · 20 December 2026
+
+The ZIP contains 48 desktop OTFs, 48 static WOFF2s, the three-axis TTF and its WOFF2, both PDF specimens, credits, the OFL, checks and a manifest. The italic design remains in development.
+
+All 102 repository fonts passed OpenType Sanitizer and the release checks. HarfBuzz verified 43 lowercase and 70 uppercase small-cap inputs per font. Both sharp S characters use the same small cap. Across 162 file and variation combinations, small-cap ĳ and Ĳ matched the outlines and spacing of I and J together. The static build uses the final rounded advances of the individual letters to avoid one-unit discrepancies.
+
+| Offline FontBakery 1.1.0 profile | Pass | Warn | Fail | Fatal or error |
+| --- | ---: | ---: | ---: | ---: |
+| Universal, normal width OTF | 1088 | 34 | 0 | 0 |
+| Universal, condensed OTF | 1087 | 35 | 0 | 0 |
+| Universal, expanded OTF | 1090 | 32 | 0 | 0 |
+| OpenType, three-axis public TTF | 47 | 0 | 0 | 0 |
+| Google Fonts, paired candidates | 340 | 9 | 2 | 0 |
+
+The static warnings cover long production names, unreachable alternates and math symbol widths. See the individual reports inside the ZIP.
+
+### Google Fonts candidates
+
+The separate Roman and Italic files use **Squarebot Sans**. They remain outside the ZIP and have not been submitted. Fontspector 1.7.4 recorded 243 passes, 34 warnings, 15 informational results, 82 skips and no failures, fatal results or errors offline. The seven previous failures related to small caps, width metadata and the ExtraLight Italic instance are resolved.
+
+FontBakery checks combinations of STAT labels as well as named instances. It flagged 20 combinations per file in `name/family_and_style_max_length`. For example, “Squarebot Sans Condensed ExtraLight” uses 35 characters against a 31-character limit. Review Windows menu compatibility and the width labels with the Google Fonts team before submission. The direct download uses its own naming and axis settings.
+
+| Fontspector warnings | Count | Review |
+| --- | ---: | --- |
+| Alternate carons | 8 | Inspect the side carons in ď, ľ and ť and related forms. |
+| Sidebearings | 5 | Proof the Catalan middle dot, double acute and combining stroke at the reported positions. |
+| Separator glyphs | 4 | Review the spacing characters required for web use. |
+| Soft dots | 2 | Check accents above i and j for retained dots. |
+| Contour counts and alignment | 3 | Inspect I forms and points near alignment zones. |
+| Ligature carets | 2 | Test cursor movement through ligatures. |
+| WWS flags | 2 | Check family grouping by weight, width and slope. |
+| Unreachable glyphs and long names | 4 | Audit access to alternates and legacy production name lengths. |
+| Language and subset coverage | 4 | Check auxiliary characters and code points outside declared web subsets. |
+
 ## 2.010 · December 2026
 
 The public download contains 48 desktop OTFs, their 48 WOFF2 counterparts and one three-axis TTF/WOFF2 pair. The native variable intermediates and the two Google Fonts candidates stay in the repository. Italic designs remain under development.

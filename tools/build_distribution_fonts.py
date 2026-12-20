@@ -9,6 +9,7 @@ This script creates the two public distribution tracks used by this repo:
 
 from __future__ import annotations
 
+import argparse
 from copy import deepcopy
 from pathlib import Path
 from shutil import copy2
@@ -45,14 +46,15 @@ LOCAL_WOFF2 = ROOT / "fonts" / "variable" / "SquareBotSans[ital,wdth,wght].woff2
 
 GF_ROMAN_TTF = ROOT / "fonts" / "googlefonts" / "SquareBotSans[wdth,wght].ttf"
 GF_ITALIC_TTF = ROOT / "fonts" / "googlefonts" / "SquareBotSans-Italic[wdth,wght].ttf"
-GF_STAGING_ROMAN_TTF = GF_STAGING_DIR / GF_ROMAN_TTF.name
-GF_STAGING_ITALIC_TTF = GF_STAGING_DIR / GF_ITALIC_TTF.name
 
-VERSION = "2.010"
+VERSION = "2.011"
 FAMILY = "Square Bot Sans"
 LOCAL_FAMILY = FAMILY
-GF_FAMILY = FAMILY
-PS_FAMILY = "SquareBotSans"
+# The standard ExtraLight Italic style must fit the 32-character combined name.
+GF_FAMILY = "Squarebot Sans"
+GF_PS_FAMILY = GF_FAMILY.replace(" ", "")
+GF_STAGING_ROMAN_TTF = GF_STAGING_DIR / f"{GF_PS_FAMILY}[wdth,wght].ttf"
+GF_STAGING_ITALIC_TTF = GF_STAGING_DIR / f"{GF_PS_FAMILY}-Italic[wdth,wght].ttf"
 COPYRIGHT = "Copyright 2024 The Square Bot Sans Project Authors (https://github.com/thierryc/SquareBotSans)"
 LICENSE = (
     "This Font Software is licensed under the SIL Open Font License, "
@@ -66,7 +68,13 @@ LOCAL_WIDTH_VALUES = [
     (120, "Expanded", 0),
 ]
 GF_WIDTH_RANGE = (75, 100, 125)
-GF_WIDTH_VALUES = [(100, "Normal", 0x2)]
+GF_WIDTH_VALUES = [
+    (75, "Condensed", 0),
+    (87.5, "SemiCondensed", 0),
+    (100, "Normal", 0x2),
+    (112.5, "SemiExpanded", 0),
+    (125, "Expanded", 0),
+]
 WEIGHT_VALUES = [
     (200, "ExtraLight"),
     (300, "Light"),
@@ -188,7 +196,8 @@ def _set_basic_names(
     family: str = LOCAL_FAMILY,
 ) -> None:
     full_name = f"{family} {style}"
-    ps_name = f"{PS_FAMILY}-{postscript_suffix}"
+    ps_family = family.replace(" ", "")
+    ps_name = f"{ps_family}-{postscript_suffix}"
 
     _set_name(font, 0, COPYRIGHT)
     _set_head_version(font)
@@ -205,7 +214,7 @@ def _set_basic_names(
     _set_name(font, 14, "https://openfontlicense.org")
     _set_name(font, 16, family)
     _set_name(font, 17, style)
-    _set_name(font, 25, PS_FAMILY if style == "Regular" else f"{PS_FAMILY}{style}")
+    _set_name(font, 25, ps_family if style == "Regular" else f"{ps_family}{style}")
 
 
 def _set_style_bits(font: TTFont, italic: bool) -> None:
@@ -247,7 +256,7 @@ def _stat_axes(
     include_italic_axis: bool,
     italic_value: int | None,
     *,
-    width_values: list[tuple[int, str, int]],
+    width_values: list[tuple[float, str, int]],
 ) -> list[dict]:
     axes: list[dict] = [
         {
@@ -292,7 +301,7 @@ def _rebuild_stat(
     include_italic_axis: bool,
     italic_value: int | None,
     *,
-    width_values: list[tuple[int, str, int]],
+    width_values: list[tuple[float, str, int]],
 ) -> None:
     if "STAT" in font:
         del font["STAT"]
@@ -319,7 +328,7 @@ def _filter_gf_instances(font: TTFont, italic: bool) -> None:
             match.flags = 0
         style_name = "Italic" if italic and weight == 400 else f"{name} Italic" if italic else name
         match.subfamilyNameID = _add_name(font, style_name)
-        match.postscriptNameID = _add_name(font, PS_FAMILY + "-" + style_name.replace(" ", ""))
+        match.postscriptNameID = _add_name(font, GF_PS_FAMILY + "-" + style_name.replace(" ", ""))
         match.coordinates = {"wdth": 100.0, "wght": float(weight)}
         instances.append(match)
     font["fvar"].instances = instances
@@ -642,17 +651,11 @@ def _save_woff2(ttf_path: Path, woff2_path: Path) -> None:
     font.save(woff2_path)
 
 
-def _local_source_font() -> TTFont:
-    font = TTFont(LOCAL_SOURCE_VF)
+def _source_font(path: Path) -> TTFont:
+    font = TTFont(path)
     if "avar" in font:
         del font["avar"]
     return font
-
-
-def _gf_source_font() -> TTFont:
-    # Use the Glyphs-exported source VF for both distribution tracks so the
-    # Google Fonts split keeps the same outline deltas as the local VF.
-    return _local_source_font()
 
 
 def normalize_source_exports() -> None:
@@ -662,8 +665,8 @@ def normalize_source_exports() -> None:
     _save_woff2(LOCAL_SOURCE_VF, LOCAL_SOURCE_WOFF2)
 
 
-def build_local() -> None:
-    font = instantiateVariableFont(_local_source_font(), {"wdth": (80, 100, 120)}, inplace=False)
+def build_local(source: Path = LOCAL_SOURCE_VF, output: Path = LOCAL_TTF.parent) -> None:
+    font = instantiateVariableFont(_source_font(source), {"wdth": (80, 100, 120)}, inplace=False)
     _prepare_font(font, "Regular", "Regular", italic=False)
     _rename_local_instances(font)
     _rebuild_stat(
@@ -672,41 +675,31 @@ def build_local() -> None:
         italic_value=None,
         width_values=LOCAL_WIDTH_VALUES,
     )
-    _save_ttf(font, LOCAL_TTF)
-    _expand_glyf_bounds(LOCAL_TTF)
-    _save_woff2(LOCAL_TTF, LOCAL_WOFF2)
+    ttf = output / LOCAL_TTF.name
+    _save_ttf(font, ttf)
+    _expand_glyf_bounds(ttf)
+    _save_woff2(ttf, output / LOCAL_WOFF2.name)
 
 
-def build_googlefonts() -> None:
-    roman = instantiateVariableFont(
-        _gf_source_font(), {"ital": 0, "wdth": GF_WIDTH_RANGE}, inplace=False
-    )
-    _prepare_google_font(roman, "Regular", "Regular", italic=False)
-    _filter_gf_instances(roman, italic=False)
-    _rebuild_stat(
-        roman,
-        include_italic_axis=True,
-        italic_value=0,
-        width_values=GF_WIDTH_VALUES,
-    )
-    _save_ttf(roman, GF_ROMAN_TTF)
-    _fix_nonhinting(GF_ROMAN_TTF)
-
-    italic = instantiateVariableFont(
-        _gf_source_font(), {"ital": 1, "wdth": GF_WIDTH_RANGE}, inplace=False
-    )
-    _prepare_google_font(italic, "Italic", "Italic", italic=True)
-    _filter_gf_instances(italic, italic=True)
-    _rebuild_stat(
-        italic,
-        include_italic_axis=True,
-        italic_value=1,
-        width_values=GF_WIDTH_VALUES,
-    )
-    _save_ttf(italic, GF_ITALIC_TTF)
-    _fix_nonhinting(GF_ITALIC_TTF)
-
-    stage_googlefonts()
+def build_googlefonts(source: Path = LOCAL_SOURCE_VF, output: Path | None = None) -> None:
+    # Pin ital on fresh copies of the full export, before the site's width restriction.
+    for italic, style, repo_path, staged in (
+        (False, "Regular", GF_ROMAN_TTF, GF_STAGING_ROMAN_TTF),
+        (True, "Italic", GF_ITALIC_TTF, GF_STAGING_ITALIC_TTF),
+    ):
+        path = repo_path if output is None else output / staged.name
+        font = instantiateVariableFont(
+            _source_font(source), {"ital": int(italic), "wdth": GF_WIDTH_RANGE}, inplace=False
+        )
+        _prepare_google_font(font, style, style, italic=italic)
+        _filter_gf_instances(font, italic=italic)
+        _rebuild_stat(font, True, int(italic), width_values=GF_WIDTH_VALUES)
+        _save_ttf(font, path)
+        _fix_nonhinting(path)
+    if output is None:
+        stage_googlefonts()
+    else:
+        _stage_support_files(output)
 
 
 def stage_googlefonts() -> None:
@@ -715,18 +708,37 @@ def stage_googlefonts() -> None:
     GF_STAGING_DIR.mkdir(parents=True, exist_ok=True)
     copy2(GF_ROMAN_TTF, GF_STAGING_ROMAN_TTF)
     copy2(GF_ITALIC_TTF, GF_STAGING_ITALIC_TTF)
+    _stage_support_files(GF_STAGING_DIR)
+
+
+def _stage_support_files(output: Path) -> None:
+    # Metadata maps the repository filenames to the catalog filenames.
     for support_file in GF_SUPPORT_FILES:
-        if support_file.exists():
-            copy2(support_file, GF_STAGING_DIR / support_file.name)
+        copy2(support_file, output / support_file.name)
     for support_dir in GF_SUPPORT_DIRS:
         if support_dir.exists():
-            target = GF_STAGING_DIR / support_dir.name
+            target = output / support_dir.name
             if target.exists():
                 shutil.rmtree(target)
             shutil.copytree(support_dir, target)
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source-vf", type=Path, help="Native three-axis Glyphs TTF export")
+    parser.add_argument("--output-dir", type=Path, help="Build both tracks in a new directory")
+    args = parser.parse_args()
+    if args.source_vf and not args.output_dir:
+        parser.error("--source-vf requires --output-dir for an isolated build")
+    if args.output_dir:
+        source = args.source_vf or LOCAL_SOURCE_VF
+        if not source.is_file():
+            parser.error(f"Native VF not found: {source}")
+        args.output_dir.mkdir(parents=True, exist_ok=False)
+        build_local(source, args.output_dir / "variable")
+        build_googlefonts(source, args.output_dir / "googlefonts" / "squarebotsans")
+        print(f"Built both tracks in {args.output_dir}")
+        return
     if not LOCAL_SOURCE_VF.exists():
         raise SystemExit(f"Local source VF not found: {LOCAL_SOURCE_VF}")
     normalize_source_exports()

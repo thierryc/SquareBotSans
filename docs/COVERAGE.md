@@ -4,8 +4,8 @@ Square Bot Sans focuses on Latin-script typography with broad pan-European and V
 
 Current source inventory from Glyphs MCP:
 
-- 960 glyphs total
-- 922 exporting glyphs
+- 1,000 glyphs total
+- 960 exporting glyphs
 - 574 glyphs with a primary Unicode value, of which 558 export
 - Uppercase, lowercase, accents, small caps, punctuation, figures, currency symbols, math symbols, arrows, marks, stylistic alternates, and ligatures
 

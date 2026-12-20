@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 2.011 - 2026-12-20
+
+- Added small-cap coverage for 43 lowercase and 70 uppercase inputs, including Vietnamese tone marks, accented letters, ligatures and sharp S. Both ß and ẞ use the small-cap sharp S.
+- Reused the localized dotted I for Turkish small caps and kept the two-part IJ across all twelve masters.
+- Kept the Square Bot Sans three-axis variable font for direct downloads. The two Google Fonts candidates use Squarebot Sans with separate Roman and Italic files, standard style names and five width labels.
+- Refreshed 48 desktop styles, their WOFF2 counterparts and both specimen sizes. The source now contains 1,000 glyphs, of which 960 export.
+
 ## 2.010 - 2026-12-19
 
 - Adjusted Latin spacing across all 12 masters using Spacecraft 2, preserving the H, O, n and o controls.

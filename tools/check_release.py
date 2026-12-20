@@ -9,7 +9,7 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 
-from build_distribution_fonts import ROOT, VERSION, FAMILY
+from build_distribution_fonts import ROOT, VERSION, FAMILY, GF_FAMILY
 
 
 def shape(face, string, features):
@@ -20,6 +20,22 @@ def shape(face, string, features):
     gids = [g.codepoint for g in buf.glyph_infos]
     assert 0 not in gids, string
     return gids, sum(p.x_advance for p in buf.glyph_positions)
+
+
+# Inputs that lacked small-cap substitutions in 2.010.
+SMALL_CAPS = {
+    "smcp": "æďđðęħĸľŀłŉŋŏøœþßŧťģấầẩẫắằẳẵếềểễốồổỗﬁﬂμπƒℓµ",
+    "c2sc": "ÆĎĐÐĘĦİĽĿŁŊŎØŒÞẞŦŤĢĶĻŅŖŢȘȚẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỴỶỸ",
+}
+
+
+def check_small_caps(face):
+    for tag, characters in SMALL_CAPS.items():
+        for char in characters:
+            plain = shape(face, char, {tag: False})[0]
+            small = shape(face, char, {tag: True})[0]
+            assert plain != small, (tag, char)
+    assert shape(face, "ß", {"smcp": True}) == shape(face, "ẞ", {"c2sc": True})
 
 
 def check_ij(font, face, location):
@@ -49,10 +65,11 @@ def validate(path, output):
     names = font["name"]
     assert names.getDebugName(5).startswith("Version " + VERSION)
     assert abs(font["head"].fontRevision - float(VERSION)) < 0.0001
-    assert names.getDebugName(6) and len(font.getGlyphOrder()) == 922
+    assert names.getDebugName(6) and len(font.getGlyphOrder()) == 960
     assert font.getGlyphOrder()[0] == ".notdef"
     if "VF-Regular" not in path.name:
-        assert names.getDebugName(1).startswith(FAMILY)
+        expected = GF_FAMILY if path.parent.name == "googlefonts" else FAMILY
+        assert names.getDebugName(1).startswith(expected)
     arrow = DecomposingRecordingPen(font.getGlyphSet())
     font.getGlyphSet()[font.getBestCmap()[0x2195]].draw(arrow)
     assert len(arrow.value) >= 10
@@ -63,6 +80,7 @@ def validate(path, output):
     shape(face, "AVATAR Țară Tiếng Việt A\u0301", {})
     for string, tag in [("->", "dlig"), ("0", "zero"), ("abc", "smcp")]:
         assert shape(face, string, {tag: False}) != shape(face, string, {tag: True}), tag
+    check_small_caps(face)
     locations = [{}]
     if "fvar" in font:
         axes = {a.axisTag: a for a in font["fvar"].axes}
@@ -71,6 +89,21 @@ def validate(path, output):
         assert (axes["wght"].minValue, axes["wght"].maxValue) == (200, 900)
         wd = axes["wdth"]
         assert (wd.minValue, wd.maxValue) == ((75, 125) if gf else (80, 120))
+        if gf:
+            italic = "Italic" in path.name
+            assert bool(font["OS/2"].fsSelection & 1) == italic
+            instances = font["fvar"].instances
+            assert len(instances) == 8
+            styles = [names.getDebugName(i.subfamilyNameID) for i in instances]
+            assert ("ExtraLight Italic" if italic else "ExtraLight") in styles
+            assert all(len(f"{GF_FAMILY} {style}") <= 32 for style in styles)
+            stat = font["STAT"].table
+            tags = [a.AxisTag for a in stat.DesignAxisRecord.Axis]
+            widths = {v.Value for v in stat.AxisValueArray.AxisValue if tags[v.AxisIndex] == "wdth"}
+            assert widths == {75, 87.5, 100, 112.5, 125}
+        elif "VF-Regular" not in path.name:
+            assert len(font["fvar"].instances) == 48
+            assert (axes["ital"].minValue, axes["ital"].maxValue) == (0, 1)
         for weight, width in [(200, wd.minValue), (900, wd.minValue), (200, wd.maxValue),
                               (900, wd.maxValue), (550, 107), (400, 100)]:
             for italic in ([None] if gf else [0, 1]):
@@ -99,6 +132,7 @@ def main():
                 assert pairs[path.stem] == name
             total += count
     assert len(pairs) == 48
+    print(f"PASS {sum(map(len, SMALL_CAPS.values()))} small-cap inputs per font")
     print(f"PASS {len(files)} fonts, {len(pairs)} static pairs, {total} IJ location checks")
 
 

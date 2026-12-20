@@ -4,9 +4,9 @@ metrics:
   descender: -167
   x_height: 515-546
 counts:
-  glyphs: 960
-  exporting_glyphs: 922
-  non_exporting_glyphs: 38
+  glyphs: 1000
+  exporting_glyphs: 960
+  non_exporting_glyphs: 40
   unicode_encoded_glyphs: 574
   masters: 12
   instances: 49

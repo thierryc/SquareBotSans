@@ -1,24 +1,24 @@
-name: "Square Bot Sans"
+name: "Squarebot Sans"
 designer: "Thierry Charbonnel"
 license: "OFL"
 category: "SANS_SERIF"
 date_added: "2026-05-07"
 fonts {
-  name: "Square Bot Sans"
+  name: "Squarebot Sans"
   style: "normal"
   weight: 400
-  filename: "SquareBotSans[wdth,wght].ttf"
-  post_script_name: "SquareBotSans-Regular"
-  full_name: "Square Bot Sans Regular"
+  filename: "SquarebotSans[wdth,wght].ttf"
+  post_script_name: "SquarebotSans-Regular"
+  full_name: "Squarebot Sans Regular"
   copyright: "Copyright 2024 The Square Bot Sans Project Authors (https://github.com/thierryc/SquareBotSans)"
 }
 fonts {
-  name: "Square Bot Sans"
+  name: "Squarebot Sans"
   style: "italic"
   weight: 400
-  filename: "SquareBotSans-Italic[wdth,wght].ttf"
-  post_script_name: "SquareBotSans-Italic"
-  full_name: "Square Bot Sans Italic"
+  filename: "SquarebotSans-Italic[wdth,wght].ttf"
+  post_script_name: "SquarebotSans-Italic"
+  full_name: "Squarebot Sans Italic"
   copyright: "Copyright 2024 The Square Bot Sans Project Authors (https://github.com/thierryc/SquareBotSans)"
 }
 subsets: "latin"
@@ -41,11 +41,11 @@ source {
   config_yaml: "sources/config.yaml"
   files {
     source_file: "fonts/googlefonts/SquareBotSans[wdth,wght].ttf"
-    dest_file: "SquareBotSans[wdth,wght].ttf"
+    dest_file: "SquarebotSans[wdth,wght].ttf"
   }
   files {
     source_file: "fonts/googlefonts/SquareBotSans-Italic[wdth,wght].ttf"
-    dest_file: "SquareBotSans-Italic[wdth,wght].ttf"
+    dest_file: "SquarebotSans-Italic[wdth,wght].ttf"
   }
   files {
     source_file: "OFL.txt"

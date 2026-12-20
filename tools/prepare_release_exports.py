@@ -21,17 +21,18 @@ def prepare_static(path, vf):
     wi, left = widths[I]
     advance = wi + widths[J][0]
     top = font["CFF "].cff.topDictIndex[0]
-    if widths[IJ][0] == wi:
-        chars = top.CharStrings
-        old = chars[IJ]
-        pen = T2CharStringPen(advance - old.private.nominalWidthX, None)
-        gs = font.getGlyphSet()
-        gs[I].draw(pen)
-        gs[J].draw(TransformPen(pen, (1, 0, 0, 1, wi, 0)))
-        chars[IJ] = pen.getCharString(old.private, old.globalSubrs)
-        widths[IJ] = (advance, left)
-    elif widths[IJ][0] != advance:
+    # Glyphs rounds the interpolated composite and its parts independently.
+    # Build the CFF outline from the final letters at their rounded advances.
+    if abs(widths[IJ][0] - advance) > 1:
         raise ValueError(f"Review IJ metrics in {path}")
+    chars = top.CharStrings
+    old = chars[IJ]
+    pen = T2CharStringPen(advance - old.private.nominalWidthX, None)
+    gs = font.getGlyphSet()
+    gs[I].draw(pen)
+    gs[J].draw(TransformPen(pen, (1, 0, 0, 1, wi, 0)))
+    chars[IJ] = pen.getCharString(old.private, old.globalSubrs)
+    widths[IJ] = (advance, left)
     # Glyphs overlap removal sometimes drops the shaft or encodes a seac
     # composite. Resolve the native VF's two rotated arrows at this style.
     weight = font["OS/2"].usWeightClass

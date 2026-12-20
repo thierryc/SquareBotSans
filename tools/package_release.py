@@ -7,7 +7,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 from build_distribution_fonts import ROOT, VERSION, FAMILY, LOCAL_TTF, LOCAL_WOFF2
 
-RELEASE_DATE = "2026-12-19"
+RELEASE_DATE = "2026-12-20"
 OUT = ROOT / "dist"
 PAPERS = ["specimen-squarebot-sans.pdf", "specimen-squarebot-sans-letter.pdf"]
 
@@ -34,7 +34,13 @@ Source and CSS: https://github.com/thierryc/SquareBotSans/tree/v{VERSION}
 """.encode()
     for key in ["universal", "universalCondensed", "universalExpanded", "opentype", "validate-final"]:
         text = (ROOT / "build" / (key + ".txt")).read_text()
-        assert ("PASS 102 fonts" if key == "validate-final" else "ERROR: 0 FATAL: 0 FAIL: 0") in text
+        if key == "validate-final":
+            assert "PASS 102 fonts, 48 static pairs, 162 IJ location checks" in text
+            assert "PASS 113 small-cap inputs per font" in text
+        else:
+            # FontBakery may put each counter on its own line.
+            assert "ERROR: 0 FATAL: 0 FAIL: 0 " in " ".join(text.split()) + " ", key
+            assert "DONE!" in text and not re.search(r"Result: (ERROR|FATAL|FAIL)", text), key
         assert not re.search(r"/Users/|/private/tmp", text)
         data["checks/" + key + ".txt"] = text.encode()
     hashes = {k: sha256(v).hexdigest() for k, v in sorted(data.items())}

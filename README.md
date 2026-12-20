@@ -2,9 +2,9 @@
 
 Square Bot Sans is a squared, technical sans serif type family derived from Hubot Sans and extended as a multi-axis Glyphs source. The current source supports width, weight, and italic axes, with static Condensed, Normal, and Expanded families plus a variable font build.
 
-[Download Square Bot Sans 2.010](https://github.com/thierryc/SquareBotSans/releases/download/v2.010/squarebot-2.010.zip) · [Try the family at AP.CX](https://ap.cx/fonts/squarebot/) · [Release checks](docs/PUBLICATION_REVIEW.md)
+[Download Square Bot Sans 2.011](https://github.com/thierryc/SquareBotSans/releases/download/v2.011/squarebot-2.011.zip) · [Try the family at AP.CX](https://ap.cx/fonts/squarebot/) · [Release checks](docs/PUBLICATION_REVIEW.md)
 
-Version 2.010 revises spacing and kerning across all 12 masters, restores the small-cap IJ and corrects the up-down arrow in static fonts. The italic remains under active development.
+Version 2.011 extends small caps across Latin and Vietnamese, including sharp S, dotted I and accented forms. The italic remains under active development.
 
 ![Square Bot Sans poster](documentation/article/squarebot-sans-poster.png)
 
@@ -53,11 +53,11 @@ Variable font example:
 }
 ```
 
-Google Fonts candidate CSS uses separate Roman and Italic files:
+The Google Fonts candidates use the shorter family name **Squarebot Sans** to fit the ExtraLight Italic style within the 32-character limit. Use them as a linked pair.
 
 ```css
 @font-face {
-  font-family: "Square Bot Sans";
+  font-family: "Squarebot Sans";
   src: url("./fonts/googlefonts/SquareBotSans[wdth,wght].ttf") format("truetype-variations");
   font-weight: 200 900;
   font-stretch: 75% 125%;
@@ -65,7 +65,7 @@ Google Fonts candidate CSS uses separate Roman and Italic files:
 }
 
 @font-face {
-  font-family: "Square Bot Sans";
+  font-family: "Squarebot Sans";
   src: url("./fonts/googlefonts/SquareBotSans-Italic[wdth,wght].ttf") format("truetype-variations");
   font-weight: 200 900;
   font-stretch: 75% 125%;
@@ -81,7 +81,7 @@ The checked-in static release assets currently include upright and italic OTF an
 - `SquareBotSansCondensed`: ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold, Black, plus matching Italics
 - `SquareBotSansExpanded`: ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold, Black, plus matching Italics
 
-The local/GitHub variable release keeps width and weight interpolation, with italic presented as the two available positions: `ital` 0 and `ital` 1. The Google Fonts candidate build follows Google Fonts practice by splitting Roman and Italic variable TTFs and using `ital` only for STAT/style linking.
+The local/GitHub variable release keeps width and weight interpolation, with a continuous `ital` axis from 0 to 1. The Google Fonts candidate build follows Google Fonts practice by splitting Roman and Italic variable TTFs and using `ital` only for STAT/style linking.
 
 ## Source
 
@@ -89,13 +89,13 @@ Open `sources/SquareBotSans.glyphspackage` in Glyphs. Do not edit package files 
 
 Current live source inventory:
 
-- Release target: 2.010
-- Glyphs source version: 2.010 currently reported by Glyphs.
+- Release target: 2.011
+- Glyphs source version: 2.011 currently reported by Glyphs.
 - UPM: 1000
 - Axes: `wdth`, `wght`, `ital`
 - Masters: 12
 - Instances: 49
-- Glyphs: 960 total, 922 exporting, 574 encoded
+- Glyphs: 1,000 total, 960 exporting, 574 encoded
 - OpenType features: `aalt`, `ccmp`, `locl`, `numr`, `dnom`, `frac`, `ordn`, `pnum`, `tnum`, `zero`, `c2sc`, `smcp`, `case`, `dlig`, `liga`, `ss01`, `ss02`, `ss03`, `ss04`, `ss05`, `ss06`
 - Discretionary ligatures include technical/code operators such as `<-`, `->`, `=>`, `=<`, `!=`, `>=`, `<=`, `<>`, `<|`, and `|>`.
 
