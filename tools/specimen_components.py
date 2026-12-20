@@ -80,7 +80,7 @@ def page_shell(number: int, title: str, content: str, classes: str = "") -> str:
             "header_center": header.get("center", metadata.get("handle", "@ap.cx")),
             "content": content,
             "footer_left": footer.get("left", metadata.get("foundry", "Another Planet Creative Experience")),
-            "footer_center": footer.get("center", metadata.get("version", "v2.008")),
+            "footer_center": footer.get("center", metadata.get("version", "v2.010")),
             "page_number": "__PAGE_NUMBER__",
             "total_pages": "__TOTAL_PAGES__",
         },
@@ -228,7 +228,7 @@ def alternate_board(items: list[tuple[str, str]], feature_tags: tuple[str, ...],
     board_class = f"glyph-board alternate-board {classes}".strip()
     return f"""
       <div class="{board_class}">
-        {"".join(alternate_cell(mark, name, feature_tags) for mark, name in items)}
+        {"".join(alternate_cell(mark, name, feature_tags) for mark, name in items).lstrip()}
       </div>"""
 
 
@@ -415,7 +415,7 @@ def technical_specs_content() -> str:
         ),
         tech_block(
             "Glyph production",
-            f"<p>{e(counts.get('glyphs', 947))} glyphs total<br>{e(counts.get('exporting_glyphs', 909))} exporting / {e(counts.get('non_exporting_glyphs', 38))} non-exporting<br>{e(counts.get('unicode_encoded_glyphs', 574))} Unicode-encoded glyphs<br>All glyphs include 12 production layers</p>",
+            f"<p>{e(counts.get('glyphs', 960))} glyphs total<br>{e(counts.get('exporting_glyphs', 922))} exporting / {e(counts.get('non_exporting_glyphs', 38))} non-exporting<br>{e(counts.get('unicode_encoded_glyphs', 574))} Unicode-encoded glyphs<br>All glyphs include 12 production layers</p>",
         ),
         tech_block(
             "SIL Font",
@@ -430,7 +430,7 @@ def technical_specs_content() -> str:
     return current_templates().render(
         "pages/technical-specifications.html",
         {
-            "technical_title": f"{metadata.get('family', 'Square Bot Sans')} {metadata.get('version', 'v2.008')}",
+            "technical_title": f"{metadata.get('family', 'Square Bot Sans')} {metadata.get('version', 'v2.010')}",
             "language_list": e(language_list),
             "technical_sections": "".join(sections),
         },
@@ -468,7 +468,7 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
             label_value("Designed for", "Sci-fi display", "Title systems, signage, and identity scale")
             + label_value("Masters", "12", "Condensed and expanded extremes across three weights and two styles")
             + label_value("Instances", "49 exporting", "Static family map for production delivery")
-            + label_value("Glyph system", "947 glyphs", "Latin, symbols, numerals, marks, and technical punctuation")
+            + label_value("Glyph system", "960 glyphs", "Latin, symbols, numerals, marks, and technical punctuation")
             + """
               </div>
             </div>
@@ -489,13 +489,13 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
               <div class="diagnostic-grid">
                 """
             + stat_card("Family", "SquareBot Sans", "Squared technical sans")
-            + stat_card("Version", current_metadata().get("version", "v2.008").lstrip("v"), "UPM 1000")
+            + stat_card("Version", current_metadata().get("version", "v2.010").lstrip("v"), "UPM 1000")
             + stat_card("Production", "49 instances", "Active/exporting")
             + stat_card("Design Space", "3 axes", "wdth / wght / ital")
             + stat_card("Metrics", "729 / 729 / -167", "Ascender / cap height / descender")
-            + stat_card("Glyph System", "947 total", "909 exporting / 38 non-exporting")
+            + stat_card("Glyph System", "960 total", "922 exporting / 38 non-exporting")
             + stat_card("Unicode", "574 encoded", "Latin plus marks and symbols")
-            + stat_card("Layers", "11,364", "947 glyphs x 12 masters")
+            + stat_card("Layers", "11,520", "960 glyphs x 12 masters")
             + """
               </div>
             </div>
@@ -643,7 +643,7 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
         ("Core Typography", "kern, liga, case", "Implemented in the current export. calt is not present."),
         ("Numerals", "tnum, pnum, zero, frac, numr, dnom, ordn", "Implemented numeral features. zero maps zero to zero.slash; lnum and onum are not present in current export."),
         ("Position", "numr, dnom, ordn", "Used for fractions and ordinals. sups/subs are not present in current export."),
-        ("Stylistic Sets", "ss01-ss04", "Functional in the current variable font export."),
+        ("Stylistic Sets", "ss01-ss06", "Functional in the current variable font export."),
         ("Symbols", "arrows, math, separators, marks", "Glyph coverage plus mark/mkmk positioning in GPOS."),
     ]
     pages.append(
@@ -668,9 +668,9 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
             )
             + """
               <div class="feature-card muted-card">
-                <div class="label">Not presented as active features</div>
-                <div class="feature-tags">ss05-ss16 / lnum / onum / sups / subs</div>
-                <p>These labels appeared in the creative brief, but are not functional tags in the inspected variable WOFF2.</p>
+                <div class="label">Small caps</div>
+                <div class="feature-tags">smcp / c2sc</div>
+                <p>Use smcp for lowercase and c2sc for capitals. Both support the Dutch IJ.</p>
               </div>
             </div>
             """,
@@ -702,10 +702,9 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
     )
 
     ss_cards = [
-        ("SS01", "Alternate a + rounded punctuation", "area grid: [a07]?", "area grid: [a07]?", '"ss01" 1', "OFF / default a", "ON / ss01 a"),
-        ("SS02", "Alternate l / fl forms", "low orbital flight", "low orbital flight", '"ss02" 1', "OFF / default l", "ON / ss02 l"),
-        ("SS03", "Compact r forms", "rare reactor corridor", "rare reactor corridor", '"ss03" 1', "OFF / default r", "ON / compact r"),
-        ("SS04", "Code zero + technical I/J", "O0 I1 / JIG / INDEX", "O0 I1 / JIG / INDEX", '"ss04" 1', "OFF / default zero/I/J", "ON / ss04 zero/I/J"),
+        (row["tag"], row["name"], row["sample"], row["sample"],
+         f'"{row["tag"].lower()}" 1', "OFF / default", "ON / alternate")
+        for row in current_data()["features"]["stylistic_sets"]
     ]
     pages.append(
         page_shell(
@@ -739,15 +738,15 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
                 <strong>Orbital index</strong>
               </div>
               <div class="story-row" style='font-feature-settings:"ss01" 1; font-variation-settings:"wdth" 90, "wght" 900, "ital" 0;'>
-                <span class="label">SS01 ALT A / ROUND PUNCT.</span>
-                <strong>Area: [a07]?</strong>
+                <span class="label">SS01 ROUND DOTS</span>
+                <strong>Jitter: [ij07]?</strong>
               </div>
-              <div class="story-row" style='font-feature-settings:"ss02" 1; font-variation-settings:"wdth" 120, "wght" 760, "ital" 0;'>
-                <span class="label">SS02 ALT L / FL</span>
+              <div class="story-row" style='font-feature-settings:"ss04" 1; font-variation-settings:"wdth" 120, "wght" 760, "ital" 0;'>
+                <span class="label">SS04 ALT L / FL</span>
                 <strong>Low orbital flight</strong>
               </div>
-              <div class="story-row" style='font-feature-settings:"ss03" 1, "ss04" 1; font-variation-settings:"wdth" 100, "wght" 420, "ital" 1;'>
-                <span class="label">SS03 COMPACT R / SS04 I/J</span>
+              <div class="story-row" style='font-feature-settings:"ss05" 1, "ss06" 1; font-variation-settings:"wdth" 100, "wght" 420, "ital" 1;'>
+                <span class="label">SS05 COMPACT R / SS06 I</span>
                 <strong>JIG rare corridor</strong>
               </div>
             </div>
@@ -944,58 +943,36 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
     )
 
     # Stylistic-set substitutions read from Glyphs App OpenType features via MCP.
-    ss01_alternates = [
-        ("Ặ", "uni1EB6.ss01"), ("Ậ", "uni1EAC.ss01"), ("Ä", "Adieresis.ss01"), ("Ạ", "uni1EA0.ss01"), ("Ċ", "Cdotaccent.ss01"), ("Ệ", "uni1EC6.ss01"), ("Ë", "Edieresis.ss01"), ("Ė", "Edotaccent.ss01"), ("Ẹ", "uni1EB8.ss01"), ("Ġ", "Gdotaccent.ss01"), ("Ï", "Idieresis.ss01"), ("İ", "Idotaccent.ss01"), ("Ị", "uni1ECA.ss01"), ("Ŀ", "Ldot.ss01"), ("Ộ", "uni1ED8.ss01"),
-        ("Ö", "Odieresis.ss01"), ("Ọ", "uni1ECC.ss01"), ("Ợ", "uni1EE2.ss01"), ("Q", "Q.ss01"), ("Ü", "Udieresis.ss01"), ("Ụ", "uni1EE4.ss01"), ("Ừ", "uni1EF0.ss01"), ("Ẅ", "Wdieresis.ss01"), ("Ÿ", "Ydieresis.ss01"), ("Ỵ", "uni1EF4.ss01"), ("Ż", "Zdotaccent.ss01"), ("a", "a.ss01"), ("á", "aacute.ss01"), ("ă", "abreve.ss01"), ("ắ", "uni1EAF.ss01"),
-        ("ặ", "uni1EB7.ss01"), ("ằ", "uni1EB1.ss01"), ("ẳ", "uni1EB3.ss01"), ("ẵ", "uni1EB5.ss01"), ("â", "acircumflex.ss01"), ("ấ", "uni1EA5.ss01"), ("ậ", "uni1EAD.ss01"), ("ầ", "uni1EA7.ss01"), ("ẩ", "uni1EA9.ss01"), ("ẫ", "uni1EAB.ss01"), ("ä", "adieresis.ss01"), ("ạ", "uni1EA1.ss01"), ("à", "agrave.ss01"), ("ả", "uni1EA3.ss01"), ("ā", "amacron.ss01"),
-        ("ą", "aogonek.ss01"), ("å", "aring.ss01"), ("ã", "atilde.ss01"), ("ċ", "cdotaccent.ss01"), ("ệ", "uni1EC7.ss01"), ("ë", "edieresis.ss01"), ("ė", "edotaccent.ss01"), ("ẹ", "uni1EB9.ss01"), ("ġ", "gdotaccent.ss01"), ("i", "i.ss01"), ("ï", "idieresis.ss01"), ("ị", "uni1ECB.ss01"), ("j", "j.ss01"), ("ŀ", "ldot.ss01"), ("ộ", "uni1ED9.ss01"),
-        ("ö", "odieresis.ss01"), ("ọ", "uni1ECD.ss01"), ("ợ", "uni1EE3.ss01"), ("ü", "udieresis.ss01"), ("ụ", "uni1EE5.ss01"), ("ừ", "uni1EF1.ss01"), ("ẅ", "wdieresis.ss01"), ("y", "y.ss01"), ("ý", "yacute.ss01"), ("ŷ", "ycircumflex.ss01"), ("ÿ", "ydieresis.ss01"), ("ỵ", "uni1EF5.ss01"), ("ỳ", "ygrave.ss01"), ("ż", "zdotaccent.ss01"), (".", "period.ss01"),
-        (",", "comma.ss01"), (":", "colon.ss01"), (";", "semicolon.ss01"), ("…", "ellipsis.ss01"), ("!", "exclam.ss01"), ("¡", "exclamdown.ss01"), ("?", "question.ss01"), ("¿", "questiondown.ss01"), ("·", "periodcentered.ss01"), ("‚", "quotesinglbase.ss01"), ("„", "quotedblbase.ss01"), ("“", "quotedblleft.ss01"), ("”", "quotedblright.ss01"), ("‘", "quoteleft.ss01"), ("’", "quoteright.ss01"),
-        ("÷", "divide.ss01"),
-    ]
-    ss01_alternates = stylistic_set_group("ss01", ss01_alternates)
     pages.append(
         page_shell(
             19,
-            "Stylistic Alternates 01",
+            "Stylistic Alternates 01-03",
             """
             <div class="section-title compact-title">
-              <div class="label">OpenType Alternates / ss01</div>
-              <h2>Alternates - Stylistic Set 01</h2>
+              <div class="label">OpenType Alternates / ss01-ss03</div>
+              <h2>Round dots, alternate a and y, and Q tail</h2>
             </div>
             """
-            + alternate_focus("a", "a", "a.ss01", ("ss01",), "ss01-focus")
-            + alternate_board(ss01_alternates, ("ss01",), "ss01-board"),
+            + alternate_focus("i", "i", "i.ss01", ("ss01",), "ss01-focus")
+            + "".join(alternate_board(stylistic_set_group(tag, []), (tag,), "ss01-board")
+                      for tag in ("ss01", "ss02", "ss03")),
             "glyph-page alternate-page",
         )
     )
 
-    ss02_alternates = [
-        ("l", "l.ss02"), ("ĺ", "lacute.ss02"), ("ľ", "lcaron.ss02"), ("ļ", "uni013C.ss02"), ("ŀ", "ldot.ss02"), ("ł", "lslash.ss02"), ("ﬂ", "fl.ss02"), ("ffl", "f_f_l.liga.ss02"),
-    ]
-    ss02_alternates = stylistic_set_group("ss02", ss02_alternates)
-    ss03_alternates = [
-        ("r", "r.ss03"), ("ŕ", "racute.ss03"), ("ř", "rcaron.ss03"), ("ŗ", "uni0157.ss03"),
-    ]
-    ss03_alternates = stylistic_set_group("ss03", ss03_alternates)
-    ss04_alternates = [
-        ("0", "zero.ss04"), ("I", "I.ss04"), ("Ĳ", "IJ.ss04"), ("Í", "Iacute.ss04"), ("Ĭ", "Ibreve.ss04"), ("Î", "Icircumflex.ss04"), ("Ï", "Idieresis.ss04"), ("İ", "Idotaccent.ss04"), ("Ị", "uni1ECA.ss04"), ("Ì", "Igrave.ss04"), ("Ỉ", "uni1EC8.ss04"), ("Ī", "Imacron.ss04"), ("Į", "Iogonek.ss04"), ("Ĩ", "Itilde.ss04"),
-    ]
-    ss04_alternates = stylistic_set_group("ss04", ss04_alternates)
     pages.append(
         page_shell(
             20,
-            "Stylistic Alternates 02-04",
+            "Stylistic Alternates 04-06",
             """
             <div class="section-title compact-title">
-              <div class="label">OpenType Alternates / ss02-ss04</div>
-              <h2>Alternates - Stylistic Sets 02-04</h2>
+              <div class="label">OpenType Alternates / ss04-ss06</div>
+              <h2>Alternate l, compact r, technical I and zero</h2>
             </div>
             <div class="alternate-combo">
             """
-            + alternate_group("Stylistic Set 02", ss02_alternates, ("ss02",), "ss02-board")
-            + alternate_group("Stylistic Set 03", ss03_alternates, ("ss03",), "ss03-board")
-            + alternate_group("Stylistic Set 04", ss04_alternates, ("ss04",), "ss04-board")
+            + "".join(alternate_group("Stylistic Set " + tag[-2:], stylistic_set_group(tag, []),
+                                      (tag,), tag + "-board") for tag in ("ss04", "ss05", "ss06"))
             + """
             </div>
             """,
@@ -1047,10 +1024,10 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
     )
 
     categories = [
-        ("Letter", 612),
-        ("Symbol", 98),
-        ("Number", 90),
-        ("Punctuation", 78),
+        ("Letter", 625),
+        ("Symbol", 97),
+        ("Number", 91),
+        ("Punctuation", 79),
         ("Mark", 53),
         ("Separator", 3),
         ("Uncategorized / components", 12),
@@ -1063,7 +1040,7 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
             """
             <div class="section-title">
               <div class="label">Glyph Category Data</div>
-              <h2>947 glyphs organized by production category.</h2>
+              <h2>960 glyphs organized by production category.</h2>
             </div>
             <div class="bar-chart">
               """
@@ -1099,7 +1076,7 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
             <div class="final-grid">
               <div class="final-title">
                 <div class="label">Final Technical / SIL Font</div>
-                <h2>{e(current_metadata().get("family", "Square Bot Sans"))} {e(current_metadata().get("version", "v2.008"))}</h2>
+                <h2>{e(current_metadata().get("family", "Square Bot Sans"))} {e(current_metadata().get("version", "v2.010"))}</h2>
               </div>
               <div class="final-table">
                 <div class="final-row">
@@ -1112,7 +1089,7 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
                 </div>
                 <div class="final-row">
                   <div class="label">Export State</div>
-                  <p>12 masters / 49 active instances / 909 exporting glyphs / OpenType features verified against the live Glyphs source.</p>
+                  <p>12 masters / 49 active instances / 922 exporting glyphs / OpenType features verified against the live Glyphs source.</p>
                 </div>
                 <div class="final-row">
                   <div class="label">Foundry</div>

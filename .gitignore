@@ -17,6 +17,7 @@ reports/
 
 # Font tooling caches and generated intermediates.
 .venv/
+.venv
 .fontbakery/
 .pytest_cache/
 __pycache__/
@@ -28,6 +29,7 @@ __pycache__/
 *.backup
 *.bak
 *.autosave
+* (Autosaved).glyphspackage/
 *.glyphs~
 *.glyphspackage~
 

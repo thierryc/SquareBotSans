@@ -3,3 +3,5 @@ fonttools[woff]
 gftools
 fontmake
 glyphsLib
+uharfbuzz
+PyYAML

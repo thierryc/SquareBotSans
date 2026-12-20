@@ -2,7 +2,9 @@
 
 Square Bot Sans is a squared, technical sans serif type family derived from Hubot Sans and extended as a multi-axis Glyphs source. The current source supports width, weight, and italic axes, with static Condensed, Normal, and Expanded families plus a variable font build.
 
-This repository contains the public source package, installable release fonts, webfonts, project documentation, and contribution templates.
+[Download Square Bot Sans 2.010](https://github.com/thierryc/SquareBotSans/releases/download/v2.010/squarebot-2.010.zip) · [Try the family at AP.CX](https://ap.cx/fonts/squarebot/) · [Release checks](docs/PUBLICATION_REVIEW.md)
+
+Version 2.010 revises spacing and kerning across all 12 masters, restores the small-cap IJ and corrects the up-down arrow in static fonts. The italic remains under active development.
 
 ![Square Bot Sans poster](documentation/article/squarebot-sans-poster.png)
 
@@ -19,7 +21,7 @@ This repository contains the public source package, installable release fonts, w
 
 ## Install
 
-For desktop use, install the OTF files from `fonts/otf/`.
+For desktop use, install either the static OTFs from `fonts/otf/` or `fonts/variable/SquareBotSans[ital,wdth,wght].ttf`. The `SquareBotSansVF-Regular` files are intermediate build inputs.
 
 For web use, copy the WOFF2 files from `fonts/webfonts/` or `fonts/variable/` into your project and reference them with `@font-face`.
 
@@ -81,11 +83,9 @@ The checked-in static release assets currently include upright and italic OTF an
 
 The local/GitHub variable release keeps width and weight interpolation, with italic presented as the two available positions: `ital` 0 and `ital` 1. The Google Fonts candidate build follows Google Fonts practice by splitting Roman and Italic variable TTFs and using `ital` only for STAT/style linking.
 
-Note: the italic version of Square Bot Sans is in heavy development, and modifications may occur.
-
 ## Source
 
-Open `sources/SquareBotSans.glyphspackage` in Glyphs 3. Do not edit package files by hand. Make outline, spacing, kerning, feature, and instance changes in Glyphs so generated package data stays consistent.
+Open `sources/SquareBotSans.glyphspackage` in Glyphs. Do not edit package files by hand. Make outline, spacing, kerning, feature, and instance changes in Glyphs so generated package data stays consistent.
 
 Current live source inventory:
 
@@ -99,20 +99,9 @@ Current live source inventory:
 - OpenType features: `aalt`, `ccmp`, `locl`, `numr`, `dnom`, `frac`, `ordn`, `pnum`, `tnum`, `zero`, `c2sc`, `smcp`, `case`, `dlig`, `liga`, `ss01`, `ss02`, `ss03`, `ss04`, `ss05`, `ss06`
 - Discretionary ligatures include technical/code operators such as `<-`, `->`, `=>`, `=<`, `!=`, `>=`, `<=`, `<>`, `<|`, and `|>`.
 
-## Validation
+## Build and validation
 
-Recommended checks before release:
-
-```sh
-make build
-fontbakery check-universal --skip-network fonts/otf/*.otf fonts/variable/*.ttf fonts/googlefonts/*.ttf
-make test-googlefonts
-make test-googlefonts-local
-```
-
-`make test-googlefonts` runs the official Google Fonts profile against the ignored `build/googlefonts/squarebotsans/` staging directory. Both the local/GitHub variable release and the Google Fonts candidate use the family name `Square Bot Sans`.
-
-Also confirm that the README snippets reference files that exist and that all release fonts parse with fontTools.
+See [release instructions](docs/RELEASE.md) for native exports, static preparation, variable builds and QA. Run `make test` after preparing the release exports. It checks each width family separately, the public three-axis variable font, and the staged Google Fonts pair. Google Fonts onboarding is a separate review.
 
 ## Specimen PDF Document
 

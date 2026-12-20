@@ -526,7 +526,7 @@
       align-items: baseline;
       border-top: .35mm solid var(--line);
       padding-top: 2.3mm;
-      min-height: 25mm;
+      min-height: 20mm;
     }
 
     .ss-sample {

@@ -319,7 +319,7 @@ def _filter_gf_instances(font: TTFont, italic: bool) -> None:
             match.flags = 0
         style_name = "Italic" if italic and weight == 400 else f"{name} Italic" if italic else name
         match.subfamilyNameID = _add_name(font, style_name)
-        match.postscriptNameID = 0xFFFF
+        match.postscriptNameID = _add_name(font, PS_FAMILY + "-" + style_name.replace(" ", ""))
         match.coordinates = {"wdth": 100.0, "wght": float(weight)}
         instances.append(match)
     font["fvar"].instances = instances
@@ -500,6 +500,31 @@ def _rename_local_instances(font: TTFont) -> None:
         instance.postscriptNameID = 0xFFFF
 
 
+def _align_small_cap_ij(font: TTFont) -> None:
+    """Reconcile rounding of component advances after axis re-centering."""
+    glyph = font["glyf"]["ij.sc"]
+    if [c.glyphName for c in glyph.components] != ["i.sc", "j.sc"]:
+        raise ValueError("Expected the two small-cap components in ij.sc")
+    widths = font["hmtx"]
+    wi, left = widths["i.sc"]
+    glyph.components[1].x = wi
+    widths["ij.sc"] = (wi + widths["j.sc"][0], left)
+    # The J translation follows I. The right phantom follows both letters.
+    variations = font["gvar"].variations
+    regions = {}
+    for index, name in enumerate(("i.sc", "j.sc")):
+        for var in variations[name]:
+            origin, advance = var.coordinates[-4:-2]
+            if origin not in (None, (0, 0)):
+                raise ValueError("Unexpected origin shift for " + name)
+            key = tuple(sorted(var.axes.items()))
+            regions.setdefault(key, [0, 0])[index] += (advance or (0, 0))[0]
+    variations["ij.sc"] = [
+        TupleVariation(dict(axes), [(0, 0), (i, 0), (0, 0), (i + j, 0), (0, 0), (0, 0)])
+        for axes, (i, j) in regions.items() if i or j
+    ]
+
+
 def _prepare_font(
     font: TTFont,
     style: str,
@@ -518,6 +543,7 @@ def _prepare_font(
     _set_style_bits(font, italic)
     _set_italic_caret_slope(font, italic)
     _set_gasp(font)
+    _align_small_cap_ij(font)
     if flatten_nested_components:
         _flatten_nested_components(font)
     _add_hvar(font)
@@ -647,6 +673,7 @@ def build_local() -> None:
         width_values=LOCAL_WIDTH_VALUES,
     )
     _save_ttf(font, LOCAL_TTF)
+    _expand_glyf_bounds(LOCAL_TTF)
     _save_woff2(LOCAL_TTF, LOCAL_WOFF2)
 
 

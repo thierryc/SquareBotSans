@@ -6,7 +6,7 @@ groups:
   - name: Position
     tags: [numr, dnom, ordn]
   - name: Stylistic Sets
-    tags: [ss01, ss02, ss03, ss04]
+    tags: [ss01, ss02, ss03, ss04, ss05, ss06]
   - name: Symbols
     tags: [arrows, math, separators, technical marks]
 comparisons:
@@ -15,7 +15,9 @@ comparisons:
   - {label: Automatic fractions, off: '5/32 kg', on: '5/32 kg', tag: frac}
   - {label: Case punctuation, off: '{[(HEIGHT)]}', on: '{[(HEIGHT)]}', tag: case}
 stylistic_sets:
-  - {tag: SS01, name: Alternate a + rounded punctuation, before: 'area grid: [a07]?', after: 'area grid: [a07]?'}
-  - {tag: SS02, name: Alternate l / fl forms, before: 'low orbital flight', after: 'low orbital flight'}
-  - {tag: SS03, name: Compact r forms, before: 'rare reactor corridor', after: 'rare reactor corridor'}
-  - {tag: SS04, name: Code zero + technical I/J, before: 'O0 I1 / JIG / INDEX', after: 'O0 I1 / JIG / INDEX'}
+  - {tag: SS01, name: Round dots, sample: 'jitter: ij!?'}
+  - {tag: SS02, name: Alternate a and y, sample: 'array away'}
+  - {tag: SS03, name: Alternate Q tail, sample: 'QUARTZ'}
+  - {tag: SS04, name: Alternate l and fl, sample: 'low flight'}
+  - {tag: SS05, name: Compact r, sample: 'rare reactor'}
+  - {tag: SS06, name: Technical I and zero, sample: 'O0 I1 INDEX'}

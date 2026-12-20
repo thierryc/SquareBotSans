@@ -1,0 +1,106 @@
+"""Validate the complete Square Bot Sans binary set and small-cap IJ."""
+from io import BytesIO
+from pathlib import Path
+import subprocess
+from tempfile import TemporaryDirectory
+
+import uharfbuzz as hb
+from fontTools.pens.recordingPen import DecomposingRecordingPen
+from fontTools.pens.transformPen import TransformPen
+from fontTools.ttLib import TTFont
+
+from build_distribution_fonts import ROOT, VERSION, FAMILY
+
+
+def shape(face, string, features):
+    buf = hb.Buffer()
+    buf.add_str(string)
+    buf.guess_segment_properties()
+    hb.shape(face, buf, features)
+    gids = [g.codepoint for g in buf.glyph_infos]
+    assert 0 not in gids, string
+    return gids, sum(p.x_advance for p in buf.glyph_positions)
+
+
+def check_ij(font, face, location):
+    gs = font.getGlyphSet(location=location)
+    face.set_variations(location)
+    actual = DecomposingRecordingPen(gs)
+    expected = DecomposingRecordingPen(gs)
+    gs["ij.sc"].draw(actual)
+    gs["i.sc"].draw(expected)
+    gs["j.sc"].draw(TransformPen(expected, (1, 0, 0, 1, face.get_glyph_h_advance(font.getGlyphID("i.sc")), 0)))
+    assert len(actual.value) == len(expected.value), location
+    for (op, points), (ref_op, ref_points) in zip(actual.value, expected.value):
+        assert op == ref_op and len(points) == len(ref_points)
+        for p, ref in zip(points, ref_points):
+            assert p == ref or max(abs(a - b) for a, b in zip(p, ref)) <= 1.1, (p, ref, location)
+    for code, letters, feature in [("ĳ", "ij", "smcp"), ("Ĳ", "IJ", "c2sc")]:
+        opts = {feature: True, "kern": False}
+        gids, width = shape(face, code, opts)
+        assert gids == [font.getGlyphID("ij.sc")]
+        assert abs(width - shape(face, letters, opts)[1]) <= 1, location
+
+
+def validate(path, output):
+    assert path.stat().st_size
+    subprocess.run(["ots-sanitize", str(path), str(output)], check=True, capture_output=True)
+    font = TTFont(path)
+    names = font["name"]
+    assert names.getDebugName(5).startswith("Version " + VERSION)
+    assert abs(font["head"].fontRevision - float(VERSION)) < 0.0001
+    assert names.getDebugName(6) and len(font.getGlyphOrder()) == 922
+    assert font.getGlyphOrder()[0] == ".notdef"
+    if "VF-Regular" not in path.name:
+        assert names.getDebugName(1).startswith(FAMILY)
+    arrow = DecomposingRecordingPen(font.getGlyphSet())
+    font.getGlyphSet()[font.getBestCmap()[0x2195]].draw(arrow)
+    assert len(arrow.value) >= 10
+    data = BytesIO()
+    font.flavor = None
+    font.save(data)
+    face = hb.Font(hb.Face(data.getvalue()))
+    shape(face, "AVATAR Țară Tiếng Việt A\u0301", {})
+    for string, tag in [("->", "dlig"), ("0", "zero"), ("abc", "smcp")]:
+        assert shape(face, string, {tag: False}) != shape(face, string, {tag: True}), tag
+    locations = [{}]
+    if "fvar" in font:
+        axes = {a.axisTag: a for a in font["fvar"].axes}
+        gf = path.parent.name == "googlefonts"
+        assert set(axes) == ({"wdth", "wght"} if gf else {"wdth", "wght", "ital"})
+        assert (axes["wght"].minValue, axes["wght"].maxValue) == (200, 900)
+        wd = axes["wdth"]
+        assert (wd.minValue, wd.maxValue) == ((75, 125) if gf else (80, 120))
+        for weight, width in [(200, wd.minValue), (900, wd.minValue), (200, wd.maxValue),
+                              (900, wd.maxValue), (550, 107), (400, 100)]:
+            for italic in ([None] if gf else [0, 1]):
+                loc = {"wdth": width, "wght": weight}
+                if italic is not None:
+                    loc["ital"] = italic
+                locations.append(loc)
+    for loc in locations:
+        check_ij(font, face, loc)
+    return names.getDebugName(6), len(locations)
+
+
+def main():
+    files = sorted(p for p in (ROOT / "fonts").rglob("*") if p.suffix in {".ttf", ".otf", ".woff2"})
+    assert len(files) == 102
+    pairs = {}
+    total = 0
+    with TemporaryDirectory() as temp:
+        for path in files:
+            print("Checking", path.relative_to(ROOT), flush=True)
+            name, count = validate(path, Path(temp) / "sanitized.font")
+            if path.suffix == ".otf":
+                assert path.stem == name
+                pairs[path.stem] = name
+            if path.parent.name == "webfonts":
+                assert pairs[path.stem] == name
+            total += count
+    assert len(pairs) == 48
+    print(f"PASS {len(files)} fonts, {len(pairs)} static pairs, {total} IJ location checks")
+
+
+if __name__ == "__main__":
+    main()

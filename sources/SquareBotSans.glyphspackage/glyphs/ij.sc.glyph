@@ -5,205 +5,181 @@ layers = (
 layerId = "6932EABA-00D8-4526-96D6-87ADD7AC589E";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (98,0);
-ref = uni0307;
-},
-{
-pos = (98,0);
-ref = uni0307;
+alignment = -1;
+pos = (307,0);
+ref = j.sc;
 }
 );
-width = 307;
+width = 552;
 },
 {
 layerId = "5CD2F84A-2568-4CD8-B351-D9C938FC152A";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (99,0);
-ref = uni0307;
-},
-{
-pos = (99,0);
-ref = uni0307;
+alignment = -1;
+pos = (351,0);
+ref = j.sc;
 }
 );
-width = 351;
+width = 614;
 },
 {
 layerId = "C27438A8-196C-4C9A-B899-94A1193B83E6";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (74,0);
-ref = uni0307;
-},
-{
-pos = (74,0);
-ref = uni0307;
+alignment = -1;
+pos = (401,0);
+ref = j.sc;
 }
 );
-width = 401;
+width = 712;
 },
 {
 layerId = "5908592F-1119-4296-AF9E-8219C1C10A44";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (264,0);
-ref = uni0307;
-},
-{
-pos = (264,0);
-ref = uni0307;
+alignment = -1;
+pos = (642,0);
+ref = j.sc;
 }
 );
-width = 642;
+width = 1046;
 },
 {
 layerId = "AE48F426-5A06-4069-851E-B29A4CF5AB7C";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (250,0);
-ref = uni0307;
-},
-{
-pos = (250,0);
-ref = uni0307;
+alignment = -1;
+pos = (674,0);
+ref = j.sc;
 }
 );
-width = 674;
+width = 1118;
 },
 {
 layerId = "B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (233,0);
-ref = uni0307;
-},
-{
-pos = (233,0);
-ref = uni0307;
+alignment = -1;
+pos = (782,0);
+ref = j.sc;
 }
 );
-width = 782;
+width = 1328;
 },
 {
 layerId = "CF2D9F7C-A313-4B1D-9A0D-3EFAA90186C4";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (95,0);
-ref = uni0307;
-},
-{
-pos = (95,0);
-ref = uni0307;
+alignment = -1;
+pos = (302,0);
+ref = j.sc;
 }
 );
-width = 302;
+width = 546;
 },
 {
 layerId = "DE16639F-02D9-40F6-995B-45753FE85645";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (96,0);
-ref = uni0307;
-},
-{
-pos = (96,0);
-ref = uni0307;
+alignment = -1;
+pos = (344,0);
+ref = j.sc;
 }
 );
-width = 344;
+width = 637;
 },
 {
 layerId = "3997DD6A-B1DD-4C8E-8076-A32381C7B82F";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (65,0);
-ref = uni0307;
-},
-{
-pos = (65,0);
-ref = uni0307;
+alignment = -1;
+pos = (387,0);
+ref = j.sc;
 }
 );
-width = 387;
+width = 698;
 },
 {
 layerId = "83818878-ED40-419E-99CD-108DAFFBE778";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (264,0);
-ref = uni0307;
-},
-{
-pos = (264,0);
-ref = uni0307;
+alignment = -1;
+pos = (643,0);
+ref = j.sc;
 }
 );
-width = 643;
+width = 1052;
 },
 {
 layerId = "60C8C1A3-75DB-4AA2-AA92-15A0C8BC52E3";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (249,0);
-ref = uni0307;
-},
-{
-pos = (249,0);
-ref = uni0307;
+alignment = -1;
+pos = (676,0);
+ref = j.sc;
 }
 );
-width = 676;
+width = 1126;
 },
 {
 layerId = "FFB0BD1F-7FAC-4F91-A9E1-473A5D606C71";
 shapes = (
 {
+alignment = -1;
 ref = i.sc;
 },
 {
-pos = (232,0);
-ref = uni0307;
-},
-{
-pos = (232,0);
-ref = uni0307;
+alignment = -1;
+pos = (784,0);
+ref = j.sc;
 }
 );
-width = 784;
+width = 1339;
 }
 );
 }

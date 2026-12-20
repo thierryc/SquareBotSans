@@ -1,45 +1,13 @@
-# Release Notes
+# Square Bot Sans release
 
-Use this checklist before publishing a tagged GitHub release.
+Use an isolated clean checkout. Leave unrelated Glyphs edits and autosaves outside the release.
 
-1. Open `sources/SquareBotSans.glyphspackage` in Glyphs.
-2. Confirm version, copyright, license, instances, and exports.
-3. Export static OTFs to `fonts/otf/`.
-4. Export static WOFF2 files to `fonts/webfonts/`.
-5. Export the source variable font to `fonts/variable/SquareBotSansVF-Regular.ttf` and `fonts/variable/SquareBotSansVF-Regular.woff2`.
-6. Build the local/GitHub continuous-axis VF and the split Google Fonts candidate VFs:
+1. Confirm the version in Glyphs, the distribution script, both specimen formats, README and changelog. Review attribution and the OFL.
+2. Export all 48 desktop styles as OTF into `fonts/otf/`. Export the matching native variable TTF to `fonts/variable/SquareBotSansVF-Regular.ttf`. Keep production glyph names. Use the saved release copy in Glyphs.
+3. With the Python requirements installed, run `python3 tools/prepare_release_exports.py`, then `make build`. The first command prepares the static fonts and their web counterparts and checks that the native variable source contains both IJ components. The second generates the intermediate WOFF2, desktop/web variable pair and Google candidates.
+4. Run `make test` with ots-sanitize on PATH. The three static width families are checked separately. The three-axis release uses the OpenType profile. The Google Fonts profile checks only the staged split pair. The Python test sanitizes and shapes all binaries. Review warnings and resolve failures before publishing. Keep the intermediate variable pair out of the install ZIP.
+5. Run `tools/build_specimen_print.sh` with Chrome and Ghostscript available. Review the 27 pages in each format. Check line breaks, glyph boards, version, feature examples and embedded webfont.
+6. Update the publication report and prepare the ZIP containing 48 OTFs, 48 static WOFF2s, the public variable pair, OFL, credits, instructions, checks, both PDFs and SHA-256 manifest. Verify the extracted payload. Keep the Google candidates in the repository pending Google-specific QA.
+7. Publish the checked commit and annotated version tag together. Attach the ZIP, A4 and Letter PDF specimens and checksums to the GitHub release. Verify downloads against the local checksums and update the AP.CX package and feed.
 
-```sh
-make build
-```
-
-This writes:
-
-- `fonts/variable/SquareBotSans[ital,wdth,wght].ttf`
-- `fonts/variable/SquareBotSans[ital,wdth,wght].woff2`
-- `fonts/googlefonts/SquareBotSans[wdth,wght].ttf`
-- `fonts/googlefonts/SquareBotSans-Italic[wdth,wght].ttf`
-- `build/googlefonts/squarebotsans/` for Google Fonts QA staging
-
-7. The Google Fonts helper build derives the GF candidate from `fonts/variable/SquareBotSansVF-Regular.ttf`, then applies the GF-specific Roman/Italic split, STAT cleanup, nonhinting fix, and staging copy.
-8. Install the local variable TTF for macOS user-level proofing, then regenerate HTML, PDF, and CMYK specimen documents:
-
-```sh
-cp fonts/variable/SquareBotSans[ital,wdth,wght].ttf ~/Library/Fonts/
-atsutil databases -removeUser
-tools/build_specimen_print.sh
-```
-
-9. Run FontBakery:
-
-```sh
-fontbakery check-universal --skip-network fonts/otf/*.otf fonts/variable/*.ttf fonts/googlefonts/*.ttf
-make test-googlefonts
-make test-googlefonts-local
-```
-
-`make test-googlefonts` is the official GF profile. Both the local/GitHub variable release and the Google Fonts candidate use the family name `Square Bot Sans`. `make test-googlefonts-local` is kept as a diagnostic fallback.
-
-10. Confirm all README examples and poster image references point to files that exist.
-11. Update `CHANGELOG.md`.
-12. Tag the release only after accepted FontBakery failures are documented in `docs/PUBLICATION_REVIEW.md`.
+For later Google submission, run the current Fontspector Google Fonts profile, resolve its findings and follow the current Google Fonts contribution guide.

@@ -1,6 +1,31 @@
-# Square Bot Sans Publication Review
+# Square Bot Sans publication review
 
-Date: 2026-05-07
+## 2.010 · December 2026
+
+The public download contains 48 desktop OTFs, their 48 WOFF2 counterparts and one three-axis TTF/WOFF2 pair. The native variable intermediates and the two Google Fonts candidates stay in the repository. Italic designs remain under development.
+
+Glyphs MCP verified 12 corrected ij.sc layers in a separate release copy and checked the new variable export with HarfBuzz. The font information serialized in a different order on save, with identical parsed values. The static build reconstructs U+2195 from the native variable outlines to avoid a faulty CFF overlap conversion. Legacy names for some wide and narrow styles use abbreviated weights. Full typographic style names remain available.
+
+All 102 binaries passed ots-sanitize, fontTools version and glyph-count checks and HarfBuzz samples. The regression test compared ĳ and Ĳ small-cap outlines and advances with the corresponding I and J across 162 file/location combinations. It also checked arrows, slashed zero, discretionary ligatures, accent shaping, static filenames and PostScript names. The two 27-page specimens reflect 960 glyphs, 922 exporting and six stylistic sets.
+
+| Offline FontBakery 1.1.0 profile | Pass | Warn | Fail, fatal or error |
+| --- | ---: | ---: | ---: |
+| Universal, normal width OTF | 1088 | 34 | 0 |
+| Universal, condensed OTF | 1087 | 35 | 0 |
+| Universal, expanded OTF | 1090 | 32 | 0 |
+| OpenType, three-axis public TTF | 47 | 0 | 0 |
+| Google Fonts, paired candidates | 342 | 9 | 0 |
+
+Static warnings concern long legacy glyph names, unreachable alternates and five math-width outliers. Candidate warnings include interpolation, legacy names, unreachable glyphs, caron construction and subsetting. No network checks were included. These tests cover the specified profiles, not all possible layout environments.
+
+### Google Fonts follow-up
+
+Fontspector 1.7.4 reported seven failures on the separate candidate pair, with 34 warnings and no fatal or tool errors. Four concern incomplete small-cap coverage, two concern width values in STAT and one concerns the ExtraLight Italic instance name length. Resolve those findings and review upstream attribution and metadata before proposing catalog inclusion. No Google submission is part of this release.
+
+## Historical working notes · 2026-05-07
+
+The inventory, test results and release blockers below describe earlier builds only.
+
 
 ## Repository Audit
 

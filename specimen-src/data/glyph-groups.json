@@ -1432,308 +1432,20 @@
   "stylistic_sets": {
     "ss01": [
       {
-        "mark": "Ặ",
-        "name": "uni1EB6.ss01"
-      },
-      {
-        "mark": "Ậ",
-        "name": "uni1EAC.ss01"
-      },
-      {
-        "mark": "Ä",
-        "name": "Adieresis.ss01"
-      },
-      {
-        "mark": "Ạ",
-        "name": "uni1EA0.ss01"
-      },
-      {
-        "mark": "Ċ",
-        "name": "Cdotaccent.ss01"
-      },
-      {
-        "mark": "Ệ",
-        "name": "uni1EC6.ss01"
-      },
-      {
-        "mark": "Ë",
-        "name": "Edieresis.ss01"
-      },
-      {
-        "mark": "Ė",
-        "name": "Edotaccent.ss01"
-      },
-      {
-        "mark": "Ẹ",
-        "name": "uni1EB8.ss01"
-      },
-      {
-        "mark": "Ġ",
-        "name": "Gdotaccent.ss01"
-      },
-      {
-        "mark": "Ï",
-        "name": "Idieresis.ss01"
-      },
-      {
-        "mark": "İ",
-        "name": "Idotaccent.ss01"
-      },
-      {
-        "mark": "Ị",
-        "name": "uni1ECA.ss01"
-      },
-      {
-        "mark": "Ŀ",
-        "name": "Ldot.ss01"
-      },
-      {
-        "mark": "Ộ",
-        "name": "uni1ED8.ss01"
-      },
-      {
-        "mark": "Ö",
-        "name": "Odieresis.ss01"
-      },
-      {
-        "mark": "Ọ",
-        "name": "uni1ECC.ss01"
-      },
-      {
-        "mark": "Ợ",
-        "name": "uni1EE2.ss01"
-      },
-      {
-        "mark": "Q",
-        "name": "Q.ss01"
-      },
-      {
-        "mark": "Ü",
-        "name": "Udieresis.ss01"
-      },
-      {
-        "mark": "Ụ",
-        "name": "uni1EE4.ss01"
-      },
-      {
-        "mark": "Ừ",
-        "name": "uni1EF0.ss01"
-      },
-      {
-        "mark": "Ẅ",
-        "name": "Wdieresis.ss01"
-      },
-      {
-        "mark": "Ÿ",
-        "name": "Ydieresis.ss01"
-      },
-      {
-        "mark": "Ỵ",
-        "name": "uni1EF4.ss01"
-      },
-      {
-        "mark": "Ż",
-        "name": "Zdotaccent.ss01"
-      },
-      {
-        "mark": "a",
-        "name": "a.ss01"
-      },
-      {
-        "mark": "á",
-        "name": "aacute.ss01"
-      },
-      {
-        "mark": "ă",
-        "name": "abreve.ss01"
-      },
-      {
-        "mark": "ắ",
-        "name": "uni1EAF.ss01"
-      },
-      {
-        "mark": "ặ",
-        "name": "uni1EB7.ss01"
-      },
-      {
-        "mark": "ằ",
-        "name": "uni1EB1.ss01"
-      },
-      {
-        "mark": "ẳ",
-        "name": "uni1EB3.ss01"
-      },
-      {
-        "mark": "ẵ",
-        "name": "uni1EB5.ss01"
-      },
-      {
-        "mark": "â",
-        "name": "acircumflex.ss01"
-      },
-      {
-        "mark": "ấ",
-        "name": "uni1EA5.ss01"
-      },
-      {
-        "mark": "ậ",
-        "name": "uni1EAD.ss01"
-      },
-      {
-        "mark": "ầ",
-        "name": "uni1EA7.ss01"
-      },
-      {
-        "mark": "ẩ",
-        "name": "uni1EA9.ss01"
-      },
-      {
-        "mark": "ẫ",
-        "name": "uni1EAB.ss01"
-      },
-      {
         "mark": "ä",
         "name": "adieresis.ss01"
-      },
-      {
-        "mark": "ạ",
-        "name": "uni1EA1.ss01"
-      },
-      {
-        "mark": "à",
-        "name": "agrave.ss01"
-      },
-      {
-        "mark": "ả",
-        "name": "uni1EA3.ss01"
-      },
-      {
-        "mark": "ā",
-        "name": "amacron.ss01"
-      },
-      {
-        "mark": "ą",
-        "name": "aogonek.ss01"
-      },
-      {
-        "mark": "å",
-        "name": "aring.ss01"
-      },
-      {
-        "mark": "ã",
-        "name": "atilde.ss01"
-      },
-      {
-        "mark": "ċ",
-        "name": "cdotaccent.ss01"
-      },
-      {
-        "mark": "ệ",
-        "name": "uni1EC7.ss01"
-      },
-      {
-        "mark": "ë",
-        "name": "edieresis.ss01"
-      },
-      {
-        "mark": "ė",
-        "name": "edotaccent.ss01"
-      },
-      {
-        "mark": "ẹ",
-        "name": "uni1EB9.ss01"
-      },
-      {
-        "mark": "ġ",
-        "name": "gdotaccent.ss01"
-      },
-      {
-        "mark": "i",
-        "name": "i.ss01"
-      },
-      {
-        "mark": "ï",
-        "name": "idieresis.ss01"
-      },
-      {
-        "mark": "ị",
-        "name": "uni1ECB.ss01"
-      },
-      {
-        "mark": "j",
-        "name": "j.ss01"
-      },
-      {
-        "mark": "ŀ",
-        "name": "ldot.ss01"
-      },
-      {
-        "mark": "ộ",
-        "name": "uni1ED9.ss01"
-      },
-      {
-        "mark": "ö",
-        "name": "odieresis.ss01"
-      },
-      {
-        "mark": "ọ",
-        "name": "uni1ECD.ss01"
-      },
-      {
-        "mark": "ợ",
-        "name": "uni1EE3.ss01"
-      },
-      {
-        "mark": "ü",
-        "name": "udieresis.ss01"
-      },
-      {
-        "mark": "ụ",
-        "name": "uni1EE5.ss01"
-      },
-      {
-        "mark": "ừ",
-        "name": "uni1EF1.ss01"
-      },
-      {
-        "mark": "ẅ",
-        "name": "wdieresis.ss01"
-      },
-      {
-        "mark": "y",
-        "name": "y.ss01"
-      },
-      {
-        "mark": "ý",
-        "name": "yacute.ss01"
-      },
-      {
-        "mark": "ŷ",
-        "name": "ycircumflex.ss01"
       },
       {
         "mark": "ÿ",
         "name": "ydieresis.ss01"
       },
       {
-        "mark": "ỵ",
-        "name": "uni1EF5.ss01"
+        "mark": "i",
+        "name": "i.ss01"
       },
       {
-        "mark": "ỳ",
-        "name": "ygrave.ss01"
-      },
-      {
-        "mark": "ż",
-        "name": "zdotaccent.ss01"
-      },
-      {
-        "mark": ".",
-        "name": "period.ss01"
-      },
-      {
-        "mark": ",",
-        "name": "comma.ss01"
+        "mark": "j",
+        "name": "j.ss01"
       },
       {
         "mark": ":",
@@ -1744,44 +1456,232 @@
         "name": "semicolon.ss01"
       },
       {
-        "mark": "…",
-        "name": "ellipsis.ss01"
-      },
-      {
         "mark": "!",
         "name": "exclam.ss01"
-      },
-      {
-        "mark": "¡",
-        "name": "exclamdown.ss01"
       },
       {
         "mark": "?",
         "name": "question.ss01"
       },
       {
-        "mark": "¿",
-        "name": "questiondown.ss01"
+        "mark": "…",
+        "name": "ellipsis.ss01"
+      },
+      {
+        "mark": "İ",
+        "name": "Idotaccent.ss01"
+      },
+      {
+        "mark": "Ï",
+        "name": "Idieresis.ss01"
+      },
+      {
+        "mark": ",",
+        "name": "comma.ss01"
+      },
+      {
+        "mark": ".",
+        "name": "period.ss01"
+      },
+      {
+        "mark": "¡",
+        "name": "exclamdown.ss01"
       },
       {
         "mark": "·",
         "name": "periodcentered.ss01"
       },
       {
-        "mark": "‚",
-        "name": "quotesinglbase.ss01"
+        "mark": "¿",
+        "name": "questiondown.ss01"
       },
       {
-        "mark": "„",
-        "name": "quotedblbase.ss01"
+        "mark": "Ä",
+        "name": "Adieresis.ss01"
       },
       {
-        "mark": "“",
-        "name": "quotedblleft.ss01"
+        "mark": "Ë",
+        "name": "Edieresis.ss01"
       },
       {
-        "mark": "”",
-        "name": "quotedblright.ss01"
+        "mark": "Ö",
+        "name": "Odieresis.ss01"
+      },
+      {
+        "mark": "Ü",
+        "name": "Udieresis.ss01"
+      },
+      {
+        "mark": "ë",
+        "name": "edieresis.ss01"
+      },
+      {
+        "mark": "ï",
+        "name": "idieresis.ss01"
+      },
+      {
+        "mark": "ö",
+        "name": "odieresis.ss01"
+      },
+      {
+        "mark": "÷",
+        "name": "divide.ss01"
+      },
+      {
+        "mark": "ü",
+        "name": "udieresis.ss01"
+      },
+      {
+        "mark": "Ċ",
+        "name": "Cdotaccent.ss01"
+      },
+      {
+        "mark": "ċ",
+        "name": "cdotaccent.ss01"
+      },
+      {
+        "mark": "Ė",
+        "name": "Edotaccent.ss01"
+      },
+      {
+        "mark": "ė",
+        "name": "edotaccent.ss01"
+      },
+      {
+        "mark": "Ġ",
+        "name": "Gdotaccent.ss01"
+      },
+      {
+        "mark": "ġ",
+        "name": "gdotaccent.ss01"
+      },
+      {
+        "mark": "Ÿ",
+        "name": "Ydieresis.ss01"
+      },
+      {
+        "mark": "Ż",
+        "name": "Zdotaccent.ss01"
+      },
+      {
+        "mark": "ż",
+        "name": "zdotaccent.ss01"
+      },
+      {
+        "mark": "̇",
+        "name": "uni0307.ss01"
+      },
+      {
+        "mark": "̈",
+        "name": "uni0308.ss01"
+      },
+      {
+        "mark": "̣",
+        "name": "dotbelowcomb.ss01"
+      },
+      {
+        "mark": "Ẅ",
+        "name": "Wdieresis.ss01"
+      },
+      {
+        "mark": "ẅ",
+        "name": "wdieresis.ss01"
+      },
+      {
+        "mark": "Ạ",
+        "name": "uni1EA0.ss01"
+      },
+      {
+        "mark": "ạ",
+        "name": "uni1EA1.ss01"
+      },
+      {
+        "mark": "Ậ",
+        "name": "uni1EAC.ss01"
+      },
+      {
+        "mark": "ậ",
+        "name": "uni1EAD.ss01"
+      },
+      {
+        "mark": "Ặ",
+        "name": "uni1EB6.ss01"
+      },
+      {
+        "mark": "ặ",
+        "name": "uni1EB7.ss01"
+      },
+      {
+        "mark": "Ẹ",
+        "name": "uni1EB8.ss01"
+      },
+      {
+        "mark": "ẹ",
+        "name": "uni1EB9.ss01"
+      },
+      {
+        "mark": "Ệ",
+        "name": "uni1EC6.ss01"
+      },
+      {
+        "mark": "ệ",
+        "name": "uni1EC7.ss01"
+      },
+      {
+        "mark": "Ị",
+        "name": "uni1ECA.ss01"
+      },
+      {
+        "mark": "ị",
+        "name": "uni1ECB.ss01"
+      },
+      {
+        "mark": "Ọ",
+        "name": "uni1ECC.ss01"
+      },
+      {
+        "mark": "ọ",
+        "name": "uni1ECD.ss01"
+      },
+      {
+        "mark": "Ộ",
+        "name": "uni1ED8.ss01"
+      },
+      {
+        "mark": "ộ",
+        "name": "uni1ED9.ss01"
+      },
+      {
+        "mark": "Ợ",
+        "name": "uni1EE2.ss01"
+      },
+      {
+        "mark": "ợ",
+        "name": "uni1EE3.ss01"
+      },
+      {
+        "mark": "Ụ",
+        "name": "uni1EE4.ss01"
+      },
+      {
+        "mark": "ụ",
+        "name": "uni1EE5.ss01"
+      },
+      {
+        "mark": "Ự",
+        "name": "uni1EF0.ss01"
+      },
+      {
+        "mark": "ự",
+        "name": "uni1EF1.ss01"
+      },
+      {
+        "mark": "Ỵ",
+        "name": "uni1EF4.ss01"
+      },
+      {
+        "mark": "ỵ",
+        "name": "uni1EF5.ss01"
       },
       {
         "mark": "‘",
@@ -1792,118 +1692,250 @@
         "name": "quoteright.ss01"
       },
       {
-        "mark": "÷",
-        "name": "divide.ss01"
+        "mark": "‚",
+        "name": "quotesinglbase.ss01"
+      },
+      {
+        "mark": "“",
+        "name": "quotedblleft.ss01"
+      },
+      {
+        "mark": "”",
+        "name": "quotedblright.ss01"
+      },
+      {
+        "mark": "„",
+        "name": "quotedblbase.ss01"
       }
     ],
     "ss02": [
       {
-        "mark": "l",
-        "name": "l.ss02"
+        "mark": "a",
+        "name": "a.ss02"
       },
       {
-        "mark": "ĺ",
-        "name": "lacute.ss02"
+        "mark": "á",
+        "name": "aacute.ss02"
       },
       {
-        "mark": "ľ",
-        "name": "lcaron.ss02"
+        "mark": "â",
+        "name": "acircumflex.ss02"
       },
       {
-        "mark": "ļ",
-        "name": "uni013C.ss02"
+        "mark": "ă",
+        "name": "abreve.ss02"
       },
       {
-        "mark": "ŀ",
-        "name": "ldot.ss02"
+        "mark": "à",
+        "name": "agrave.ss02"
       },
       {
-        "mark": "ł",
-        "name": "lslash.ss02"
+        "mark": "ä",
+        "name": "adieresis.ss02"
       },
       {
-        "mark": "ﬂ",
-        "name": "fl.ss02"
+        "mark": "å",
+        "name": "aring.ss02"
       },
       {
-        "mark": "ffl",
-        "name": "f_f_l.liga.ss02"
+        "mark": "ã",
+        "name": "atilde.ss02"
+      },
+      {
+        "mark": "ą",
+        "name": "aogonek.ss02"
+      },
+      {
+        "mark": "y",
+        "name": "y.ss02"
+      },
+      {
+        "mark": "ý",
+        "name": "yacute.ss02"
+      },
+      {
+        "mark": "ÿ",
+        "name": "ydieresis.ss02"
+      },
+      {
+        "mark": "ā",
+        "name": "amacron.ss02"
+      },
+      {
+        "mark": "ŷ",
+        "name": "ycircumflex.ss02"
+      },
+      {
+        "mark": "ạ",
+        "name": "uni1EA1.ss02"
+      },
+      {
+        "mark": "ả",
+        "name": "uni1EA3.ss02"
+      },
+      {
+        "mark": "ấ",
+        "name": "uni1EA5.ss02"
+      },
+      {
+        "mark": "ầ",
+        "name": "uni1EA7.ss02"
+      },
+      {
+        "mark": "ẩ",
+        "name": "uni1EA9.ss02"
+      },
+      {
+        "mark": "ẫ",
+        "name": "uni1EAB.ss02"
+      },
+      {
+        "mark": "ậ",
+        "name": "uni1EAD.ss02"
+      },
+      {
+        "mark": "ắ",
+        "name": "uni1EAF.ss02"
+      },
+      {
+        "mark": "ằ",
+        "name": "uni1EB1.ss02"
+      },
+      {
+        "mark": "ẳ",
+        "name": "uni1EB3.ss02"
+      },
+      {
+        "mark": "ẵ",
+        "name": "uni1EB5.ss02"
+      },
+      {
+        "mark": "ặ",
+        "name": "uni1EB7.ss02"
+      },
+      {
+        "mark": "ỳ",
+        "name": "ygrave.ss02"
+      },
+      {
+        "mark": "ỵ",
+        "name": "uni1EF5.ss02"
       }
     ],
     "ss03": [
       {
-        "mark": "r",
-        "name": "r.ss03"
-      },
-      {
-        "mark": "ŕ",
-        "name": "racute.ss03"
-      },
-      {
-        "mark": "ř",
-        "name": "rcaron.ss03"
-      },
-      {
-        "mark": "ŗ",
-        "name": "uni0157.ss03"
+        "mark": "Q",
+        "name": "Q.ss03"
       }
     ],
     "ss04": [
       {
-        "mark": "0",
-        "name": "zero.ss04"
+        "mark": "l",
+        "name": "l.ss04"
       },
       {
-        "mark": "I",
-        "name": "I.ss04"
+        "mark": "ĺ",
+        "name": "lacute.ss04"
+      },
+      {
+        "mark": "ł",
+        "name": "lslash.ss04"
+      },
+      {
+        "mark": "ľ",
+        "name": "lcaron.ss04"
+      },
+      {
+        "mark": "ļ",
+        "name": "uni013C.ss04"
+      },
+      {
+        "mark": "ﬂ",
+        "name": "fl.ss04"
+      },
+      {
+        "mark": "fl",
+        "name": "fl.ss04"
+      },
+      {
+        "mark": "ffl",
+        "name": "f_f_l.liga.ss04"
+      }
+    ],
+    "ss05": [
+      {
+        "mark": "r",
+        "name": "r.ss05"
+      },
+      {
+        "mark": "ŕ",
+        "name": "racute.ss05"
+      },
+      {
+        "mark": "ř",
+        "name": "rcaron.ss05"
+      },
+      {
+        "mark": "ŗ",
+        "name": "uni0157.ss05"
+      }
+    ],
+    "ss06": [
+      {
+        "mark": "İ",
+        "name": "Idotaccent.ss06"
       },
       {
         "mark": "Ĳ",
-        "name": "IJ.ss04"
+        "name": "IJ.ss06"
       },
       {
         "mark": "Í",
-        "name": "Iacute.ss04"
-      },
-      {
-        "mark": "Ĭ",
-        "name": "Ibreve.ss04"
+        "name": "Iacute.ss06"
       },
       {
         "mark": "Î",
-        "name": "Icircumflex.ss04"
+        "name": "Icircumflex.ss06"
       },
       {
         "mark": "Ï",
-        "name": "Idieresis.ss04"
+        "name": "Idieresis.ss06"
       },
       {
-        "mark": "İ",
-        "name": "Idotaccent.ss04"
+        "mark": "I",
+        "name": "I.ss06"
       },
       {
-        "mark": "Ị",
-        "name": "uni1ECA.ss04"
+        "mark": "0",
+        "name": "zero.ss06"
       },
       {
         "mark": "Ì",
-        "name": "Igrave.ss04"
-      },
-      {
-        "mark": "Ỉ",
-        "name": "uni1EC8.ss04"
-      },
-      {
-        "mark": "Ī",
-        "name": "Imacron.ss04"
-      },
-      {
-        "mark": "Į",
-        "name": "Iogonek.ss04"
+        "name": "Igrave.ss06"
       },
       {
         "mark": "Ĩ",
-        "name": "Itilde.ss04"
+        "name": "Itilde.ss06"
+      },
+      {
+        "mark": "Ī",
+        "name": "Imacron.ss06"
+      },
+      {
+        "mark": "Ĭ",
+        "name": "Ibreve.ss06"
+      },
+      {
+        "mark": "Į",
+        "name": "Iogonek.ss06"
+      },
+      {
+        "mark": "Ỉ",
+        "name": "uni1EC8.ss06"
+      },
+      {
+        "mark": "Ị",
+        "name": "uni1ECA.ss06"
       }
     ]
   }

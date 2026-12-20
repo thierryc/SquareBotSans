@@ -4,9 +4,9 @@ Square Bot Sans focuses on Latin-script typography with broad pan-European and V
 
 Current source inventory from Glyphs MCP:
 
-- 947 glyphs total
-- 909 exporting glyphs
-- 574 encoded glyphs
+- 960 glyphs total
+- 922 exporting glyphs
+- 574 glyphs with a primary Unicode value, of which 558 export
 - Uppercase, lowercase, accents, small caps, punctuation, figures, currency symbols, math symbols, arrows, marks, stylistic alternates, and ligatures
 
 Discretionary ligature coverage includes technical/code operators such as `<-`, `->`, `=>`, `=<`, `!=`, `>=`, `<=`, `<>`, `<|`, and `|>`. The `!=` ligature uses the not-equal symbol design, while `=>` and `=<` use arrow components for consistency with the existing arrow ligatures. Arrow coverage includes U+2190 through U+2199, including up/down and diagonal arrows.
