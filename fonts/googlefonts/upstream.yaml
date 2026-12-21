@@ -5,5 +5,4 @@ files:
   fonts/googlefonts/SquareBotSans-Italic[wdth,wght].ttf: SquarebotSans-Italic[wdth,wght].ttf
   fonts/googlefonts/METADATA.pb: METADATA.pb
   fonts/googlefonts/article/ARTICLE.en_us.html: article/ARTICLE.en_us.html
-  fonts/googlefonts/article/squarebot-sans-poster.png: article/squarebot-sans-poster.png
 repository_url: https://github.com/thierryc/SquareBotSans

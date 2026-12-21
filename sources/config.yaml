@@ -1,9 +1,6 @@
-# Google Fonts source config.
-#
-# Square Bot Sans keeps a continuous ital axis in the local/GitHub VF, but the
-# Google Fonts build must be split into Roman and Italic variable fonts.
-# The repo helper build uses this checked-in Glyphs package as the source,
-# then post-processes the generated VF into separate Roman and Italic GF VFs.
+# Editable design source. See sources/build.sh for the catalog build.
+# Glyphs exports the native three-axis TTF. The build pins ital at 0 and 1
+# and recenters width for the separate Squarebot Sans variable fonts.
 sources:
   - SquareBotSans.glyphspackage
 axisOrder:

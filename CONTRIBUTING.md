@@ -4,7 +4,7 @@ Thanks for helping improve SquareBot Sans. Please start with an issue before ope
 
 ## Source Workflow
 
-- Make font changes in Glyphs 3 using `sources/SquareBotSans.glyphspackage`.
+- Make font changes in Glyphs using `sources/SquareBotSans.glyphspackage`.
 - Do not edit `.glyphspackage` internals by hand.
 - Keep generated exports separate from source changes unless the pull request is explicitly a release update.
 - Include before/after proof images for visual changes.
@@ -13,7 +13,7 @@ Thanks for helping improve SquareBot Sans. Please start with an issue before ope
 
 ## Validation
 
-Run the light checks that match the change:
+For the catalog pair, see [the Google Fonts build checks](documentation/GOOGLE_FONTS.md). Run the checks that match the change.
 
 ```sh
 fontbakery check-universal --skip-network fonts/otf/*.otf fonts/variable/*.ttf

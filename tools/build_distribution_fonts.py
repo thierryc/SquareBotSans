@@ -88,7 +88,7 @@ WEIGHT_VALUES = [
 ]
 GF_SUPPORT_FILES = [
     ROOT / "fonts" / "googlefonts" / "METADATA.pb",
-    ROOT / "fonts" / "googlefonts" / "OFL.txt",
+    ROOT / "OFL.txt",
     ROOT / "fonts" / "googlefonts" / "upstream.yaml",
 ]
 GF_SUPPORT_DIRS = [
@@ -736,7 +736,26 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source-vf", type=Path, help="Native three-axis Glyphs TTF export")
     parser.add_argument("--output-dir", type=Path, help="Build both tracks in a new directory")
+    parser.add_argument(
+        "--googlefonts-only", action="store_true",
+        help="Build the catalog pair in build/googlefonts/squarebotsans only",
+    )
     args = parser.parse_args()
+    if args.googlefonts_only:
+        if args.output_dir:
+            parser.error("--googlefonts-only uses the Google Fonts staging directory")
+        source = args.source_vf or LOCAL_SOURCE_VF
+        if not source.is_file():
+            parser.error(f"Native VF not found: {source}")
+        with TTFont(source) as native:
+            if {a.axisTag for a in native["fvar"].axes} != {"ital", "wdth", "wght"}:
+                parser.error("Expected the native three-axis export")
+            if abs(native["head"].fontRevision - float(VERSION)) >= 0.0001:
+                parser.error(f"Expected native export for {VERSION}")
+        GF_STAGING_DIR.mkdir(parents=True, exist_ok=True)
+        build_googlefonts(source, GF_STAGING_DIR)
+        print(f"Built the Google Fonts pair in {GF_STAGING_DIR.relative_to(ROOT)}")
+        return
     if args.source_vf and not args.output_dir:
         parser.error("--source-vf requires --output-dir for an isolated build")
     if args.output_dir:

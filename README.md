@@ -8,6 +8,12 @@ Version 2.012 improves combining accents on i and j, centers the Catalan middle 
 
 ![Square Bot Sans poster](documentation/article/squarebot-sans-poster.png)
 
+## Google Fonts candidate
+
+[Squarebot Sans proofs, comparison with Hubot Sans and build checks](documentation/GOOGLE_FONTS.md) · [Roman and Italic TTFs](fonts/googlefonts/)
+
+Run `./sources/build.sh` to regenerate the pair from the native variable export. The AP.CX download keeps its three-axis design.
+
 ## Files
 
 - `sources/SquareBotSans.glyphspackage` is the Glyphs source.

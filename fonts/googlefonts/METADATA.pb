@@ -55,8 +55,4 @@ source {
     source_file: "fonts/googlefonts/article/ARTICLE.en_us.html"
     dest_file: "article/ARTICLE.en_us.html"
   }
-  files {
-    source_file: "fonts/googlefonts/article/squarebot-sans-poster.png"
-    dest_file: "article/squarebot-sans-poster.png"
-  }
 }

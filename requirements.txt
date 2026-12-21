@@ -5,3 +5,4 @@ fontmake
 glyphsLib
 uharfbuzz
 PyYAML
+glyphsets==1.1.0

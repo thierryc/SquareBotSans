@@ -58,7 +58,8 @@ def check_ij(font, face, location):
         assert abs(width - shape(face, letters, opts)[1]) <= 1, location
 
 
-def validate(path, output):
+def validate(path, output, *, googlefonts=False):
+    gf = googlefonts or path.parent.name == "googlefonts"
     assert path.stat().st_size
     subprocess.run(["ots-sanitize", str(path), str(output)], check=True, capture_output=True)
     font = TTFont(path)
@@ -68,7 +69,7 @@ def validate(path, output):
     assert names.getDebugName(6) and len(font.getGlyphOrder()) == 989
     assert font.getGlyphOrder()[0] == ".notdef"
     if "VF-Regular" not in path.name:
-        expected = GF_FAMILY if path.parent.name == "googlefonts" else FAMILY
+        expected = GF_FAMILY if gf else FAMILY
         assert names.getDebugName(1).startswith(expected)
     arrow = DecomposingRecordingPen(font.getGlyphSet())
     font.getGlyphSet()[font.getBestCmap()[0x2195]].draw(arrow)
@@ -86,7 +87,6 @@ def validate(path, output):
     locations = [{}]
     if "fvar" in font:
         axes = {a.axisTag: a for a in font["fvar"].axes}
-        gf = path.parent.name == "googlefonts"
         assert set(axes) == ({"wdth", "wght"} if gf else {"wdth", "wght", "ital"})
         assert (axes["wght"].minValue, axes["wght"].maxValue) == (200, 900)
         wd = axes["wdth"]
