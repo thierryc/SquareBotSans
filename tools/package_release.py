@@ -7,7 +7,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 from build_distribution_fonts import ROOT, VERSION, FAMILY, LOCAL_TTF, LOCAL_WOFF2
 
-RELEASE_DATE = "2026-12-20"
+RELEASE_DATE = "2026-12-21"
 OUT = ROOT / "dist"
 PAPERS = ["specimen-squarebot-sans.pdf", "specimen-squarebot-sans-letter.pdf"]
 
@@ -54,7 +54,9 @@ Source and CSS: https://github.com/thierryc/SquareBotSans/tree/v{VERSION}
     with ZipFile(archive) as z:
         assert z.testzip() is None and set(z.namelist()) == set(data)
         assert all(sha256(z.read(k)).hexdigest() == v for k, v in hashes.items())
-    assets = [archive, *[ROOT / p for p in PAPERS]]
+    for paper in PAPERS:
+        (OUT / paper).write_bytes(data[paper])
+    assets = [archive, *[OUT / p for p in PAPERS]]
     sums = "".join(f"{sha256(p.read_bytes()).hexdigest()}  {p.name}\n" for p in assets)
     (OUT / "SHA256SUMS.txt").write_text(sums)
     print(sums)

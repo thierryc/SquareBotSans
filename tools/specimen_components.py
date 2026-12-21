@@ -80,7 +80,7 @@ def page_shell(number: int, title: str, content: str, classes: str = "") -> str:
             "header_center": header.get("center", metadata.get("handle", "@ap.cx")),
             "content": content,
             "footer_left": footer.get("left", metadata.get("foundry", "Another Planet Creative Experience")),
-            "footer_center": footer.get("center", metadata.get("version", "v2.011")),
+            "footer_center": footer.get("center", metadata.get("version", "v2.012")),
             "page_number": "__PAGE_NUMBER__",
             "total_pages": "__TOTAL_PAGES__",
         },
@@ -415,7 +415,7 @@ def technical_specs_content() -> str:
         ),
         tech_block(
             "Glyph production",
-            f"<p>{e(counts.get('glyphs', 1000))} glyphs total<br>{e(counts.get('exporting_glyphs', 960))} exporting / {e(counts.get('non_exporting_glyphs', 38))} non-exporting<br>{e(counts.get('unicode_encoded_glyphs', 574))} Unicode-encoded glyphs<br>All glyphs include 12 production layers</p>",
+            f"<p>{e(counts.get('glyphs', 1027))} glyphs total<br>{e(counts.get('exporting_glyphs', 989))} exporting / {e(counts.get('non_exporting_glyphs', 38))} non-exporting<br>{e(counts.get('unicode_encoded_glyphs', 593))} Unicode-encoded glyphs<br>All glyphs include 12 production layers</p>",
         ),
         tech_block(
             "SIL Font",
@@ -430,7 +430,7 @@ def technical_specs_content() -> str:
     return current_templates().render(
         "pages/technical-specifications.html",
         {
-            "technical_title": f"{metadata.get('family', 'Square Bot Sans')} {metadata.get('version', 'v2.011')}",
+            "technical_title": f"{metadata.get('family', 'Square Bot Sans')} {metadata.get('version', 'v2.012')}",
             "language_list": e(language_list),
             "technical_sections": "".join(sections),
         },
@@ -468,7 +468,7 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
             label_value("Designed for", "Sci-fi display", "Title systems, signage, and identity scale")
             + label_value("Masters", "12", "Condensed and expanded extremes across three weights and two styles")
             + label_value("Instances", "49 exporting", "Static family map for production delivery")
-            + label_value("Glyph system", "1,000 glyphs", "Latin, symbols, numerals, marks, and technical punctuation")
+            + label_value("Glyph system", "1,027 glyphs", "Latin, symbols, numerals, marks, and technical punctuation")
             + """
               </div>
             </div>
@@ -489,13 +489,13 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
               <div class="diagnostic-grid">
                 """
             + stat_card("Family", "SquareBot Sans", "Squared technical sans")
-            + stat_card("Version", current_metadata().get("version", "v2.011").lstrip("v"), "UPM 1000")
+            + stat_card("Version", current_metadata().get("version", "v2.012").lstrip("v"), "UPM 1000")
             + stat_card("Production", "49 instances", "Active/exporting")
             + stat_card("Design Space", "3 axes", "wdth / wght / ital")
             + stat_card("Metrics", "729 / 729 / -167", "Ascender / cap height / descender")
-            + stat_card("Glyph System", "1,000 total", "960 exporting / 40 non-exporting")
-            + stat_card("Unicode", "574 encoded", "Latin plus marks and symbols")
-            + stat_card("Layers", "12,000", "1,000 glyphs x 12 masters")
+            + stat_card("Glyph System", "1,027 total", "989 exporting / 38 non-exporting")
+            + stat_card("Unicode", "593 encoded", "Latin plus marks and symbols")
+            + stat_card("Layers", "12,324", "1,027 glyphs x 12 masters")
             + """
               </div>
             </div>
@@ -643,7 +643,7 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
         ("Core Typography", "kern, liga, case", "Implemented in the current export. calt is not present."),
         ("Numerals", "tnum, pnum, zero, frac, numr, dnom, ordn", "Implemented numeral features. zero maps zero to zero.slash; lnum and onum are not present in current export."),
         ("Position", "numr, dnom, ordn", "Used for fractions and ordinals. sups/subs are not present in current export."),
-        ("Stylistic Sets", "ss01-ss06", "Functional in the current variable font export."),
+        ("Stylistic Sets", "ss01-ss07", "Use ss07 for the alternate uppercase K."),
         ("Symbols", "arrows, math, separators, marks", "Glyph coverage plus mark/mkmk positioning in GPOS."),
     ]
     pages.append(
@@ -1024,12 +1024,12 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
     )
 
     categories = [
-        ("Letter", 661),
-        ("Symbol", 99),
+        ("Letter", 684),
+        ("Symbol", 100),
         ("Number", 91),
         ("Punctuation", 79),
-        ("Mark", 53),
-        ("Separator", 3),
+        ("Mark", 54),
+        ("Separator", 5),
         ("Uncategorized / components", 14),
     ]
     assert sum(value for _, value in categories) == current_data()["technical"]["counts"]["glyphs"]
@@ -1041,7 +1041,7 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
             """
             <div class="section-title">
               <div class="label">Glyph Category Data</div>
-              <h2>1,000 glyphs organized by production category.</h2>
+              <h2>1,027 glyphs organized by production category.</h2>
             </div>
             <div class="bar-chart">
               """
@@ -1077,7 +1077,7 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
             <div class="final-grid">
               <div class="final-title">
                 <div class="label">Final Technical / SIL Font</div>
-                <h2>{e(current_metadata().get("family", "Square Bot Sans"))} {e(current_metadata().get("version", "v2.011"))}</h2>
+                <h2>{e(current_metadata().get("family", "Square Bot Sans"))} {e(current_metadata().get("version", "v2.012"))}</h2>
               </div>
               <div class="final-table">
                 <div class="final-row">
@@ -1090,7 +1090,7 @@ def build_pages(data: dict | None = None, templates: TemplateStore | None = None
                 </div>
                 <div class="final-row">
                   <div class="label">Export State</div>
-                  <p>12 masters / 49 active instances / 960 exporting glyphs / OpenType features verified against the live Glyphs source.</p>
+                  <p>12 masters / 49 active instances / 989 exporting glyphs / OpenType features verified against the live Glyphs source.</p>
                 </div>
                 <div class="final-row">
                   <div class="label">Foundry</div>

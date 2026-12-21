@@ -5,6 +5,12 @@ kernLeft = O;
 kernRight = O;
 layers = (
 {
+anchors = (
+{
+name = center;
+pos = (248,364);
+}
+);
 background = {
 shapes = (
 {
@@ -60,6 +66,12 @@ ref = _tail.Q;
 width = 495;
 },
 {
+anchors = (
+{
+name = center;
+pos = (207,364);
+}
+);
 background = {
 shapes = (
 {
@@ -115,6 +127,12 @@ ref = _tail.Q;
 width = 414;
 },
 {
+anchors = (
+{
+name = center;
+pos = (218,364);
+}
+);
 background = {
 shapes = (
 {
@@ -170,6 +188,12 @@ ref = _tail.Q;
 width = 436;
 },
 {
+anchors = (
+{
+name = center;
+pos = (464,364);
+}
+);
 background = {
 shapes = (
 {
@@ -225,6 +249,12 @@ ref = _tail.Q;
 width = 928;
 },
 {
+anchors = (
+{
+name = center;
+pos = (461,364);
+}
+);
 background = {
 shapes = (
 {
@@ -280,6 +310,12 @@ ref = _tail.Q;
 width = 922;
 },
 {
+anchors = (
+{
+name = center;
+pos = (248,364);
+}
+);
 background = {
 shapes = (
 {
@@ -335,6 +371,12 @@ ref = _tail.Q;
 width = 495;
 },
 {
+anchors = (
+{
+name = center;
+pos = (452,364);
+}
+);
 background = {
 shapes = (
 {
@@ -390,6 +432,12 @@ ref = _tail.Q;
 width = 904;
 },
 {
+anchors = (
+{
+name = center;
+pos = (470,364);
+}
+);
 background = {
 shapes = (
 {
@@ -445,6 +493,12 @@ ref = _tail.Q;
 width = 940;
 },
 {
+anchors = (
+{
+name = center;
+pos = (228,364);
+}
+);
 background = {
 shapes = (
 {
@@ -500,6 +554,12 @@ ref = _tail.Q;
 width = 456;
 },
 {
+anchors = (
+{
+name = center;
+pos = (222,364);
+}
+);
 background = {
 shapes = (
 {
@@ -555,6 +615,12 @@ ref = _tail.Q;
 width = 445;
 },
 {
+anchors = (
+{
+name = center;
+pos = (493,364);
+}
+);
 background = {
 shapes = (
 {
@@ -610,6 +676,12 @@ ref = _tail.Q;
 width = 986;
 },
 {
+anchors = (
+{
+name = center;
+pos = (492,364);
+}
+);
 background = {
 shapes = (
 {

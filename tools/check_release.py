@@ -65,7 +65,7 @@ def validate(path, output):
     names = font["name"]
     assert names.getDebugName(5).startswith("Version " + VERSION)
     assert abs(font["head"].fontRevision - float(VERSION)) < 0.0001
-    assert names.getDebugName(6) and len(font.getGlyphOrder()) == 960
+    assert names.getDebugName(6) and len(font.getGlyphOrder()) == 989
     assert font.getGlyphOrder()[0] == ".notdef"
     if "VF-Regular" not in path.name:
         expected = GF_FAMILY if path.parent.name == "googlefonts" else FAMILY
@@ -81,6 +81,8 @@ def validate(path, output):
     for string, tag in [("->", "dlig"), ("0", "zero"), ("abc", "smcp")]:
         assert shape(face, string, {tag: False}) != shape(face, string, {tag: True}), tag
     check_small_caps(face)
+    assert shape(face, "K", {"ss07": 0}) != shape(face, "K", {"ss07": 1})
+    assert {0x2028, 0x2029}.issubset(font.getBestCmap())
     locations = [{}]
     if "fvar" in font:
         axes = {a.axisTag: a for a in font["fvar"].axes}
@@ -91,6 +93,19 @@ def validate(path, output):
         assert (wd.minValue, wd.maxValue) == ((75, 125) if gf else (80, 120))
         if gf:
             italic = "Italic" in path.name
+            if not italic:
+                # At the width midpoint the rotated n must share the u baseline.
+                glyf = font["glyf"]
+                cmap = font.getBestCmap()
+                accented_u = [cmap[ord(c)] for c in "úŭǔûüùưűūụủứừửữựųůũ"]
+                accented_u.extend(cmap[ord(c)] + ".ss01" for c in "üụự")
+                base, _, base_flags = glyf["u"].getCoordinates(glyf)
+                foot = {p for p, flag in zip(base, base_flags) if flag & 1 and p[1] == 0}
+                assert len(foot) == 2
+                for name in accented_u:
+                    points, _, flags = glyf[name].getCoordinates(glyf)
+                    on_curve = {pt for pt, flag in zip(points, flags) if flag & 1}
+                    assert foot <= on_curve, name
             assert bool(font["OS/2"].fsSelection & 1) == italic
             instances = font["fvar"].instances
             assert len(instances) == 8

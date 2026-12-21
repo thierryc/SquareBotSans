@@ -11,6 +11,10 @@ name = bottom;
 pos = (377,0);
 },
 {
+name = center;
+pos = (376,273);
+},
+{
 name = top;
 pos = (377,546);
 }
@@ -119,6 +123,10 @@ name = bottom;
 pos = (328,0);
 },
 {
+name = center;
+pos = (328,258);
+},
+{
 name = top;
 pos = (328,515);
 }
@@ -213,6 +221,10 @@ anchors = (
 {
 name = bottom;
 pos = (343,0);
+},
+{
+name = center;
+pos = (341,262);
 },
 {
 name = top;
@@ -311,6 +323,10 @@ name = bottom;
 pos = (524,0);
 },
 {
+name = center;
+pos = (520,258);
+},
+{
 name = top;
 pos = (524,516);
 }
@@ -405,6 +421,10 @@ anchors = (
 {
 name = bottom;
 pos = (541,0);
+},
+{
+name = center;
+pos = (538,262);
 },
 {
 name = top;
@@ -505,6 +525,10 @@ anchors = (
 {
 name = bottom;
 pos = (319,0);
+},
+{
+name = center;
+pos = (346,273);
 },
 {
 name = top;
@@ -663,6 +687,10 @@ name = bottom;
 pos = (488,0);
 },
 {
+name = center;
+pos = (507,258);
+},
+{
 name = top;
 pos = (598,516);
 }
@@ -811,6 +839,10 @@ name = bottom;
 pos = (511,0);
 },
 {
+name = center;
+pos = (530,262);
+},
+{
 name = top;
 pos = (623,525);
 }
@@ -953,6 +985,10 @@ anchors = (
 {
 name = bottom;
 pos = (283,0);
+},
+{
+name = center;
+pos = (308,262);
 },
 {
 name = top;
@@ -1103,6 +1139,10 @@ name = bottom;
 pos = (276,0);
 },
 {
+name = center;
+pos = (296,258);
+},
+{
 name = top;
 pos = (386,515);
 }
@@ -1251,6 +1291,10 @@ name = bottom;
 pos = (601,0);
 },
 {
+name = center;
+pos = (601,272);
+},
+{
 name = top;
 pos = (601,545);
 }
@@ -1345,6 +1389,10 @@ anchors = (
 {
 name = bottom;
 pos = (564,0);
+},
+{
+name = center;
+pos = (589,272);
 },
 {
 name = top;

@@ -4,6 +4,10 @@ layers = (
 {
 anchors = (
 {
+name = caret_1;
+pos = (250,0);
+},
+{
 name = center;
 pos = (700,361);
 }
@@ -19,6 +23,10 @@ width = 500;
 },
 {
 anchors = (
+{
+name = caret_1;
+pos = (256,0);
+},
 {
 name = center;
 pos = (727,361);
@@ -36,6 +44,10 @@ width = 512;
 {
 anchors = (
 {
+name = caret_1;
+pos = (250,0);
+},
+{
 name = center;
 pos = (746,361);
 }
@@ -51,6 +63,10 @@ width = 500;
 },
 {
 anchors = (
+{
+name = caret_1;
+pos = (360,0);
+},
 {
 name = center;
 pos = (1129,361);
@@ -68,6 +84,10 @@ width = 720;
 {
 anchors = (
 {
+name = caret_1;
+pos = (360,0);
+},
+{
 name = center;
 pos = (1119,361);
 }
@@ -83,6 +103,10 @@ width = 720;
 },
 {
 anchors = (
+{
+name = caret_1;
+pos = (352,0);
+},
 {
 name = center;
 pos = (1133,361);
@@ -100,6 +124,10 @@ width = 704;
 {
 anchors = (
 {
+name = caret_1;
+pos = (250,0);
+},
+{
 name = center;
 pos = (723,361);
 }
@@ -115,6 +143,10 @@ width = 499;
 },
 {
 anchors = (
+{
+name = caret_1;
+pos = (251,0);
+},
 {
 name = center;
 pos = (741,361);
@@ -132,6 +164,10 @@ width = 502;
 {
 anchors = (
 {
+name = caret_1;
+pos = (254,0);
+},
+{
 name = center;
 pos = (767,361);
 }
@@ -147,6 +183,10 @@ width = 508;
 },
 {
 anchors = (
+{
+name = caret_1;
+pos = (361,0);
+},
 {
 name = center;
 pos = (1153,361);
@@ -164,6 +204,10 @@ width = 722;
 {
 anchors = (
 {
+name = caret_1;
+pos = (362,0);
+},
+{
 name = center;
 pos = (1142,361);
 }
@@ -179,6 +223,10 @@ width = 723;
 },
 {
 anchors = (
+{
+name = caret_1;
+pos = (352,0);
+},
 {
 name = center;
 pos = (1150,361);

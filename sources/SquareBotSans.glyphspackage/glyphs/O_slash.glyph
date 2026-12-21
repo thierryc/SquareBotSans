@@ -15,7 +15,7 @@ pos = (11,0);
 ref = O;
 },
 {
-pos = (-16,-4);
+pos = (453,-4);
 ref = uni0338.case;
 }
 );
@@ -33,7 +33,7 @@ pos = (1,0);
 ref = O;
 },
 {
-pos = (2,-4);
+pos = (435,-4);
 ref = uni0338.case;
 }
 );
@@ -51,7 +51,7 @@ pos = (7,0);
 ref = O;
 },
 {
-pos = (-34,-4);
+pos = (542,-4);
 ref = uni0338.case;
 }
 );
@@ -69,7 +69,7 @@ pos = (1,0);
 ref = O;
 },
 {
-pos = (121,-4);
+pos = (808,-4);
 ref = uni0338.case;
 }
 );
@@ -86,7 +86,7 @@ identifier = 1B26B639;
 ref = O;
 },
 {
-pos = (92,-4);
+pos = (827,-4);
 ref = uni0338.case;
 }
 );
@@ -104,7 +104,7 @@ pos = (5,0);
 ref = O;
 },
 {
-pos = (-23,-4);
+pos = (526,-4);
 ref = uni0338.case;
 }
 );
@@ -121,7 +121,7 @@ identifier = B43A97DC;
 ref = O;
 },
 {
-pos = (190,-4);
+pos = (712,-4);
 ref = uni0338.case;
 }
 );
@@ -138,7 +138,7 @@ identifier = 31830AA4;
 ref = O;
 },
 {
-pos = (184,-4);
+pos = (754,-4);
 ref = uni0338.case;
 }
 );
@@ -155,7 +155,7 @@ identifier = 3EDC573C;
 ref = O;
 },
 {
-pos = (25,-4);
+pos = (431,-4);
 ref = uni0338.case;
 }
 );
@@ -172,7 +172,7 @@ identifier = 5BB0E409;
 ref = O;
 },
 {
-pos = (70,-4);
+pos = (374,-4);
 ref = uni0338.case;
 }
 );
@@ -193,7 +193,7 @@ alignment = -1;
 attr = {
 identifier = 6BDBD48F;
 };
-pos = (110,-4);
+pos = (875,-4);
 ref = uni0338.case;
 }
 );
@@ -214,7 +214,7 @@ alignment = -1;
 attr = {
 identifier = 09C6A1B8;
 };
-pos = (170,-4);
+pos = (816,-4);
 ref = uni0338.case;
 }
 );

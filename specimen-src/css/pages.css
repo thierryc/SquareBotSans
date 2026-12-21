@@ -516,7 +516,7 @@
     .ss-table {
       display: flex;
       flex-direction: column;
-      gap: 2.6mm;
+      gap: 1.5mm;
     }
 
     .ss-row {
@@ -525,8 +525,8 @@
       gap: var(--gutter);
       align-items: baseline;
       border-top: .35mm solid var(--line);
-      padding-top: 2.3mm;
-      min-height: 20mm;
+      padding-top: 1.5mm;
+      min-height: 17mm;
     }
 
     .ss-sample {

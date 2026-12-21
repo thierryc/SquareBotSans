@@ -6,7 +6,7 @@ groups:
   - name: Position
     tags: [numr, dnom, ordn]
   - name: Stylistic Sets
-    tags: [ss01, ss02, ss03, ss04, ss05, ss06]
+    tags: [ss01, ss02, ss03, ss04, ss05, ss06, ss07]
   - name: Symbols
     tags: [arrows, math, separators, technical marks]
 comparisons:
@@ -21,3 +21,4 @@ stylistic_sets:
   - {tag: SS04, name: Alternate l and fl, sample: 'low flight'}
   - {tag: SS05, name: Compact r, sample: 'rare reactor'}
   - {tag: SS06, name: Technical I and zero, sample: 'O0 I1 INDEX'}
+  - {tag: SS07, name: Alternate K, sample: 'KICKSTART'}

@@ -29,6 +29,7 @@ from fontTools.ttLib.tables._g_l_y_f import (
     UNSCALED_COMPONENT_OFFSET,
     USE_MY_METRICS,
 )
+from fontTools.misc.roundTools import otRound
 from fontTools.misc.transform import Transform
 from fontTools.ttLib import TTFont, newTable
 from fontTools.ttLib.tables.TupleVariation import TupleVariation
@@ -47,7 +48,7 @@ LOCAL_WOFF2 = ROOT / "fonts" / "variable" / "SquareBotSans[ital,wdth,wght].woff2
 GF_ROMAN_TTF = ROOT / "fonts" / "googlefonts" / "SquareBotSans[wdth,wght].ttf"
 GF_ITALIC_TTF = ROOT / "fonts" / "googlefonts" / "SquareBotSans-Italic[wdth,wght].ttf"
 
-VERSION = "2.011"
+VERSION = "2.012"
 FAMILY = "Square Bot Sans"
 LOCAL_FAMILY = FAMILY
 # The standard ExtraLight Italic style must fit the 32-character combined name.
@@ -350,8 +351,10 @@ def _component_from_transform(
     xx, xy, yx, yy, dx, dy = transform
     component = GlyphComponent()
     component.glyphName = glyph_name
-    component.x = round(dx)
-    component.y = round(dy)
+    # Match glyf serialization at half units when re-centering the width axis.
+    # For example, the flipped n in uacute needs the same 524.5 → 525 as in u.
+    component.x = otRound(dx)
+    component.y = otRound(dy)
     component.flags = flags & (
         ROUND_XY_TO_GRID
         | USE_MY_METRICS
@@ -436,7 +439,7 @@ def _flatten_nested_components(font: TTFont) -> None:
                         linear = Transform(*matrix[:4], 0, 0)
                         points.extend(expand(child, move.transform(linear))[:-4])
                     else:
-                        points.append(tuple(round(v) for v in move.transformPoint((0, 0))))
+                        points.append(tuple(otRound(v) for v in move.transformPoint((0, 0))))
                 return points + offsets[-4:]
 
             deltas = expand(name, Transform())
@@ -568,6 +571,12 @@ def _prepare_google_font(font: TTFont, style: str, postscript_suffix: str, *, it
         family=GF_FAMILY,
         flatten_nested_components=True,
     )
+    # This linked pair varies only in weight, width and slope. The WWS bit
+    # is defined from OS/2 version 4 and excludes separate WWS names.
+    if font["OS/2"].version < 4:
+        raise ValueError("WWS requires OS/2 version 4 or newer")
+    _drop_name_ids(font, {21, 22})
+    font["OS/2"].fsSelection |= 1 << 8
     _set_meta_script_lang_tags(font)
     _normalize_gf_width_axis(font)
     _drop_name_ids(font, {16, 17})

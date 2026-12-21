@@ -160,7 +160,7 @@ pos = (338,0);
 ref = periodcentered.loclCAT.case;
 }
 );
-width = 404;
+width = 549;
 },
 {
 background = {
@@ -515,7 +515,7 @@ pos = (346,0);
 ref = periodcentered.loclCAT.case;
 }
 );
-width = 413;
+width = 557;
 },
 {
 background = {
@@ -586,7 +586,7 @@ pos = (660,0);
 ref = periodcentered.loclCAT.case;
 }
 );
-width = 761;
+width = 801;
 },
 {
 background = {
@@ -657,7 +657,7 @@ pos = (679,0);
 ref = periodcentered.loclCAT.case;
 }
 );
-width = 823;
+width = 883;
 },
 {
 layerId = "B2A2C094-0A8E-4CD4-B0FB-CC77B76A82B9";
@@ -691,7 +691,7 @@ pos = (773,0);
 ref = periodcentered.loclCAT.case;
 }
 );
-width = 797;
+width = 1067;
 }
 );
 unicode = 319;

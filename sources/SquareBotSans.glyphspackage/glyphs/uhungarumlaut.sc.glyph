@@ -8,7 +8,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (115,0);
+pos = (394,0);
 ref = uni030B;
 }
 );
@@ -21,7 +21,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (94,0);
+pos = (448,0);
 ref = uni030B;
 }
 );
@@ -34,7 +34,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (52,0);
+pos = (519,0);
 ref = uni030B;
 }
 );
@@ -47,7 +47,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (309,0);
+pos = (630,0);
 ref = uni030B;
 }
 );
@@ -60,7 +60,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (222,0);
+pos = (730,0);
 ref = uni030B;
 }
 );
@@ -73,7 +73,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (234,0);
+pos = (859,0);
 ref = uni030B;
 }
 );
@@ -86,7 +86,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (113,0);
+pos = (392,0);
 ref = uni030B;
 }
 );
@@ -99,7 +99,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (83,0);
+pos = (448,0);
 ref = uni030B;
 }
 );
@@ -112,7 +112,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (26,0);
+pos = (538,0);
 ref = uni030B;
 }
 );
@@ -125,7 +125,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (314,0);
+pos = (638,0);
 ref = uni030B;
 }
 );
@@ -138,7 +138,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (241,0);
+pos = (753,0);
 ref = uni030B;
 }
 );
@@ -151,7 +151,7 @@ shapes = (
 ref = u.sc;
 },
 {
-pos = (232,0);
+pos = (857,0);
 ref = uni030B;
 }
 );

@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 2.012 - 2026-12-21
+
+- Added 17 Latin and auxiliary characters plus the Unicode line and paragraph separators. The source contains 1,027 glyphs, of which 989 export.
+- Improved combining accents on i and j, overlay placement, and Catalan L·L spacing. Joined the outlines of barred I forms and refined the ampersand and empty-set alignment.
+- Restored the alternate uppercase K as stylistic set `ss07`.
+- Corrected component rounding in the separate Google Fonts build so accented u forms sit on the baseline.
+- Updated all 48 static styles, the three-axis variable font, webfonts and both specimen sizes. The italic design remains in development.
+
 ## 2.011 - 2026-12-20
 
 - Added small-cap coverage for 43 lowercase and 70 uppercase inputs, including Vietnamese tone marks, accented letters, ligatures and sharp S. Both ß and ẞ use the small-cap sharp S.

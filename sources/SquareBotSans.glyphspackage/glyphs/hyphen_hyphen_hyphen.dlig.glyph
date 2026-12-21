@@ -2,6 +2,16 @@
 glyphname = hyphen_hyphen_hyphen.dlig;
 layers = (
 {
+anchors = (
+{
+name = caret_1;
+pos = (264,0);
+},
+{
+name = caret_2;
+pos = (528,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -25,6 +35,16 @@ nodes = (
 width = 792;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (280,0);
+},
+{
+name = caret_2;
+pos = (560,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -48,6 +68,16 @@ nodes = (
 width = 840;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (327,0);
+},
+{
+name = caret_2;
+pos = (655,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -71,6 +101,16 @@ nodes = (
 width = 982;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (349,0);
+},
+{
+name = caret_2;
+pos = (698,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -94,6 +134,16 @@ nodes = (
 width = 1047;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (358,0);
+},
+{
+name = caret_2;
+pos = (716,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -117,6 +167,16 @@ nodes = (
 width = 1074;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (389,0);
+},
+{
+name = caret_2;
+pos = (778,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -140,6 +200,16 @@ nodes = (
 width = 1167;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (266,0);
+},
+{
+name = caret_2;
+pos = (531,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -163,6 +233,16 @@ nodes = (
 width = 797;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (283,0);
+},
+{
+name = caret_2;
+pos = (566,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -186,6 +266,16 @@ nodes = (
 width = 849;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (345,0);
+},
+{
+name = caret_2;
+pos = (689,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -209,6 +299,16 @@ nodes = (
 width = 1034;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (383,0);
+},
+{
+name = caret_2;
+pos = (766,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -232,6 +332,16 @@ nodes = (
 width = 1149;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (392,0);
+},
+{
+name = caret_2;
+pos = (784,0);
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -255,6 +365,16 @@ nodes = (
 width = 1176;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (427,0);
+},
+{
+name = caret_2;
+pos = (854,0);
+}
+);
 hints = (
 {
 horizontal = 1;

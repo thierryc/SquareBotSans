@@ -69,7 +69,7 @@ attr = {
 identifier = 1100C4BD;
 };
 pos = (334,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
 width = 460;
@@ -140,7 +140,7 @@ attr = {
 identifier = 4D8D2543;
 };
 pos = (334,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
 width = 496;
@@ -211,10 +211,10 @@ attr = {
 identifier = 7C33C064;
 };
 pos = (338,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
-width = 558;
+width = 549;
 },
 {
 background = {
@@ -282,7 +282,7 @@ attr = {
 identifier = E0A0D2E6;
 };
 pos = (683,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
 width = 825;
@@ -353,7 +353,7 @@ attr = {
 identifier = 2CAC589A;
 };
 pos = (692,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
 width = 895;
@@ -424,7 +424,7 @@ attr = {
 identifier = D27EC471;
 };
 pos = (347,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
 width = 474;
@@ -495,7 +495,7 @@ attr = {
 identifier = 770CEFEC;
 };
 pos = (337,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
 width = 500;
@@ -566,10 +566,10 @@ attr = {
 identifier = FFEFB87A;
 };
 pos = (334,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
-width = 554;
+width = 545;
 },
 {
 background = {
@@ -637,7 +637,7 @@ attr = {
 identifier = 5AB37DEE;
 };
 pos = (710,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
 width = 851;
@@ -708,7 +708,7 @@ attr = {
 identifier = D7709506;
 };
 pos = (718,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
 width = 922;
@@ -725,7 +725,7 @@ attr = {
 identifier = CC9776D8;
 };
 pos = (769,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
 width = 1065;
@@ -742,7 +742,7 @@ attr = {
 identifier = F89EAF3F;
 };
 pos = (785,0);
-ref = periodcentered.loclCAT.case.ss01;
+ref = periodcentered.CAT.case.ss01;
 }
 );
 width = 1079;

@@ -1,5 +1,30 @@
 # Square Bot Sans publication review
 
+## 2.012 · 21 December 2026
+
+The direct download contains 48 static OTFs, their matching WOFF2s and the full three-axis TTF and WOFF2. The ZIP also includes both 27-page PDF specimens, credits, the SIL Open Font License, checks and a SHA-256 manifest. The italic design remains in development.
+
+The release source contains 1,027 glyphs, including 989 exporting glyphs. The exported fonts map 577 code points. The full WOFF2 includes all 87 characters flagged by the Google Fonts subset check. Testing covered combining accents, the Catalan middle dot, Turkish small caps and the alternate K at 27 variable locations.
+
+All 102 repository fonts passed OpenType Sanitizer and the release checks. HarfBuzz exercised the 113 small-cap inputs added in 2.011 and both forms of sharp S in each file. The IJ regression suite checked 162 combinations of files and axis positions.
+
+| Offline FontBakery 1.1.0 profile | Pass | Warn | Fail | Fatal or error |
+| --- | ---: | ---: | ---: | ---: |
+| Universal, normal width OTF | 1101 | 18 | 0 | 0 |
+| Universal, condensed OTF | 1103 | 19 | 0 | 0 |
+| Universal, expanded OTF | 1097 | 16 | 0 | 0 |
+| OpenType, three-axis public TTF | 47 | 0 | 0 | 0 |
+| Google Fonts, separate candidates | 346 | 3 | 2 | 0 |
+
+### Google Fonts candidates
+
+The separate Roman and Italic candidates remain outside the public ZIP. Submission is pending. FontBakery continues to flag Windows menu length for 20 combinations of family and STAT labels in each candidate.
+
+Fontspector 1.7.4 ran offline with the Google Fonts profile and recorded 263 passes, 3 warnings, 15 informational results, 82 skips and no failures, fatal results or errors.
+
+- Two warnings cover the same 87 code points outside the currently declared Google Fonts subsets, one warning per file.
+- One Roman alignment warning covers 53 distinct locations across 37 glyphs. The report includes two duplicate entries. The build now applies OpenType rounding to flattened components. All 44 stem points on 22 accented lowercase u forms align at the baseline. Six newly flagged uppercase horn variants match the base Ư and the full variable font.
+
 ## 2.011 · 20 December 2026
 
 The ZIP contains 48 desktop OTFs, 48 static WOFF2s, the three-axis TTF and its WOFF2, both PDF specimens, credits, the OFL, checks and a manifest. The italic design remains in development.
