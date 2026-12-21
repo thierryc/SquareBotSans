@@ -2,6 +2,7 @@
 from io import BytesIO
 from pathlib import Path
 import subprocess
+from shutil import which
 from tempfile import TemporaryDirectory
 
 import uharfbuzz as hb
@@ -61,7 +62,11 @@ def check_ij(font, face, location):
 def validate(path, output, *, googlefonts=False):
     gf = googlefonts or path.parent.name == "googlefonts"
     assert path.stat().st_size
-    subprocess.run(["ots-sanitize", str(path), str(output)], check=True, capture_output=True)
+    sanitizer = which("ots-sanitize")
+    if sanitizer is None:
+        from ots import OTS_SANITIZE
+        sanitizer = OTS_SANITIZE
+    subprocess.run([sanitizer, str(path), str(output)], check=True, stdout=subprocess.PIPE)
     font = TTFont(path)
     names = font["name"]
     assert names.getDebugName(5).startswith("Version " + VERSION)

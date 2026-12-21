@@ -12,7 +12,11 @@ Use an isolated clean checkout. Leave unrelated Glyphs edits and autosaves outsi
 
 For later Google submission, run the current Fontspector Google Fonts profile, resolve its findings and follow the current Google Fonts contribution guide.
 
-## Test both variable builds in isolation
+## Build the Google Fonts pair from source
+
+Run `./sources/build.sh` and `python tools/check_googlefonts.py --compare-design` in the project environment. This is the open-source build used by GitHub Actions. See the [comparison and QA notes](../documentation/GOOGLE_FONTS.md) before promoting any source-built files.
+
+## Test both native variable builds in isolation
 
 Start with the full native export from the saved 12-master source. The GitHub build retains all three axes and 48 named instances. The Google Fonts build creates two files from the same original export by fixing `ital` at 0 and 1 before restricting width. Each file has eight named weights and five width labels. The Google Fonts family name is **Squarebot Sans**. Repository filenames keep their original capitalization, and the staging directory uses the catalog filenames from `METADATA.pb`.
 

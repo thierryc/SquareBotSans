@@ -1,10 +1,12 @@
 """Verify the staged Google Fonts pair, its upstream map and GF Latin Core."""
 import argparse
 from importlib.resources import files
+from itertools import product
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import yaml
+from fontTools.pens.boundsPen import BoundsPen
 from fontTools.ttLib import TTFont
 from gftools.fonts_public_pb2 import FamilyProto
 from glyphsLib.glyphdata import get_glyph
@@ -31,6 +33,50 @@ def compare_tables(original, rebuilt):
             require(a == b, f"{original.name} differs in {tag}")
 
 
+# Five production names differ between Glyphs and glyphsLib for this release.
+SOURCE_NAMES = {
+    "J_acutecomb": "uni004A0301",
+    "j_acutecomb": "uni006A0301",
+    "j_acutecomb.sc": "uni006A0301.sc",
+    "uni00B5": "uni03BC.1",
+    "uni00B5.sc": "uni03BC.sc",
+}
+
+
+def outline_bounds(glyph_set, name):
+    pen = BoundsPen(glyph_set)
+    glyph_set[name].draw(pen)
+    return pen.bounds
+
+
+def compare_design(original, rebuilt):
+    """Check geometry and coverage without requiring identical curve conversion."""
+    with TTFont(original) as ref:
+        names = {n: SOURCE_NAMES.get(n, n) for n in ref.getGlyphOrder()}
+        require(set(names.values()) == set(rebuilt.getGlyphOrder()), "Glyph inventory changed")
+        require({cp: names[n] for cp, n in ref.getBestCmap().items()} == rebuilt.getBestCmap(),
+                "Unicode mapping changed")
+        for tag in ("GSUB", "GPOS"):
+            def features(font):
+                return {r.FeatureTag for r in font[tag].table.FeatureList.FeatureRecord}
+            require(features(ref) == features(rebuilt), f"{tag} feature set changed")
+        maximum = 0
+        for width, weight in product((75, 100, 125), (200, 400, 900)):
+            location = {"wdth": width, "wght": weight}
+            old, new = (f.getGlyphSet(location=location) for f in (ref, rebuilt))
+            for before, after in names.items():
+                label = f"{before} at {location}"
+                require(old[before].width == new[after].width, f"Advance changed for {label}")
+                a, b = outline_bounds(old, before), outline_bounds(new, after)
+                require((a is None) == (b is None), f"Empty outline changed for {label}")
+                if a is not None:
+                    distance = max(abs(x - y) for x, y in zip(a, b))
+                    require(distance <= 4, f"Bounds moved {distance:g} units for {label}")
+                    maximum = max(maximum, distance)
+        print(f"{len(names)} glyphs at 9 locations, identical advances, "
+              f"maximum outline bounds difference {maximum:g} units")
+
+
 def check_core(font):
     data = files("glyphsets").joinpath("results")
     encoded = data.joinpath("nam/GF_Latin_Core.nam").read_text().splitlines()
@@ -49,7 +95,9 @@ def check_core(font):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--compare", action="store_true", help="Match the checked-in release TTFs")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--compare", action="store_true", help="Exact table check for native exports")
+    mode.add_argument("--compare-design", action="store_true", help="Compare source build to release")
     args = parser.parse_args()
     directory = GF_STAGING_DIR
     family = text_format.Parse((directory / "METADATA.pb").read_text(), FamilyProto())
@@ -78,6 +126,8 @@ def main():
             with TTFont(path) as font:
                 if args.compare:
                     compare_tables(paths[path.name], font)
+                if args.compare_design:
+                    compare_design(paths[path.name], font)
                 for i, value in [(0, record.copyright), (1, record.name), (4, record.full_name),
                                  (6, record.post_script_name)]:
                     require(font["name"].getDebugName(i) == value, f"Metadata mismatch at name {i}")

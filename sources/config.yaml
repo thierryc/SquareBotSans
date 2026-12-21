@@ -1,6 +1,5 @@
-# Editable design source. See sources/build.sh for the catalog build.
-# Glyphs exports the native three-axis TTF. The build pins ital at 0 and 1
-# and recenters width for the separate Squarebot Sans variable fonts.
+# sources/build.sh compiles all 12 masters, normalizes ital, then builds
+# the two catalog VFs. This config alone does not perform those steps.
 sources:
   - SquareBotSans.glyphspackage
 axisOrder:

@@ -1,7 +1,8 @@
 Square Bot Sans contributors
 
-- Thierry Charbonnel
+- Thierry Charbonnel (https://github.com/thierryc, https://ap.cx)
 
 Upstream project
 
-- The Hubot Sans Project Authors
+- The Hubot Sans Project Authors (https://github.com/github/hubot-sans)
+  Project contact: https://github.com/github/hubot-sans/issues

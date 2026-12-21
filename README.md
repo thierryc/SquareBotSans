@@ -12,7 +12,7 @@ Version 2.012 improves combining accents on i and j, centers the Catalan middle 
 
 [Squarebot Sans proofs, comparison with Hubot Sans and build checks](documentation/GOOGLE_FONTS.md) · [Roman and Italic TTFs](fonts/googlefonts/)
 
-Run `./sources/build.sh` to regenerate the pair from the native variable export. The AP.CX download keeps its three-axis design.
+After installing the [build requirements](requirements.txt), run `./sources/build.sh` to compile the Roman and Italic directly from the Glyphs package with open-source tools. Run `python tools/check_googlefonts.py --compare-design` in the same Python environment to compare the results with the checked-in native candidates. [GitHub Actions](https://github.com/thierryc/SquareBotSans/actions/workflows/google-fonts.yml) builds and tests the pair on Linux. The AP.CX download keeps its three-axis design.
 
 ## Files
 
@@ -23,7 +23,7 @@ Run `./sources/build.sh` to regenerate the pair from the native variable export.
 - `fonts/googlefonts/` contains the Google Fonts candidate TTF exports, split into Roman and Italic variable fonts.
 - `docs/` contains publication notes, coverage notes, and release-readiness review material.
 - `documentation/` contains Google Fonts-style family description material.
-- `documentation/article/` contains the poster asset used by the README and Google Fonts article package.
+- `documentation/article/` contains the poster asset used by the README.
 
 ## Install
 

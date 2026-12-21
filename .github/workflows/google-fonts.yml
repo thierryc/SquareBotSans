@@ -1,0 +1,55 @@
+name: Google Fonts source build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.14"
+          cache: pip
+      - name: Install build and QA tools
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -o fontspector.tar.gz https://github.com/fonttools/fontspector/releases/download/fontspector-v1.7.4/fontspector-v1.7.4-x86_64-unknown-linux-gnu.tar.gz
+          echo "4b1a0af657a4645a56958fadb3b921bce6489bda6d7d1ae8f3ac33baab8e2257  fontspector.tar.gz" | sha256sum -c -
+          tar -xzf fontspector.tar.gz --strip-components=1
+          ./fontspector --version
+      - name: Test axis mapping and component rounding
+        run: python -m unittest discover -s tests
+      - name: Build Roman and Italic from the Glyphs package
+        run: ./sources/build.sh
+      - name: Check design, shaping, coverage, metadata and OpenType sanitization
+        run: python tools/check_googlefonts.py --compare-design
+      - name: Run Fontspector Google Fonts profile
+        run: |
+          "$RUNNER_TEMP/fontspector" -p googlefonts --skip-network --full-lists \
+            --json build/googlefonts/fontspector.json build/googlefonts/squarebotsans/*.ttf
+      - name: Verify repeatable TTFs and unchanged release files
+        run: |
+          sha256sum build/googlefonts/squarebotsans/*.ttf > build/googlefonts/SHA256SUMS
+          ./sources/build.sh
+          sha256sum -c build/googlefonts/SHA256SUMS
+          git diff --exit-code -- sources fonts
+      - name: Upload review files
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: squarebot-google-fonts
+          path: build/googlefonts/
+          if-no-files-found: error
+          retention-days: 14

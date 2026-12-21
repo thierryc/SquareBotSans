@@ -16,6 +16,7 @@ from shutil import copy2
 import math
 import shutil
 import subprocess
+from tempfile import TemporaryDirectory
 import sys
 
 from fontTools.otlLib.builder import buildStatTable
@@ -744,16 +745,22 @@ def main() -> None:
     if args.googlefonts_only:
         if args.output_dir:
             parser.error("--googlefonts-only uses the Google Fonts staging directory")
-        source = args.source_vf or LOCAL_SOURCE_VF
-        if not source.is_file():
-            parser.error(f"Native VF not found: {source}")
-        with TTFont(source) as native:
-            if {a.axisTag for a in native["fvar"].axes} != {"ital", "wdth", "wght"}:
-                parser.error("Expected the native three-axis export")
-            if abs(native["head"].fontRevision - float(VERSION)) >= 0.0001:
-                parser.error(f"Expected native export for {VERSION}")
-        GF_STAGING_DIR.mkdir(parents=True, exist_ok=True)
-        build_googlefonts(source, GF_STAGING_DIR)
+        with TemporaryDirectory() as tmp:
+            source = args.source_vf
+            if source is None:
+                from compile_googlefonts import compile_source
+
+                source = Path(tmp) / "SquarebotSans.ttf"
+                compile_source(ROOT / "sources" / "SquareBotSans.glyphspackage", source)
+            if not source.is_file():
+                parser.error(f"Native VF not found: {source}")
+            with TTFont(source) as native:
+                if {a.axisTag for a in native["fvar"].axes} != {"ital", "wdth", "wght"}:
+                    parser.error("Expected the native three-axis export")
+                if abs(native["head"].fontRevision - float(VERSION)) >= 0.0001:
+                    parser.error(f"Expected native export for {VERSION}")
+            GF_STAGING_DIR.mkdir(parents=True, exist_ok=True)
+            build_googlefonts(source, GF_STAGING_DIR)
         print(f"Built the Google Fonts pair in {GF_STAGING_DIR.relative_to(ROOT)}")
         return
     if args.source_vf and not args.output_dir:

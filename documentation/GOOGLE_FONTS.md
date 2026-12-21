@@ -18,21 +18,37 @@ The reference is the [Google Fonts Hubot Sans 2.000 pair](https://github.com/goo
 
 The independent [Square Bot Sans release](https://github.com/thierryc/SquareBotSans/releases/tag/v2.012) uses a continuous italic axis. The catalog pair uses a separate Roman and Italic, each with eight named weights. Both vary from 200 to 900 in weight and 75 to 125 in width, with defaults of 400 and 100. The build pins the italic coordinate before adjusting width. The catalog filenames follow the spelling in the name table. [Upstream mappings](../fonts/googlefonts/upstream.yaml) preserve the repository paths.
 
-Install the [requirements](../requirements.txt) in a virtual environment, with OpenType Sanitizer and [Fontspector](https://github.com/fonttools/fontspector) on PATH. From the root, run the following commands.
+Install Python 3.14 and the [requirements](../requirements.txt). From the repository root run the following commands.
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 ./sources/build.sh
-.venv/bin/python tools/check_googlefonts.py --compare
-fontspector -p googlefonts --full-lists build/googlefonts/squarebotsans/*.ttf
+.venv/bin/python tools/check_googlefonts.py --compare-design
 ```
 
-The script rebuilds just the catalog pair in `build/googlefonts/squarebotsans/` from the checked-in [native Glyphs variable export](../fonts/variable/SquareBotSansVF-Regular.ttf). The editable source is the 12-master Glyphs package. The native step uses Glyphs 4.2 (4209) and is separate from the Python build. For a source change, export the enabled variable instance as plain TrueType with production names, smart-component decomposition, no autohinting and no overlap removal. Pass that file to `./sources/build.sh --source-vf /path/to/export.ttf`. Use `tools/check_googlefonts.py` without `--compare` for new designs. The configuration YAML alone does not implement the catalog conversion.
+The default build reads the editable [12-master package](../sources/SquareBotSans.glyphspackage) with fontmake and glyphsLib. It converts the 12-degree italic coordinates to a 0–1 axis in memory before compiling the three-axis intermediate. The build stops if a master is missing or the compiled italic has no outline variation in the test letters. No Glyphs installation or previous font export is needed. The two TTFs, OFL, article and staging metadata go into `build/googlefonts/squarebotsans/`. The script uses a fixed modification time for repeatability. Set `SOURCE_DATE_EPOCH` to override it.
 
-The comparison checks every TTF table, ignoring only the modification time and checksum adjustment fields in head. The verified environment used Python 3.14, fontTools 4.62.1, gftools 0.9.996, glyphsets 1.1.0, glyphsLib 6.13.1 and uharfbuzz 0.54.1.
+The [GitHub workflow](../.github/workflows/google-fonts.yml) runs on main, pull requests and manual dispatch. It builds twice, compares SHA-256 checksums, tests shaping, metadata, coverage and outlines, runs the OpenType Sanitizer and the offline Fontspector Google Fonts profile, then uploads review files for 14 days. It never publishes releases. To include network checks locally, install [Fontspector](https://github.com/fonttools/fontspector/releases/tag/fontspector-v1.7.4) and run `fontspector -p googlefonts --full-lists build/googlefonts/squarebotsans/*.ttf`.
 
-## Review results · 21 December 2026
+### Source build compared with the native 2.012 candidates
+
+The source build uses a different curve converter from Glyphs. Across 989 glyphs in each style at the nine combinations of widths 75, 100 and 125 and weights 200, 400 and 900, advance widths matched exactly. The largest differences in outline bounds were four units in Roman and three in Italic at 1,000 units per em. The comparison allows up to four units per edge and checks Unicode mapping and GSUB/GPOS feature tags. It does not establish identical outlines or kerning. The source build also emits MVAR instead of the native build’s BASE table.
+
+Two clean local builds with the pinned compiler versions produced matching checksums. Both files passed the sanitizer, shaping and Latin Core checks. Fontspector 1.7.4 with networking returned 264 passes, four warnings and no failures or errors. Each style has a subset warning and an overlapping-segment warning affecting S and its accents, @ and the dollar sign. Offline FontBakery 1.1.0 returned 343 passes, six warnings and the two Windows name-length failures described below. Its warnings cover overlapping segments, subset coverage and missing article artwork. Review these differences before replacing the native candidates.
+
+### Reproduce the checked-in native candidates
+
+The [repository TTFs](../fonts/googlefonts/) still come from the native Glyphs 4.2 (4209) export. The following commands rebuild that pair into the same staging folder and compare every table except the modification time and checksum adjustment in head.
+
+```sh
+./sources/build.sh --source-vf fonts/variable/SquareBotSansVF-Regular.ttf
+.venv/bin/python tools/check_googlefonts.py --compare
+```
+
+For a fresh native comparison, export the enabled variable instance as plain TrueType with production names, smart-component decomposition, no autohinting and no overlap removal. Supply the export path to `--source-vf`. The AP.CX release process is documented [separately](../docs/RELEASE.md).
+
+## Native candidate review results · 21 December 2026
 
 - Both TTFs passed OpenType Sanitizer, metadata and axis checks, the IJ and small-cap tests and all [GF Latin Core](https://github.com/googlefonts/glyphsets/blob/main/data/results/txt/nice-names/GF_Latin_Core.txt) checks. Each includes 319 required code points and five additional glyphs.
 - Fontspector 1.7.4 with the Google Fonts profile and network checks enabled returned 265 passes, 15 informational results, 80 skips, 3 warnings and no failures, fatal results or errors.
