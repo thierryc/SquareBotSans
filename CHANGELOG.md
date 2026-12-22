@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 2.013 - 2026-12-22
+
+- Grouped shared kerning adjustments and repacked the variable font's positioning data without changing advances or kerning.
+- Updated all desktop and web styles, the Google Fonts Roman and Italic candidates and the two specimen formats.
+- Published the experimental IFT package separately. Smaller layout patches cover precomposed Vietnamese and extended European text.
+
 ## 2.012 - 2026-12-21
 
 - Added 17 Latin and auxiliary characters plus the Unicode line and paragraph separators. The source contains 1,027 glyphs, of which 989 export.

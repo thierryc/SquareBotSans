@@ -79,6 +79,8 @@ def prepare_static(path, vf):
     buildStatTable(font, axes, macNames=False)
     _set_head_version(font)
     font.save(path)
+    from pack_kerning import pack
+    pack(path)
     _save_woff2(path, ROOT / "fonts/webfonts" / (path.stem + ".woff2"))
 
 

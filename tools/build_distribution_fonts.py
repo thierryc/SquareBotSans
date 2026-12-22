@@ -49,7 +49,7 @@ LOCAL_WOFF2 = ROOT / "fonts" / "variable" / "SquareBotSans[ital,wdth,wght].woff2
 GF_ROMAN_TTF = ROOT / "fonts" / "googlefonts" / "SquareBotSans[wdth,wght].ttf"
 GF_ITALIC_TTF = ROOT / "fonts" / "googlefonts" / "SquareBotSans-Italic[wdth,wght].ttf"
 
-VERSION = "2.012"
+VERSION = "2.013"
 FAMILY = "Square Bot Sans"
 LOCAL_FAMILY = FAMILY
 # The standard ExtraLight Italic style must fit the 32-character combined name.
@@ -688,6 +688,8 @@ def build_local(source: Path = LOCAL_SOURCE_VF, output: Path = LOCAL_TTF.parent)
     ttf = output / LOCAL_TTF.name
     _save_ttf(font, ttf)
     _expand_glyf_bounds(ttf)
+    from pack_kerning import pack
+    pack(ttf, incremental=True)
     _save_woff2(ttf, output / LOCAL_WOFF2.name)
 
 
@@ -706,6 +708,10 @@ def build_googlefonts(source: Path = LOCAL_SOURCE_VF, output: Path | None = None
         _rebuild_stat(font, True, int(italic), width_values=GF_WIDTH_VALUES)
         _save_ttf(font, path)
         _fix_nonhinting(path)
+        # Only the native exporter emits our specific pair positioning layout.
+        if source.name == LOCAL_SOURCE_VF.name:
+            from pack_kerning import pack
+            pack(path)
     if output is None:
         stage_googlefonts()
     else:

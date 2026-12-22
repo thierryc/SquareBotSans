@@ -7,7 +7,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 from build_distribution_fonts import ROOT, VERSION, FAMILY, LOCAL_TTF, LOCAL_WOFF2
 
-RELEASE_DATE = "2026-12-21"
+RELEASE_DATE = "2026-12-22"
 OUT = ROOT / "dist"
 PAPERS = ["specimen-squarebot-sans.pdf", "specimen-squarebot-sans-letter.pdf"]
 

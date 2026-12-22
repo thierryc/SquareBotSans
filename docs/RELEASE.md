@@ -33,3 +33,13 @@ fontspector -p googlefonts --skip-network --full-lists \
 ```
 
 Only the three-axis variable pair and the static styles go into the public download. Publishing a GitHub release, updating AP.CX and submitting the pair to Google Fonts are separate steps.
+
+## Experimental Incremental Font Transfer
+
+For 2.013 build 5 use the [W3C encoder](https://github.com/w3c/ift-encoder/tree/e2f1378baaea471f85baf0277166bf5e345ddf61) and the tagged public TTF. The script checks the exact input and plan hashes to avoid mixing incompatible patches. Review both hashes and repeat all comparisons for future releases.
+
+```sh
+python3 tools/build_ift.py 'fonts/variable/SquareBotSans[ital,wdth,wght].ttf' tools/ift-plan.txtpb /path/to/font2ift new-ift
+```
+
+Keep the base and all 19 patches together. Bundle the public WOFF2 fallback, CSS, license, segmentation plan, verification report and checksums separately from the desktop download. See the [IFT guide](https://ap.cx/ift/) for test sequences and the [experimental ZIP](https://github.com/thierryc/SquareBotSans/releases/download/v2.013/SquareBotSans-2.013-IFT-experimental.5.zip) for the complete payload.

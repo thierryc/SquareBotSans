@@ -1,5 +1,15 @@
 # Square Bot Sans publication review
 
+## 2.013 · 22 December 2026
+
+This release repacks the compiled 2.012 native exports without redrawing glyphs. The install ZIP contains 48 desktop OTFs, 48 matching WOFF2s, the three-axis TTF and WOFF2, both 27-page specimens, credits, license, reports and a SHA-256 manifest. The experimental IFT download is separate.
+
+All 102 repository fonts passed OpenType Sanitizer, small-cap checks and the release suite, including 162 IJ checks. Offline FontBakery 1.1.0 reported zero failures, fatal results and errors in the public OpenType and Universal profiles. The three-axis TTF passed 47 checks. The regular, condensed and expanded OTF groups passed 1,101, 1,103 and 1,097 checks with 18, 19 and 16 warnings respectively.
+
+The full variable font retains 195,090 nonzero kerning pairs. All 978,121 ordered pairs matched the previous release including variation deltas. HarfBuzz checked 14,782 pairs at 225 locations in both the TTF and fully expanded IFT. All 24 browser sequences matched the full font. The complete WOFF2 is 385,852 bytes.
+
+The [Google Fonts candidates](../documentation/GOOGLE_FONTS.md) remain separate. Both native and source builds passed Fontspector with warnings. Each build retains two FontBakery failures for Windows menu names longer than 31 characters, one per style. The application requests guidance on these labels.
+
 ## 2.012 · 21 December 2026
 
 The direct download contains 48 static OTFs, their matching WOFF2s and the full three-axis TTF and WOFF2. The ZIP also includes both 27-page PDF specimens, credits, the SIL Open Font License, checks and a SHA-256 manifest. The italic design remains in development.

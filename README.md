@@ -2,9 +2,9 @@
 
 Square Bot Sans is a squared, technical sans serif type family derived from Hubot Sans and extended as a multi-axis Glyphs source. The current source supports width, weight, and italic axes, with static Condensed, Normal, and Expanded families plus a variable font build.
 
-[Download Square Bot Sans 2.012](https://github.com/thierryc/SquareBotSans/releases/download/v2.012/squarebot-2.012.zip) · [Try the family at AP.CX](https://ap.cx/fonts/squarebot/) · [Release checks](docs/PUBLICATION_REVIEW.md)
+[Download Square Bot Sans 2.013](https://github.com/thierryc/SquareBotSans/releases/download/v2.013/squarebot-2.013.zip) · [Try the family at AP.CX](https://ap.cx/fonts/squarebot/) · [Release checks](docs/PUBLICATION_REVIEW.md)
 
-Version 2.012 improves combining accents on i and j, centers the Catalan middle dot in L·L and adds 19 encoded characters. Enable `ss07` for the alternate uppercase K. The italic remains under active development.
+Version 2.013 reorganizes kerning classes and variation data while preserving the spacing of 2.012. [Try the separate experimental IFT package](https://ap.cx/ift/) for smaller multilingual downloads. The italic remains under active development.
 
 ![Square Bot Sans poster](documentation/article/squarebot-sans-poster.png)
 
@@ -95,8 +95,8 @@ Open `sources/SquareBotSans.glyphspackage` in Glyphs. Do not edit package files 
 
 Current live source inventory:
 
-- Release target: 2.012
-- Glyphs source version: 2.012 currently reported by Glyphs.
+- Release target: 2.013
+- Glyphs source version: 2.013.
 - UPM: 1000
 - Axes: `wdth`, `wght`, `ital`
 - Masters: 12
