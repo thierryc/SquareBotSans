@@ -1,6 +1,6 @@
-# SquareBot Sans Specimen Source
+# Legacy Square Bot Sans HTML specimens
 
-This folder contains the editable source for the generated print specimen.
+This folder contains the legacy 27-page HTML previews. For release PDFs see [AP.CX font books](../docs/RELEASE.md#apcx-font-books).
 
 Note: the reusable specimen-generation tool is not published yet. For now, build this specimen with the local scripts in the repository root instead of installing `font-specimen` from a package registry.
 
@@ -38,10 +38,10 @@ Regenerate the self-contained root HTML files:
 python3 tools/build_specimen.py
 ```
 
-Regenerate HTML, RGB PDFs, and CMYK PDFs:
+To export the previews to separate PDFs under `build/legacy-specimens/`, run the following after building the HTML.
 
 ```sh
-tools/build_specimen_print.sh
+node tools/export_specimen_pdf.mjs
 ```
 
 The root HTML files inline CSS and embed `fonts/variable/SquareBotSans[ital,wdth,wght].woff2` as a base64 data URL. Do not make lasting edits directly in the generated root HTML files.

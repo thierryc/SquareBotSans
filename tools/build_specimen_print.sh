@@ -4,6 +4,9 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-python3 tools/build_specimen.py
-node tools/export_specimen_pdf.mjs
+python_bin="${PYTHON:-python3}"
+if [[ -z "${PYTHON:-}" && -x .venv/bin/python ]]; then
+  python_bin=.venv/bin/python
+fi
+"$python_bin" tools/fontbooks.py
 tools/convert_specimen_cmyk.sh

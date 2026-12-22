@@ -2,7 +2,7 @@
 
 ## 2.013 · 22 December 2026
 
-This release repacks the compiled 2.012 native exports without redrawing glyphs. The install ZIP contains 48 desktop OTFs, 48 matching WOFF2s, the three-axis TTF and WOFF2, both 27-page specimens, credits, license, reports and a SHA-256 manifest. The experimental IFT download is separate.
+This release repacks the compiled 2.012 native exports without redrawing glyphs. The install ZIP contains 48 desktop OTFs, 48 matching WOFF2s, the three-axis TTF and WOFF2, the 38-page A4 and 39-page US Letter AP.CX font books, credits, license, reports and a SHA-256 manifest. The experimental IFT download is separate.
 
 All 102 repository fonts passed OpenType Sanitizer, small-cap checks and the release suite, including 162 IJ checks. Offline FontBakery 1.1.0 reported zero failures, fatal results and errors in the public OpenType and Universal profiles. The three-axis TTF passed 47 checks. The regular, condensed and expanded OTF groups passed 1,101, 1,103 and 1,097 checks with 18, 19 and 16 warnings respectively.
 

@@ -21,17 +21,21 @@ if (!chromeBin) {
   process.exit(1);
 }
 
+// The older HTML preview must never overwrite the AP.CX release books.
+const previewDir = path.join(root, "build", "legacy-specimens");
+mkdirSync(previewDir, { recursive: true });
+
 const jobs = [
   {
     name: "a4",
     html: path.join(root, "specimen-squarebot-sans.html"),
-    pdf: path.join(root, "specimen-squarebot-sans.pdf"),
+    pdf: path.join(previewDir, "specimen-squarebot-sans.pdf"),
     screenshots: [1, 5, 6, 7, 9, 12, 17, 18, 19, 20, 21, 23, 25, 26, 27],
   },
   {
     name: "letter",
     html: path.join(root, "specimen-squarebot-sans-letter.html"),
-    pdf: path.join(root, "specimen-squarebot-sans-letter.pdf"),
+    pdf: path.join(previewDir, "specimen-squarebot-sans-letter.pdf"),
     screenshots: [1, 5, 6, 7, 9, 12, 17, 18, 19, 20, 21, 23, 25, 26, 27],
   },
 ];

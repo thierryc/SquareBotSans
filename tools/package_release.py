@@ -6,26 +6,34 @@ import re
 from zipfile import ZipFile, ZIP_DEFLATED
 
 from build_distribution_fonts import ROOT, VERSION, FAMILY, LOCAL_TTF, LOCAL_WOFF2
+from fontbooks import release_books
 
 RELEASE_DATE = "2026-12-22"
 OUT = ROOT / "dist"
-PAPERS = ["specimen-squarebot-sans.pdf", "specimen-squarebot-sans-letter.pdf"]
 
 
 def main():
+    if not __debug__:
+        raise SystemExit("Release checks require Python assertions")
     OUT.mkdir(exist_ok=True)
     fonts = [*sorted((ROOT / "fonts/otf").glob("*.otf")),
              *sorted((ROOT / "fonts/webfonts").glob("*.woff2")), LOCAL_TTF, LOCAL_WOFF2]
     assert len(fonts) == 98
     data = {p.relative_to(ROOT).as_posix(): p.read_bytes() for p in fonts}
-    for path in ["OFL.txt", "AUTHORS.txt", "CONTRIBUTORS.txt", "CHANGELOG.md", *PAPERS]:
+    for path in ["OFL.txt", "AUTHORS.txt", "CONTRIBUTORS.txt", "CHANGELOG.md"]:
         data[path] = (ROOT / path).read_bytes()
+    papers, books = release_books()
+    data.update(papers)
     data["README.txt"] = f"""{FAMILY} {VERSION} | AP.CX | {RELEASE_DATE}
 
 Install the variable TTF in fonts/variable OR the static OTFs in fonts/otf.
 Use the WOFF2 files for self-hosted websites. Choose the variable WOFF2
 for weight 200–900, width 80–120 and upright/italic positions 0 and 1.
 Italic styles are still under development.
+
+AP.CX font books for {FAMILY} {VERSION}
+  A4 landscape, {books['a4']['pages']} pages         specimen-squarebot-sans.pdf
+  US Letter landscape, {books['letter']['pages']} pages  specimen-squarebot-sans-letter.pdf
 
 Designed by Thierry Charbonnel. Derived from Hubot Sans.
 See OFL.txt for the SIL Open Font License 1.1 and AUTHORS.txt for credits.
@@ -54,9 +62,9 @@ Source and CSS: https://github.com/thierryc/SquareBotSans/tree/v{VERSION}
     with ZipFile(archive) as z:
         assert z.testzip() is None and set(z.namelist()) == set(data)
         assert all(sha256(z.read(k)).hexdigest() == v for k, v in hashes.items())
-    for paper in PAPERS:
+    for paper in papers:
         (OUT / paper).write_bytes(data[paper])
-    assets = [archive, *[OUT / p for p in PAPERS]]
+    assets = [archive, *[OUT / p for p in papers]]
     sums = "".join(f"{sha256(p.read_bytes()).hexdigest()}  {p.name}\n" for p in assets)
     (OUT / "SHA256SUMS.txt").write_text(sums)
     print(sums)

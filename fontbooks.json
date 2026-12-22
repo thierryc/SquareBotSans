@@ -1,0 +1,14 @@
+{
+  "version": "2.013",
+  "ttfSHA256": "59fd1071e0b1e042289877e67ed39d0cb83692befb77c6adeec1e0074e8c010a",
+  "books": {
+    "a4": {
+      "pages": 38,
+      "sha256": "be615af1c8c61d1e9485ab5342d59fd6424918d3aa1e100c1e4ba4d566899e33"
+    },
+    "letter": {
+      "pages": 39,
+      "sha256": "da257c65c0bb78fe496b13b2c572a7d32dd56a947530fe99211f8a2586e140a8"
+    }
+  }
+}

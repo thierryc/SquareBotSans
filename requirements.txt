@@ -9,3 +9,4 @@ glyphsets==1.1.0
 opentype-sanitizer==9.2.0
 ufo2ft==3.7.2
 ufoLib2==0.18.1
+pypdf==6.21.4

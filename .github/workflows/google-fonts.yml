@@ -30,7 +30,9 @@ jobs:
           echo "4b1a0af657a4645a56958fadb3b921bce6489bda6d7d1ae8f3ac33baab8e2257  fontspector.tar.gz" | sha256sum -c -
           tar -xzf fontspector.tar.gz --strip-components=1
           ./fontspector --version
-      - name: Test axis mapping and component rounding
+      - name: Check release font books against the public variable font
+        run: python tools/fontbooks.py --check
+      - name: Run repository tests
         run: python -m unittest discover -s tests
       - name: Build Roman and Italic from the Glyphs package
         run: ./sources/build.sh
